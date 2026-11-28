@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:40:29.501833+00:00",
+  "generatedAt": "2026-11-28T23:38:33.850161+00:00",
   "items": [
     {
       "date": "2026-11-28",
@@ -30,7 +30,7 @@
       "date": "2026-11-28",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "e8fb2db",
+      "commit": "ee7fe1a",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -46,16 +46,16 @@
       "date": "2026-11-28",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "1b4434e",
+      "commit": "4b78ac8",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "assets/mv/youtube/638f3ttCR20.jpg",
         "assets/mv/youtube/Gu_4J16N2fY.jpg",
-        "assets/mv/youtube/_zzAi5x0cXc.jpg",
-        "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w480.webp",
-        "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w768.webp",
         "assets/optimized/ee03663a46ae9301/638f3ttcr20-w480.webp",
-        "assets/optimized/ee03663a46ae9301/638f3ttcr20-w768.webp"
+        "assets/optimized/ee03663a46ae9301/638f3ttcr20-w768.webp",
+        "assets/optimized/ff296c2ee5f41da4/gu_4j16n2fy-w1280.webp",
+        "assets/optimized/ff296c2ee5f41da4/gu_4j16n2fy-w480.webp",
+        "assets/optimized/ff296c2ee5f41da4/gu_4j16n2fy-w768.webp"
       ]
     },
     {
