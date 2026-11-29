@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:58:51.438Z",
+  "generatedAt": "2026-11-29T07:11:08.088Z",
   "dataSourceId": "e85d399d-5506-4ab3-8355-e94325fbf5b1",
   "notionDatabaseUrl": "https://app.notion.com/p/5f26ec69338a46f1ad9a82e070e92ad9",
   "count": 20,
@@ -93,9 +93,9 @@
       "title": "Bloom",
       "sourceTitle": "RESCENE (리센느) 'Bloom' Performance Video",
       "url": "https://www.youtube.com/watch?v=_zzAi5x0cXc",
-      "remoteThumbnail": "https://i.ytimg.com/vi/_zzAi5x0cXc/maxresdefault.jpg",
+      "remoteThumbnail": "https://i.ytimg.com/vi_webp/_zzAi5x0cXc/maxresdefault.webp",
       "date": "2025-12-08",
-      "publishedAt": "2025-12-08T12:59:01.000Z",
+      "publishedAt": "2025-12-08T00:00:00.000Z",
       "kind": "PERFORMANCE VIDEO",
       "type": "special",
       "note": "",

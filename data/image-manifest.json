@@ -1,7 +1,7 @@
 {
   "version": 1,
   "settingsVersion": 2,
-  "generatedAt": "2026-11-28T21:40:43Z",
+  "generatedAt": "2026-11-29T07:11:16Z",
   "baseDirectory": "assets/optimized",
   "images": {
     "assets/chants/notion/insideout.png": {
@@ -1070,25 +1070,25 @@
       "default": "assets/optimized/d12680a96965a2e2/wm1vxmk5yty-w768.webp"
     },
     "assets/mv/youtube/_zzAi5x0cXc.jpg": {
-      "asset": "9d8ff14a65f1a302",
-      "originalBytes": 118514,
+      "asset": "c16b2783ba56c6ba",
+      "originalBytes": 85698,
       "width": 1280,
       "height": 720,
       "variants": [
         {
-          "src": "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w480.webp",
+          "src": "assets/optimized/c16b2783ba56c6ba/_zzai5x0cxc-w480.webp",
           "width": 480,
           "height": 270,
-          "bytes": 25188
+          "bytes": 24552
         },
         {
-          "src": "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w768.webp",
+          "src": "assets/optimized/c16b2783ba56c6ba/_zzai5x0cxc-w768.webp",
           "width": 768,
           "height": 432,
-          "bytes": 53834
+          "bytes": 51014
         }
       ],
-      "default": "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w768.webp"
+      "default": "assets/optimized/c16b2783ba56c6ba/_zzai5x0cxc-w768.webp"
     },
     "assets/mv/youtube/bhgNiT3qQgU.jpg": {
       "asset": "f3a2857a43dc9a7f",
@@ -12514,32 +12514,6 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/9d288951a211cf7e/glow-up-w1280.webp"
-    },
-    "9d8ff14a65f1a302": {
-      "hash": "9d8ff14a65f1a302a9a9131a6e4c85f7587d7c5c2b1e77bae9cc1941a84c77f3",
-      "width": 1280,
-      "height": 720,
-      "format": "jpg",
-      "alpha": false,
-      "quality": 84,
-      "variants": [
-        {
-          "src": "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w480.webp",
-          "width": 480,
-          "height": 270,
-          "bytes": 25188
-        },
-        {
-          "src": "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w768.webp",
-          "width": 768,
-          "height": 432,
-          "bytes": 53834
-        }
-      ],
-      "skippedWidths": [
-        1280
-      ],
-      "default": "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w768.webp"
     },
     "9d9849284f86773a": {
       "hash": "9d9849284f86773a7535ff5bd7f78161338fe564fd5953b174fca9c52d0e0298",
