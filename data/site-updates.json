@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:12:50.184428+00:00",
+  "generatedAt": "2026-11-29T16:54:54.705847+00:00",
   "items": [
     {
       "date": "2026-11-29",
@@ -46,16 +46,25 @@
       "date": "2026-11-29",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "2e01612",
+      "commit": "e3fa893",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
         "data/mv-candidates-data.js",
         "data/mv-candidates.json",
+        "data/quality-report.json",
         "data/seo-status.json",
-        "data/site-updates-data.js",
-        "data/site-updates.json"
+        "data/site-updates-data.js"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "ae8ee0e",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
