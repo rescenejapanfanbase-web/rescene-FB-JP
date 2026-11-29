@@ -1,11 +1,11 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-11-29T07:11:08.183047+00:00",
+  "generatedAt": "2026-11-29T13:12:50.184428+00:00",
   "items": [
     {
       "date": "2026-11-29",
       "title": "feat: publish Notion-synced RESCENE awards page",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "3f30737",
+      "commit": "b4d1d55",
       "files": [
         "articles/2026-0c5361a8a6.html",
         "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
@@ -72,15 +72,6 @@ window.RESCENE_SITE_UPDATES = {
         "articles/2026-mama-awards-caaa5f7b37.html",
         "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html",
         "articles/2026-sbs-f6b8857108.html"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6a64332",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
