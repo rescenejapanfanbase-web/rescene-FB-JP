@@ -1,11 +1,11 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-11-30T15:13:09.036138+00:00",
+  "generatedAt": "2026-11-30T21:17:46.170637+00:00",
   "items": [
     {
       "date": "2026-11-30",
       "title": "feat: publish Notion-synced RESCENE awards page",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "cec86e1",
+      "commit": "cb16a30",
       "files": [
         "articles/2026-0c5361a8a6.html",
         "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
@@ -46,16 +46,25 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-11-30",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "4c8870f",
+      "commit": "01bf0af",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
         "data/mv-candidates-data.js",
         "data/mv-candidates.json",
+        "data/quality-report.json",
         "data/seo-status.json",
-        "data/site-updates-data.js",
-        "data/site-updates.json"
+        "data/site-updates-data.js"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "79e0f64",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
