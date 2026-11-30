@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T01:33:19Z",
-  "startedAt": "2026-11-29T01:33:12Z",
-  "elapsedSeconds": 7.05,
+  "generatedAt": "2026-11-30T02:09:28Z",
+  "startedAt": "2026-11-30T02:09:17Z",
+  "elapsedSeconds": 11.54,
   "summary": {
     "checked": 107,
     "ok": 101,
@@ -1369,7 +1369,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1795915997432&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1796004561538&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
