@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-11-30T08:00:30.921108+00:00",
+  "generatedAt": "2026-11-30T15:13:09.036138+00:00",
   "items": [
     {
       "date": "2026-11-30",
@@ -72,15 +72,6 @@ window.RESCENE_SITE_UPDATES = {
         "articles/2026-mama-awards-caaa5f7b37.html",
         "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html",
         "articles/2026-sbs-f6b8857108.html"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "8110212",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
