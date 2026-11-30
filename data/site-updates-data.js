@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-11-29T21:40:47.852743+00:00",
+  "generatedAt": "2026-11-30T00:01:16.462453+00:00",
   "items": [
     {
       "date": "2026-11-29",
@@ -30,7 +30,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-11-29",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "51c2382",
+      "commit": "de5e28b",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -46,16 +46,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-11-29",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "e3fa893",
+      "commit": "46414b2",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/quality-report.json",
-        "data/seo-status.json",
-        "data/site-updates-data.js"
+        "articles/2026-0c5361a8a6.html",
+        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
+        "articles/2026-kgma-4-76cbf9c655.html",
+        "articles/2026-kwda-2-7f1dbcd366.html",
+        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
+        "articles/2026-mama-awards-caaa5f7b37.html",
+        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html"
       ]
     },
     {
@@ -113,15 +113,6 @@ window.RESCENE_SITE_UPDATES = {
         "assets/optimized/ff296c2ee5f41da4/gu_4j16n2fy-w1280.webp",
         "assets/optimized/ff296c2ee5f41da4/gu_4j16n2fy-w480.webp",
         "assets/optimized/ff296c2ee5f41da4/gu_4j16n2fy-w768.webp"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "66fd31d",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {
