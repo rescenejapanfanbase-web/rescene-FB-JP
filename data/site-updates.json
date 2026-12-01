@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:41:24.490651+00:00",
+  "generatedAt": "2026-12-01T15:55:48.668943+00:00",
   "items": [
     {
       "date": "2026-12-01",
@@ -24,6 +24,22 @@
       "commit": "1861197",
       "files": [
         "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "3314d9c",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "articles/2026-0c5361a8a6.html",
+        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
+        "articles/2026-kgma-4-76cbf9c655.html",
+        "articles/2026-kwda-2-7f1dbcd366.html",
+        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
+        "articles/2026-mama-awards-caaa5f7b37.html",
+        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html"
       ]
     },
     {
@@ -90,22 +106,6 @@
       "commit": "3c245cb",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "title": "feat: publish Notion-synced RESCENE awards page",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "69c0336",
-      "files": [
-        "articles/2026-0c5361a8a6.html",
-        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/2026-kwda-2-7f1dbcd366.html",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mama-awards-caaa5f7b37.html",
-        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html",
-        "articles/2026-sbs-f6b8857108.html"
       ]
     },
     {
