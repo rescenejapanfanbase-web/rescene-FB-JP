@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:24:22.530851+00:00",
+  "generatedAt": "2026-12-02T13:48:45.177324+00:00",
   "items": [
     {
       "date": "2026-12-02",
@@ -31,6 +31,22 @@
         "articles/2026-mama-awards-best-of-next-08243c1f63.html",
         "articles/2026-mama-awards-caaa5f7b37.html",
         "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "cfa54cb",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/mv-data.js",
+        "data/mv.json",
+        "data/quality-report.json"
       ]
     },
     {
