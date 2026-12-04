@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-04T20:43:23.259728+00:00",
+  "generatedAt": "2026-12-04T21:58:04.348517+00:00",
   "items": [
     {
       "date": "2026-12-04",
@@ -122,15 +122,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "7d5fc3f",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "c1a2476",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
