@@ -1,13 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:03:17+09:00",
+  "generatedAt": "2026-12-05T01:53:20+09:00",
   "workflow": "Sync Korean Charts",
-  "ok": true,
-  "partial": false,
+  "ok": false,
+  "partial": true,
   "successfulCharts": [
-    "vibe"
+    "bugs",
+    "flo",
+    "melon"
   ],
-  "failedCharts": {},
+  "failedCharts": {
+    "genie": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> / RuntimeError: 取得件数が少なすぎます: 0件（最低20件） / URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>"
+  },
   "configuration": {
     "source": "notion",
     "notionOk": true,
@@ -19,9 +23,9 @@
       "chartName": "FLO Chart",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-04T18:12:49+09:00",
-      "lastSuccessAt": "2026-12-04T18:12:49+09:00",
-      "chartAt": "2026-12-04T18:00:00+09:00",
+      "lastAttemptAt": "2026-12-05T01:53:20+09:00",
+      "lastSuccessAt": "2026-12-05T01:53:20+09:00",
+      "chartAt": "2026-12-05T01:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 5,
       "error": "",
@@ -34,14 +38,14 @@
       "chartName": "Bugs Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-04T18:12:49+09:00",
-      "lastSuccessAt": "2026-12-04T18:12:49+09:00",
-      "chartAt": "2026-12-04T18:00:00+09:00",
+      "lastAttemptAt": "2026-12-05T01:53:20+09:00",
+      "lastSuccessAt": "2026-12-05T01:53:20+09:00",
+      "chartAt": "2026-12-05T01:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
-        "nativeTime": "1796374800000"
+        "nativeTime": "1796400000000"
       }
     },
     "melon": {
@@ -49,28 +53,28 @@
       "chartName": "Melon TOP100",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-04T18:12:49+09:00",
-      "lastSuccessAt": "2026-12-04T18:12:49+09:00",
-      "chartAt": "2026-12-04T18:00:00+09:00",
+      "lastAttemptAt": "2026-12-05T01:53:20+09:00",
+      "lastSuccessAt": "2026-12-05T01:53:20+09:00",
+      "chartAt": "2026-12-05T01:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
-        "nativeDay": "2026.12.04",
-        "nativeHour": "18:00"
+        "nativeDay": "2026.12.05",
+        "nativeHour": "01:00"
       }
     },
     "genie": {
       "chartId": "genie",
       "chartName": "Genie Real-time",
-      "ok": true,
-      "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-04T18:12:49+09:00",
+      "ok": false,
+      "retainedPrevious": true,
+      "lastAttemptAt": "2026-12-05T01:53:20+09:00",
       "lastSuccessAt": "2026-12-04T18:12:49+09:00",
       "chartAt": "2026-12-04T18:00:00+09:00",
       "itemCount": 200,
       "matchedCount": 6,
-      "error": "",
+      "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> / RuntimeError: 取得件数が少なすぎます: 0件（最低20件） / URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
       "metadata": {
         "nativeTime": "18:00"
       }
@@ -208,14 +212,17 @@
   "automation": {
     "eventName": "schedule",
     "scheduled": true,
-    "schedule": "20 22 * * *",
+    "schedule": "7 * * * *",
     "resolvedCharts": [
-      "vibe"
+      "melon",
+      "genie",
+      "bugs",
+      "flo"
     ],
-    "runId": "47321572152",
-    "runNumber": "1659",
+    "runId": "47380854327",
+    "runNumber": "1660",
     "runAttempt": "1",
-    "sha": "049ea6f21c5de00a8a36840b2c567ddd5ccb631d",
-    "completedAt": "2026-12-04T20:03:19+09:00"
+    "sha": "bab9394050da085b8902bc83dd21dc148e012a9e",
+    "completedAt": "2026-12-05T01:53:45+09:00"
   }
 }
