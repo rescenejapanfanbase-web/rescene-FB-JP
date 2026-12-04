@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:14:42+09:00",
+  "generatedAt": "2026-12-04T12:33:23+09:00",
   "workflow": "Sync Korean Charts",
   "ok": true,
   "partial": false,
   "successfulCharts": [
-    "spotify-kr"
+    "youtube-kr"
   ],
   "failedCharts": {},
   "configuration": {
@@ -116,9 +116,9 @@
       "chartName": "YouTube Music Korea Top Songs",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-03T10:01:37+09:00",
+      "lastAttemptAt": "2026-12-04T12:33:23+09:00",
       "error": "",
-      "lastSuccessAt": "2026-12-03T10:01:37+09:00",
+      "lastSuccessAt": "2026-12-04T12:33:23+09:00",
       "chartAt": "2026-11-30T00:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 4,
@@ -208,14 +208,14 @@
   "automation": {
     "eventName": "schedule",
     "scheduled": true,
-    "schedule": "30 1 * * *",
+    "schedule": "40 2 * * *",
     "resolvedCharts": [
-      "spotify-kr"
+      "youtube-kr"
     ],
-    "runId": "47249996665",
-    "runNumber": "1653",
+    "runId": "47259990890",
+    "runNumber": "1654",
     "runAttempt": "1",
-    "sha": "a5f372252170f349189eb55b182880a2ca83bfa5",
-    "completedAt": "2026-12-04T11:14:43+09:00"
+    "sha": "f34f6bd40ffdcb2518c48f5271422104a30d0b73",
+    "completedAt": "2026-12-04T12:33:28+09:00"
   }
 }
