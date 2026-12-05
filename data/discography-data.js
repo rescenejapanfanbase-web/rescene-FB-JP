@@ -1,5 +1,5 @@
 window.RESCENE_DISCOGRAPHY = {
-  "generatedAt": "2026-11-25T10:58:26.673Z",
+  "generatedAt": "2026-12-05T21:51:29.631Z",
   "source": "notion",
   "dataSourceId": "8f582d52-96eb-4148-a24b-add07379ee07",
   "notionDatabaseUrl": "https://app.notion.com/p/ca4fadead9d64128a5e8dc9730e0033d",
@@ -743,13 +743,13 @@ window.RESCENE_DISCOGRAPHY = {
       "tracks": [
         {
           "no": "01",
-          "title": "Love Again [feat. 제나 of RESCENE]",
-          "video": "https://youtu.be/HZsx0aqg5uo?si=DcOYWNgxBtdT29ck",
+          "title": "Love Again(feat.ZENA)",
+          "video": "https://youtu.be/mXveasS7ZRY?si=mQsGCtYDmdjyT_G0",
           "note": ""
         },
         {
           "no": "02",
-          "title": "Love Again (Instrumental)[feat. 제나 of RESCENE]",
+          "title": "Love Again[Instrumental](feat.ZENA)",
           "video": "",
           "note": "TRACK"
         }

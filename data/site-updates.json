@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T15:15:00.837149+00:00",
+  "generatedAt": "2026-12-05T21:51:43.032102+00:00",
   "items": [
     {
       "date": "2026-12-05",
       "title": "feat: publish Notion-synced RESCENE awards page",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "12dcfd8",
+      "commit": "616d52f",
       "files": [
         "articles/2026-0c5361a8a6.html",
         "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
@@ -30,16 +30,16 @@
       "date": "2026-12-05",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9fdd2d9",
+      "commit": "14dd948",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
-        "data/pluschat-schedule.json",
-        "data/quality-report.json",
-        "data/rescene-schedule.ics",
-        "data/schedule-data.js",
-        "data/schedule.json"
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
+        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
+        "scripts/__pycache__/check-external-links.cpython-313.pyc",
+        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
       ]
     },
     {
@@ -62,7 +62,7 @@
       "date": "2026-12-05",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "aa3efb4",
+      "commit": "b8581ea",
       "files": [
         "data/youtube-channels.json"
       ]
