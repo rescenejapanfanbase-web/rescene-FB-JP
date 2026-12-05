@@ -1,11 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:39:12+09:00",
+  "generatedAt": "2026-12-05T16:29:13+09:00",
   "workflow": "Sync Korean Charts",
   "ok": true,
   "partial": false,
   "successfulCharts": [
-    "vibe"
+    "bugs",
+    "flo",
+    "genie",
+    "melon"
   ],
   "failedCharts": {},
   "configuration": {
@@ -19,11 +22,11 @@
       "chartName": "FLO Chart",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-05T10:05:27+09:00",
-      "lastSuccessAt": "2026-12-05T10:05:27+09:00",
-      "chartAt": "2026-12-05T10:00:00+09:00",
+      "lastAttemptAt": "2026-12-05T16:29:13+09:00",
+      "lastSuccessAt": "2026-12-05T16:29:13+09:00",
+      "chartAt": "2026-12-05T16:00:00+09:00",
       "itemCount": 100,
-      "matchedCount": 5,
+      "matchedCount": 4,
       "error": "",
       "metadata": {
         "nativeName": "FLO 차트"
@@ -34,14 +37,14 @@
       "chartName": "Bugs Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-05T10:05:27+09:00",
-      "lastSuccessAt": "2026-12-05T10:05:27+09:00",
-      "chartAt": "2026-12-05T10:00:00+09:00",
+      "lastAttemptAt": "2026-12-05T16:29:13+09:00",
+      "lastSuccessAt": "2026-12-05T16:29:13+09:00",
+      "chartAt": "2026-12-05T16:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
-        "nativeTime": "1796432400000"
+        "nativeTime": "1796454000000"
       }
     },
     "melon": {
@@ -49,15 +52,15 @@
       "chartName": "Melon TOP100",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-05T10:05:27+09:00",
-      "lastSuccessAt": "2026-12-05T10:05:27+09:00",
-      "chartAt": "2026-12-05T10:00:00+09:00",
+      "lastAttemptAt": "2026-12-05T16:29:13+09:00",
+      "lastSuccessAt": "2026-12-05T16:29:13+09:00",
+      "chartAt": "2026-12-05T16:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
         "nativeDay": "2026.12.05",
-        "nativeHour": "10:00"
+        "nativeHour": "16:00"
       }
     },
     "genie": {
@@ -65,14 +68,14 @@
       "chartName": "Genie Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-05T10:05:27+09:00",
-      "lastSuccessAt": "2026-12-05T10:05:27+09:00",
-      "chartAt": "2026-12-05T10:00:00+09:00",
+      "lastAttemptAt": "2026-12-05T16:29:13+09:00",
+      "lastSuccessAt": "2026-12-05T16:29:13+09:00",
+      "chartAt": "2026-12-05T16:00:00+09:00",
       "itemCount": 200,
-      "matchedCount": 5,
+      "matchedCount": 6,
       "error": "",
       "metadata": {
-        "nativeTime": "10:00"
+        "nativeTime": "16:00"
       }
     },
     "vibe": {
@@ -208,14 +211,17 @@
   "automation": {
     "eventName": "schedule",
     "scheduled": true,
-    "schedule": "20 22 * * *",
+    "schedule": "7 * * * *",
     "resolvedCharts": [
-      "vibe"
+      "melon",
+      "genie",
+      "bugs",
+      "flo"
     ],
-    "runId": "47474385878",
-    "runNumber": "1664",
+    "runId": "47494232949",
+    "runNumber": "1665",
     "runAttempt": "1",
-    "sha": "3ce532c745eca8b0f6eaec022bd6ed29413f28dc",
-    "completedAt": "2026-12-05T12:39:14+09:00"
+    "sha": "d8be81b6fe582dba7d1e1ac8027cf1e3414d270e",
+    "completedAt": "2026-12-05T16:29:15+09:00"
   }
 }
