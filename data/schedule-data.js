@@ -1,14 +1,14 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2026-11-23T20:56:21.080Z",
+  "generatedAt": "2026-12-05T02:47:39.746Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
     "notion": 41,
-    "plusChatAvailable": 119,
-    "plusChatAdded": 98,
+    "plusChatAvailable": 120,
+    "plusChatAdded": 99,
     "plusChatDuplicates": 21
   },
-  "plusChatGeneratedAt": "2026-11-30T22:03:19Z",
+  "plusChatGeneratedAt": "2026-12-05T02:47:39Z",
   "events": [
     {
       "id": "39d229d2-19da-800f-bf39-f901096b6fc6",
@@ -2500,6 +2500,25 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "end": "",
       "allDay": true,
       "category": "音楽番組",
+      "type": "event",
+      "description": "",
+      "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
+      "linkLabel": "Plus Chat公式スケジュールで確認",
+      "image": "",
+      "notionUrl": "",
+      "source": "pluschat",
+      "sourceMonth": "2026-12"
+    },
+    {
+      "id": "pluschat-2026-12-19-1500-18707aacdf573327b0c0e126",
+      "title": "「PULSE」 대면／ビデオ通話サイン会 by MYSTAR GOODS",
+      "originalTitle": "[PULSE] 대면/영상통화 팬사인회 by MYSTAR GOODS",
+      "translationStatus": "partial",
+      "date": "2026-12-19",
+      "start": "2026-12-19T15:00:00+09:00",
+      "end": "",
+      "allDay": false,
+      "category": "イベント",
       "type": "event",
       "description": "",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
