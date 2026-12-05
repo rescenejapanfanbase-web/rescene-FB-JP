@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-05T13:12:25.536190+00:00",
+  "generatedAt": "2026-12-05T15:15:00.837149+00:00",
   "items": [
     {
       "date": "2026-12-05",
@@ -46,16 +46,25 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-05",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "3ce532c",
+      "commit": "d18e612",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/mv-data.js",
-        "data/mv.json",
-        "data/seo-status.json"
+        "assets/mv/youtube/0ifssWwxVhc.jpg",
+        "assets/mv/youtube/4h0SE9m3IoU.jpg",
+        "assets/mv/youtube/6tTsZnKysBc.jpg",
+        "assets/mv/youtube/QN7V87Hzmr8.jpg",
+        "assets/mv/youtube/WNl67k6StWY.jpg",
+        "assets/mv/youtube/WQuoPINWLU8.jpg",
+        "assets/mv/youtube/Wm1vxMk5YTY.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "aa3efb4",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:48:44.876Z",
+  "generatedAt": "2026-12-05T15:14:46.755Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -558,7 +558,7 @@
       "category": "AAA ICONIC ARTIST",
       "recipient": "RESCENE",
       "status": "won",
-      "description": "",
+      "description": "AAA ICONIC ARTIST賞を受賞",
       "officialUrl": "",
       "image": "",
       "order": 9999,
