@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:33:13.623423+00:00",
+  "generatedAt": "2026-12-05T07:31:51.594982+00:00",
   "items": [
     {
       "date": "2026-12-05",
@@ -40,6 +40,22 @@
         "data/rescene-schedule.ics",
         "data/schedule-data.js",
         "data/schedule.json"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "3ce532c",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/mv-data.js",
+        "data/mv.json",
+        "data/seo-status.json"
       ]
     },
     {
@@ -106,22 +122,6 @@
       "commit": "72799c5",
       "files": [
         "data/external-link-report.json"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6ef0863",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/mv-data.js",
-        "data/mv.json",
-        "data/quality-report.json"
       ]
     },
     {
