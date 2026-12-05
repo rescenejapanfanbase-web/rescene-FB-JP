@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T10:58:25.979Z",
+  "generatedAt": "2026-12-05T10:48:44.876Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -550,6 +550,21 @@
     }
   ],
   "awardRecords": [
+    {
+      "title": "AAA 2026 — AAA ICONIC ARTIST",
+      "date": "2026-12-05",
+      "year": 2026,
+      "ceremony": "AAA2026",
+      "category": "AAA ICONIC ARTIST",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999,
+      "notionPageId": "42d229d2-19da-80d6-81ee-ede2d7c4d71c",
+      "notionUrl": "https://app.notion.com/p/AAA-2026-AAA-ICONIC-ARTIST-42d229d219da80d681eeede2d7c4d71c"
+    },
     {
       "title": "2026 MAMA AWARDS — BEST OF NEXT",
       "date": "2026-11-20",
