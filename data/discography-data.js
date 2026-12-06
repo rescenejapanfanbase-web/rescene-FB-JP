@@ -1,5 +1,5 @@
 window.RESCENE_DISCOGRAPHY = {
-  "generatedAt": "2026-12-06T04:33:07.195Z",
+  "generatedAt": "2026-12-06T17:01:08.642Z",
   "source": "notion",
   "dataSourceId": "8f582d52-96eb-4148-a24b-add07379ee07",
   "notionDatabaseUrl": "https://app.notion.com/p/ca4fadead9d64128a5e8dc9730e0033d",
@@ -58,7 +58,7 @@ window.RESCENE_DISCOGRAPHY = {
       "mark": "RS",
       "badge": "Cover",
       "type": "｢95' MBC 서울가요제｣の予選でミナミが歌ったCover曲",
-      "description": "MBC｢놀면 뭐하니?｣の企画｢95' MBC 서울가요제｣の予選でミナミが歌った｢삐에로는 우릴 보고 웃지｣(原曲：김완선)の音源リリース。収益は全額寄付されます。",
+      "description": "MBC｢놀면 뭐하니?｣の企画｢95' MBC 서울가요제｣の予選でミナミが歌った｢삐에로는 우릴 보고 웃지｣(原曲：김완선)の音源リリース。",
       "tracks": [
         {
           "no": "04",
