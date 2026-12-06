@@ -1,5 +1,5 @@
 window.RESCENE_RECORDS = {
-  "generatedAt": "2026-12-05T15:14:46.755Z",
+  "generatedAt": "2026-12-06T13:14:05.909Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -550,6 +550,21 @@ window.RESCENE_RECORDS = {
     }
   ],
   "awardRecords": [
+    {
+      "title": "AAA 2026 — AAA BEST ARTIST",
+      "date": "2026-12-06",
+      "year": 2026,
+      "ceremony": "AAA2026",
+      "category": "AAA BEST ARTIST",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "AAA BEST ARTIST賞を受賞",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999,
+      "notionPageId": "42e229d2-19da-80ca-a609-d866713840d3",
+      "notionUrl": "https://app.notion.com/p/AAA-2026-AAA-BEST-ARTIST-42e229d219da80caa609d866713840d3"
+    },
     {
       "title": "AAA 2026 — AAA ICONIC ARTIST",
       "date": "2026-12-05",
