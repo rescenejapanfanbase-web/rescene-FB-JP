@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:51:29.631Z",
+  "generatedAt": "2026-12-06T04:33:07.195Z",
   "source": "notion",
   "dataSourceId": "8f582d52-96eb-4148-a24b-add07379ee07",
   "notionDatabaseUrl": "https://app.notion.com/p/ca4fadead9d64128a5e8dc9730e0033d",
@@ -48,6 +48,33 @@
     }
   ],
   "releases": [
+    {
+      "anchor": "release-pierrot-laughs-at-us",
+      "slug": "pierrot-laughs-at-us",
+      "title": "삐에로는 우릴 보고 웃지(Pierrot Laughs At Us)",
+      "releaseDate": "2026-12-05",
+      "category": "special",
+      "categoryName": "スペシャル／デジタル",
+      "mark": "RS",
+      "badge": "Cover",
+      "type": "｢95' MBC 서울가요제｣の予選でミナミが歌ったCover曲",
+      "description": "MBC｢놀면 뭐하니?｣の企画｢95' MBC 서울가요제｣の予選でミナミが歌った｢삐에로는 우릴 보고 웃지｣(原曲：김완선)の音源リリース。収益は全額寄付されます。",
+      "tracks": [
+        {
+          "no": "04",
+          "title": "Pierrot Laughs At Us",
+          "video": "",
+          "note": "TRACK"
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/pierrot-laughs-at-us/6842373349?i=6842373353",
+      "spotify": "https://open.spotify.com/track/2SCUCj2lDB1WqZ2wVQZeHS?si=3NIn6Tc3TYSImZ-sIJRBsg&utm_source=copy-link&pi=oXzE_MJnQseCR",
+      "cover": "",
+      "order": 9999,
+      "published": true,
+      "notionPageId": "42d229d2-19da-80c2-93d5-d59cb7ca68a6",
+      "notionUrl": "https://app.notion.com/p/Pierrot-Laughs-At-Us-42d229d219da80c293d5d59cb7ca68a6"
+    },
     {
       "anchor": "release-pretty-girl",
       "slug": "pretty-girl",
