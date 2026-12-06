@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-05T21:51:43.032102+00:00",
+  "generatedAt": "2026-12-06T00:00:00.040451+00:00",
   "items": [
     {
       "date": "2026-12-05",
@@ -30,7 +30,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-05",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "14dd948",
+      "commit": "a55f5bc",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -46,16 +46,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-05",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "d18e612",
+      "commit": "8f1115c",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "assets/mv/youtube/0ifssWwxVhc.jpg",
-        "assets/mv/youtube/4h0SE9m3IoU.jpg",
-        "assets/mv/youtube/6tTsZnKysBc.jpg",
-        "assets/mv/youtube/QN7V87Hzmr8.jpg",
-        "assets/mv/youtube/WNl67k6StWY.jpg",
-        "assets/mv/youtube/WQuoPINWLU8.jpg",
-        "assets/mv/youtube/Wm1vxMk5YTY.jpg"
+        "articles/2026-0c5361a8a6.html",
+        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
+        "articles/2026-kgma-4-76cbf9c655.html",
+        "articles/2026-kwda-2-7f1dbcd366.html",
+        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
+        "articles/2026-mama-awards-caaa5f7b37.html",
+        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html"
       ]
     },
     {
@@ -65,22 +65,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "b8581ea",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "title": "feat: publish Notion-synced RESCENE awards page",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b2d5498",
-      "files": [
-        "articles/2026-0c5361a8a6.html",
-        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/2026-kwda-2-7f1dbcd366.html",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mama-awards-caaa5f7b37.html",
-        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html",
-        "articles/2026-sbs-f6b8857108.html"
       ]
     },
     {
@@ -113,15 +97,6 @@ window.RESCENE_SITE_UPDATES = {
         "data/seo-status.json",
         "data/site-updates-data.js",
         "data/site-updates.json"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6bfe0fe",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {
