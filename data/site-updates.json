@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:01:20.292934+00:00",
+  "generatedAt": "2026-12-06T21:47:04.100551+00:00",
   "items": [
     {
       "date": "2026-12-06",
@@ -30,7 +30,7 @@
       "date": "2026-12-06",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "35db57b",
+      "commit": "2a5e552",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -62,7 +62,7 @@
       "date": "2026-12-06",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "3ea0354",
+      "commit": "ec3e483",
       "files": [
         "data/youtube-channels.json"
       ]
