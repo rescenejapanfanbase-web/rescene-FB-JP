@@ -11,6 +11,22 @@ window.RESCENE_NEWS = [
     "sourceLabel": "RESCENE JAPAN FANBASEのXを見る"
   },
   {
+    "slug": "aaa2026-2-964a837265",
+    "date": "2026.12.06",
+    "category": "notice",
+    "categoryName": "授賞式",
+    "label": "Award",
+    "title": "AAA2026にて2つの賞を受賞！",
+    "text": "2026年12月5,6日に開催されたAAA2026で2つの賞を受賞しました！",
+    "body": "2026年12月5,6日に開催されたAAA2026で、AAA ICONIC ARTISTとAAA BEST ARTISTの2つの部門で受賞しました！",
+    "image": "assets/news/notion/notion-42f229d219da80279e5be1964a837265-7e4e6b589f6f.jpg",
+    "sourceLink": "",
+    "sourceLabel": "",
+    "translations": {},
+    "notionPageId": "42f229d2-19da-8027-9e5b-e1964a837265",
+    "notionUrl": "https://app.notion.com/p/AAA2026-2-42f229d219da80279e5be1964a837265"
+  },
+  {
     "slug": "41-golden-disc-awards-41c33f0aa5",
     "date": "2026.11.26",
     "category": "notice",

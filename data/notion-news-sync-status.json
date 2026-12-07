@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-26T13:48:49.007Z",
+  "generatedAt": "2026-12-07T15:01:21.663Z",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
-  "queriedPages": 39,
-  "notionNews": 39,
-  "notionImages": 38,
+  "queriedPages": 40,
+  "notionNews": 40,
+  "notionImages": 39,
   "rows": [
+    {
+      "title": "AAA2026にて2つの賞を受賞！",
+      "pageId": "42f229d2-19da-8027-9e5b-e1964a837265",
+      "lastEditedTime": "2026-12-07T12:06:00.000Z",
+      "imageStatus": "notion-file",
+      "imageProperty": "画像",
+      "imageFilename": "4B5FC8AE-3779-4765-869B-DF9CD33A3BDC.jpeg",
+      "imagePath": "assets/news/notion/notion-42f229d219da80279e5be1964a837265-7e4e6b589f6f.jpg",
+      "imageBytes": 1536323,
+      "imageContentType": "image/jpeg"
+    },
     {
       "title": "第41回 Golden disc awardsに出演決定！",
       "pageId": "424229d2-19da-80cd-bccb-cc41c33f0aa5",
