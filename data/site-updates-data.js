@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-07T23:11:33.381676+00:00",
+  "generatedAt": "2026-12-08T01:52:09.097072+00:00",
   "items": [
     {
       "date": "2026-12-07",
@@ -46,16 +46,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-07",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "c7c4e3a",
+      "commit": "0979685",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/aaa2026-2-964a837265.html",
-        "articles/fanbase-site.html",
-        "articles/mma2026-3-c2a1da2460.html",
-        "articles/rescene-official-light-stick-v2-8a21df0051.html",
-        "assets/news/notion/notion-42f229d219da80279e5be1964a837265-7e4e6b589f6f.jpg",
-        "assets/ogp/news/aaa2026-2-964a837265.jpg"
+        "assets/mv/youtube/638f3ttCR20.jpg",
+        "assets/mv/youtube/Gu_4J16N2fY.jpg",
+        "assets/mv/youtube/WNl67k6StWY.jpg",
+        "assets/mv/youtube/WQuoPINWLU8.jpg",
+        "assets/mv/youtube/_zzAi5x0cXc.jpg",
+        "assets/mv/youtube/bnhoSYv7ehY.jpg",
+        "assets/mv/youtube/d64dH8mnw9Q.jpg"
       ]
     },
     {
