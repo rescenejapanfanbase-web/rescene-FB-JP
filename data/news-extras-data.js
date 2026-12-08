@@ -1,6 +1,6 @@
 window.RESCENE_NEWS_EXTRAS = {
   "generatedAt": "2026-12-07T15:01:59.596Z",
-  "sourceNewsGeneratedAt": "2026-12-07T15:01:21.663Z",
+  "sourceNewsGeneratedAt": "2026-12-08T13:05:46.527Z",
   "related": {
     "fanbase-site": [
       {
