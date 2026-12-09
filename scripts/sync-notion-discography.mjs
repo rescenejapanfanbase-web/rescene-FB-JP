@@ -195,7 +195,7 @@ for (const page of pages) {
 // additionalReleases: anchorが未登録の作品だけを追加する。
 const manual = await readJson("data/discography-manual.json", {});
 const manualOverrides = manual && typeof manual.overrides === "object" && manual.overrides !== null ? manual.overrides : {};
-const MANUAL_FIELDS = ["editions", "includedIn", "includedInAnchor"];
+const MANUAL_FIELDS = ["editions", "includedIn", "includedInAnchor", "cover"];
 for (const release of converted) {
   const extra = manualOverrides[release.anchor];
   if (!extra) continue;
