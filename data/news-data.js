@@ -11,6 +11,28 @@ window.RESCENE_NEWS = [
     "sourceLabel": "RESCENE JAPAN FANBASEのXを見る"
   },
   {
+    "slug": "mbc-entertainment-awards-2026-minami-woni",
+    "date": "2026.12.08",
+    "category": "notice",
+    "label": "MBC ENTERTAINMENT AWARDS",
+    "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+    "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+    "image": "news/fanbase-site.jpg",
+    "sourceLink": "https://www.mydaily.co.kr/page/view/2026120810182991734",
+    "sourceLabel": "記事を見る"
+  },
+  {
+    "slug": "loco-easy-thinking-tata-minami",
+    "date": "2026.12.08",
+    "category": "release",
+    "label": "FEATURING",
+    "title": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売",
+    "text": "2026年12月8日、ラッパーLocoの5枚目のミニアルバム『쉬운생각』が発売されました。先行公開曲「タタ (Feat. 미나미 of RESCENE)」を含む全8曲が収録されています。",
+    "image": "news/fanbase-site.jpg",
+    "sourceLink": "https://www.bntnews.co.kr/article/view/bnt202612080053",
+    "sourceLabel": "記事を見る"
+  },
+  {
     "slug": "aaa2026-2-964a837265",
     "date": "2026.12.06",
     "category": "notice",

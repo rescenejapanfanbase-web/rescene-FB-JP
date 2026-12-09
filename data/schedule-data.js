@@ -1,12 +1,15 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2026-12-05T02:47:39.746Z",
+  "generatedAt": "2026-12-09T09:24:27.576Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
     "notion": 41,
     "plusChatAvailable": 120,
     "plusChatAdded": 99,
-    "plusChatDuplicates": 21
+    "plusChatDuplicates": 21,
+    "manual": 6,
+    "manualAdded": 6,
+    "manualDuplicates": 0
   },
   "plusChatGeneratedAt": "2026-12-05T02:47:39Z",
   "events": [
@@ -2472,6 +2475,24 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "sourceMonth": "2026-12"
     },
     {
+      "allDay": false,
+      "category": "イベント",
+      "date": "2026-12-10",
+      "description": "RESCENE初の単独コンサート「2027 RESCENE CONCERT IN SEOUL〈NOTES : BLOOMING〉」（2027年2月19日〜21日、ソウル・オリンピックホール）のファンクラブ先行販売。Coupang Playは20:00〜、NOL Worldは21:00〜（いずれも23:59まで）。事前の会員認証が必要です。",
+      "end": "",
+      "id": "manual-2026-12-10-blooming-fanclub-presale",
+      "image": "",
+      "link": "https://thepath.tokyo/blog/rescene-comeback-november-3-2026",
+      "linkLabel": "チケット日程の詳細を見る",
+      "notionUrl": "",
+      "originalTitle": "〈NOTES : BLOOMING〉ファンクラブ先行販売",
+      "source": "manual",
+      "start": "2026-12-10T20:00:00+09:00",
+      "title": "〈NOTES : BLOOMING〉ファンクラブ先行販売",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
       "id": "pluschat-2026-12-10-2030-45f7cf878eeb41f147c3e5ad",
       "title": "「PULSE」 ビデオ通話サイン会 by WITHMUU",
       "originalTitle": "[PULSE] 영상통화 팬사인회 by WITHMUU",
@@ -2491,6 +2512,42 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "sourceMonth": "2026-12"
     },
     {
+      "allDay": false,
+      "category": "イベント",
+      "date": "2026-12-11",
+      "description": "RESCENE初の単独コンサート「2027 RESCENE CONCERT IN SEOUL〈NOTES : BLOOMING〉」（2027年2月19日〜21日、ソウル・オリンピックホール）の一般販売が20:00から開始されます。",
+      "end": "",
+      "id": "manual-2026-12-11-blooming-general-sale",
+      "image": "",
+      "link": "https://thepath.tokyo/blog/rescene-comeback-november-3-2026",
+      "linkLabel": "チケット日程の詳細を見る",
+      "notionUrl": "",
+      "originalTitle": "〈NOTES : BLOOMING〉一般販売開始",
+      "source": "manual",
+      "start": "2026-12-11T20:00:00+09:00",
+      "title": "〈NOTES : BLOOMING〉一般販売開始",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-12",
+      "description": "ミナミが参加者「M」として本線に出場し、クァク・ボム、ユ・ヨンウとともに잼の「난 멈추지 않는다」を披露します。",
+      "end": "",
+      "id": "manual-2026-12-12-hangout-with-yoo-seoul-gayoje",
+      "image": "",
+      "link": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100030050002113",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "MBC「놀면 뭐하니?」'95 서울가요제 本線（ミナミ出演）",
+      "source": "manual",
+      "start": "2026-12-12T18:30:00+09:00",
+      "title": "MBC「놀면 뭐하니?」'95 서울가요제 本線（ミナミ出演）",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
       "id": "pluschat-2026-12-13-all-day-82fd9fb35b6b6400df33e3a4",
       "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN 出演",
       "originalTitle": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
@@ -2508,6 +2565,24 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-14",
+      "description": "RESCENEの初めてのMAMA AWARDSの瞬間を追ったMnet Plusオリジナルコンテンツ「MY FIRST MAMA」が、Mnet PlusとMnetで公開されます。",
+      "end": "",
+      "id": "manual-2026-12-14-my-first-mama",
+      "image": "",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289359",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "Mnet Plus「MY FIRST MAMA」RESCENE編 公開",
+      "source": "manual",
+      "start": "2026-12-14T18:00:00+09:00",
+      "title": "Mnet Plus「MY FIRST MAMA」RESCENE編 公開",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "id": "pluschat-2026-12-19-1500-18707aacdf573327b0c0e126",
@@ -2546,6 +2621,42 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-29",
+      "description": "ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務め、ウォニがプレゼンターとして出演します。",
+      "end": "",
+      "id": "manual-2026-12-29-mbc-entertainment-awards",
+      "image": "",
+      "link": "https://www.mydaily.co.kr/page/view/2026120810182991734",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "2026 MBC放送芸能大賞（ミナミMC／ウォニ プレゼンター）",
+      "source": "manual",
+      "start": "2026-12-29T20:50:00+09:00",
+      "title": "2026 MBC放送芸能大賞（ミナミMC／ウォニ プレゼンター）",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
+      "allDay": true,
+      "category": "イベント",
+      "date": "2027-02-19",
+      "description": "RESCENE初の単独コンサート。ソウル・オリンピック公園 オリンピックホールで3日間開催されます。",
+      "end": "2027-02-21",
+      "id": "manual-2027-02-19-notes-blooming-concert",
+      "image": "",
+      "link": "https://thepath.tokyo/blog/rescene-comeback-november-3-2026",
+      "linkLabel": "公演情報を見る",
+      "notionUrl": "",
+      "originalTitle": "2027 RESCENE CONCERT IN SEOUL〈NOTES : BLOOMING〉",
+      "source": "manual",
+      "start": "2027-02-19",
+      "title": "2027 RESCENE CONCERT IN SEOUL〈NOTES : BLOOMING〉",
+      "translationStatus": "original",
+      "type": "event"
     }
   ]
 };

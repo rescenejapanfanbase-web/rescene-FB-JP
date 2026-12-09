@@ -4,6 +4,7 @@ import { buildScheduleIcs } from "./calendar-ics.mjs";
 
 const NOTION_PATH = "data/schedule-notion.json";
 const PLUSCHAT_PATH = "data/pluschat-schedule.json";
+const MANUAL_PATH = "data/schedule-manual.json";
 const FINAL_PATH = "data/schedule.json";
 const SCRIPT_PATH = "data/schedule-data.js";
 const ICS_PATH = "data/rescene-schedule.ics";
@@ -156,6 +157,32 @@ export async function writeMergedSchedule(options = {}) {
   const plusEvents = Array.isArray(plusPayload?.events) ? plusPayload.events : [];
   const merged = mergeScheduleEvents(notionEvents, plusEvents);
 
+  // 手動補完（data/schedule-manual.json）: Notion / Plus Chat と重複しないものだけを追加する。
+  // 公式側に同じ予定が登録されたら、そちらを優先して手動分は自動的に除外される。
+  const manualPayload = await readJson(options.manualPath || MANUAL_PATH, { events: [] });
+  const manualEvents = (Array.isArray(manualPayload?.events) ? manualPayload.events : [])
+    .filter(Boolean)
+    .map((event) => ({ ...event, source: "manual" }));
+  const acceptedManual = [];
+  const manualDuplicates = [];
+  for (const event of manualEvents) {
+    const matched = merged.events.find(
+      (candidate) => likelyDuplicate(candidate, event) || likelyDuplicate(event, candidate),
+    );
+    if (matched) {
+      manualDuplicates.push({ manualId: event.id, manualTitle: event.title, matchedId: matched.id, matchedTitle: matched.title, date: dateOnly(event) });
+    } else {
+      acceptedManual.push(event);
+    }
+  }
+  if (acceptedManual.length) {
+    merged.events = [...merged.events, ...acceptedManual].sort((a, b) => {
+      const aStart = String(a.start || a.date || "");
+      const bStart = String(b.start || b.date || "");
+      return aStart.localeCompare(bStart) || String(a.title || "").localeCompare(String(b.title || ""), "ja");
+    });
+  }
+
   const eventsChanged = JSON.stringify(currentPayload?.events || []) !== JSON.stringify(merged.events);
   const generatedAt = eventsChanged
     ? new Date().toISOString()
@@ -169,6 +196,9 @@ export async function writeMergedSchedule(options = {}) {
       plusChatAvailable: plusEvents.length,
       plusChatAdded: merged.acceptedPlus.length,
       plusChatDuplicates: merged.duplicates.length,
+      manual: manualEvents.length,
+      manualAdded: acceptedManual.length,
+      manualDuplicates: manualDuplicates.length,
     },
     plusChatGeneratedAt: plusPayload?.generatedAt || "",
     events: merged.events,
@@ -197,6 +227,10 @@ export async function writeMergedSchedule(options = {}) {
     plusChatAdded: merged.acceptedPlus.length,
     plusChatDuplicates: merged.duplicates.length,
     duplicates: merged.duplicates,
+    manual: manualEvents.length,
+    manualAdded: acceptedManual.length,
+    manualDuplicates: manualDuplicates.length,
+    manualDuplicateItems: manualDuplicates,
   };
 }
 
@@ -204,8 +238,15 @@ async function runCli() {
   const result = await writeMergedSchedule();
   console.log(
     `スケジュール統合: 全${result.total}件 / Notion ${result.notion}件 / `
-    + `Plus Chat追加 ${result.plusChatAdded}件 / 重複除外 ${result.plusChatDuplicates}件 / 変更 ${result.changed ? "あり" : "なし"}`,
+    + `Plus Chat追加 ${result.plusChatAdded}件 / 重複除外 ${result.plusChatDuplicates}件 / `
+    + `手動補完 ${result.manualAdded}件 / 手動重複除外 ${result.manualDuplicates}件 / 変更 ${result.changed ? "あり" : "なし"}`,
   );
+  if (result.manualDuplicateItems?.length) {
+    console.log("公式側を優先して除外した手動補完予定:");
+    for (const item of result.manualDuplicateItems) {
+      console.log(`- ${item.date} ${item.manualTitle} -> ${item.matchedTitle}`);
+    }
+  }
   if (result.duplicates.length) {
     console.log("Notionを優先して除外したPlus Chat予定:");
     for (const item of result.duplicates) {
