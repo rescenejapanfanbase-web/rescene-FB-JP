@@ -345,9 +345,13 @@ for (const queryPage of pages) {
 
 const musicShowWins = mergeRecords(manual.musicShowWins || [], notionMusicShowWins).map(publicRecord);
 const melonRecords = mergeRecords(manual.melonRecords || [], notionMelonRecords, { matchSong: true }).map(publicRecord);
-const awardRecords = notionAwardRecords.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || Number(a.order ?? 9999) - Number(b.order ?? 9999));
+const awardRecords = mergeRecords(manual.awardRecords || [], notionAwardRecords).map(publicRecord);
+awardRecords.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || Number(a.order ?? 9999) - Number(b.order ?? 9999));
 if (melonRecords.length < (manual.melonRecords || []).length) {
   throw new Error(`Melon記録の件数がフォールバックより減少しました: ${melonRecords.length}/${manual.melonRecords.length}`);
+}
+if (awardRecords.length < (manual.awardRecords || []).length) {
+  throw new Error(`受賞歴の件数がフォールバックより減少しました: ${awardRecords.length}/${(manual.awardRecords || []).length}`);
 }
 
 musicShowWins.sort((a, b) => String(a.date).localeCompare(String(b.date)) || a.order - b.order);
