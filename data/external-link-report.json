@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T11:13:10Z",
-  "startedAt": "2026-12-09T11:13:04Z",
-  "elapsedSeconds": 5.79,
+  "generatedAt": "2026-12-09T11:57:01Z",
+  "startedAt": "2026-12-09T11:56:56Z",
+  "elapsedSeconds": 4.85,
   "summary": {
     "checked": 112,
     "ok": 105,
@@ -184,12 +184,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 21,
+          "line": 30,
           "label": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売"
         },
         {
           "file": "data/news.json",
-          "line": 37,
+          "line": 46,
           "label": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売"
         }
       ]
@@ -212,7 +212,7 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 230,
+          "line": 239,
           "label": "RESCENE JAPAN FANBASE ウェブサイト"
         },
         {
@@ -624,7 +624,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 626,
+          "line": 635,
           "label": "2026愛知・名古屋アジア競技大会の広報大使に任命！"
         }
       ]
@@ -647,7 +647,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 130,
+          "line": 139,
           "label": "D Awardsに出演決定！"
         }
       ]
@@ -670,7 +670,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 498,
+          "line": 507,
           "label": "RESCENE好きな曲アンケートを実施！"
         }
       ]
@@ -1057,7 +1057,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 338,
+          "line": 347,
           "label": "RESCENE 4th Mini Album『PULSE』の日本共同購入がスタート！"
         }
       ]
@@ -1211,12 +1211,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 76,
+          "line": 85,
           "label": "京畿道 高陽市 広報大使に任命"
         },
         {
           "file": "data/news.json",
-          "line": 732,
+          "line": 741,
           "label": "京畿道 高陽市 広報大使に任命"
         },
         {
@@ -1244,12 +1244,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 87,
+          "line": 96,
           "label": "慶尚北道 慶州市 広報大使に任命"
         },
         {
           "file": "data/news.json",
-          "line": 743,
+          "line": 752,
           "label": "慶尚北道 慶州市 広報大使に任命"
         },
         {
@@ -1277,12 +1277,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 98,
+          "line": 107,
           "label": "京畿道 水原市 広報大使に任命"
         },
         {
           "file": "data/news.json",
-          "line": 754,
+          "line": 763,
           "label": "京畿道 水原市 広報大使に任命"
         },
         {
@@ -1310,12 +1310,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 109,
+          "line": 118,
           "label": "慶尚南道 巨済市 広報大使に任命"
         },
         {
           "file": "data/news.json",
-          "line": 765,
+          "line": 774,
           "label": "慶尚南道 巨済市 広報大使に任命"
         },
         {
@@ -1366,7 +1366,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 354,
+          "line": 363,
           "label": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！"
         }
       ]
@@ -1415,7 +1415,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1796814788977&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1796817420173&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1448,7 +1448,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 290,
+          "line": 299,
           "label": "RESCENE OFFICIAL LIGHT STICK V2 予約販売が開始！"
         }
       ]
@@ -1471,12 +1471,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 10,
+          "line": 15,
           "label": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演"
         },
         {
           "file": "data/news.json",
-          "line": 26,
+          "line": 31,
           "label": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演"
         },
         {
@@ -1504,7 +1504,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 146,
+          "line": 155,
           "label": "ミナミが日本地上波ドラマで挿入歌に参加が決定！"
         }
       ]
@@ -1563,7 +1563,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 66,
+          "line": 75,
           "label": "第41回 Golden disc awardsに出演決定！"
         }
       ]
@@ -1586,7 +1586,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 226,
+          "line": 235,
           "label": "RESCENE 初の単独コンサート開催決定！"
         }
       ]
@@ -1609,12 +1609,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 43,
+          "line": 52,
           "label": "「LOVE ATTACK」がSBS「人気歌謡」リアルタイム投票1位を獲得"
         },
         {
           "file": "data/news.json",
-          "line": 699,
+          "line": 708,
           "label": "「LOVE ATTACK」がSBS「人気歌謡」リアルタイム投票1位を獲得"
         },
         {
@@ -1642,7 +1642,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 258,
+          "line": 267,
           "label": "2026 KGMAにて4つの賞を受賞！"
         }
       ]
@@ -1665,7 +1665,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 658,
+          "line": 667,
           "label": "2026 K-WORLD DREAM AWARDS(KWDA)に出演が決定！"
         },
         {
@@ -1693,7 +1693,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 450,
+          "line": 459,
           "label": "2026 KWDAにて2つの賞を受賞！"
         }
       ]
@@ -1716,7 +1716,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 386,
+          "line": 395,
           "label": "Melon Music Awards 2026(MMA)に出演が決定！"
         }
       ]
@@ -1739,7 +1739,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 322,
+          "line": 331,
           "label": "2026 MAMA AWARDSに出演決定！"
         }
       ]
@@ -1762,7 +1762,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 370,
+          "line": 379,
           "label": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPANに出演決定！"
         }
       ]
@@ -1785,12 +1785,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 142,
+          "line": 151,
           "label": "デビュー2周年広告プロジェクト"
         },
         {
           "file": "data/news.json",
-          "line": 798,
+          "line": 807,
           "label": "デビュー2周年広告プロジェクト"
         },
         {
@@ -1818,7 +1818,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 578,
+          "line": 587,
           "label": "｢LOVE ATTACK｣で初のRAKを達成！"
         }
       ]
@@ -1841,7 +1841,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 274,
+          "line": 283,
           "label": "｢With｣で初のRAKを達成！"
         }
       ]
@@ -1918,12 +1918,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 131,
+          "line": 140,
           "label": "RESCENE Debut 2nd Anniversary"
         },
         {
           "file": "data/news.json",
-          "line": 787,
+          "line": 796,
           "label": "RESCENE Debut 2nd Anniversary"
         },
         {
@@ -1969,7 +1969,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 610,
+          "line": 619,
           "label": "「Pretty Girl」で地上波音楽番組初の1位を獲得！"
         },
         {
@@ -1997,7 +1997,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 402,
+          "line": 411,
           "label": "2026 THE FACT MUSIC AWARDS (TMA)にて2つの賞を受賞！"
         }
       ]
@@ -2056,7 +2056,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 194,
+          "line": 203,
           "label": "MMA2026にて3つの賞を受賞！"
         }
       ]
@@ -2079,7 +2079,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 306,
+          "line": 315,
           "label": "2026 SBS 가요대전に出演決定！"
         }
       ]
@@ -2102,7 +2102,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 546,
+          "line": 555,
           "label": "SPOTV K-POP AWARDS(SKA)に出演が決定！"
         },
         {
@@ -2130,7 +2130,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 562,
+          "line": 571,
           "label": "Asia Artist Awards(AAA)に出演が決定！"
         },
         {
@@ -2214,12 +2214,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 54,
+          "line": 63,
           "label": "RESCENEがMelon TOP100で初の1位を記録"
         },
         {
           "file": "data/news.json",
-          "line": 710,
+          "line": 719,
           "label": "RESCENEがMelon TOP100で初の1位を記録"
         },
         {
@@ -2270,12 +2270,12 @@
         },
         {
           "file": "data/news-manual.json",
-          "line": 32,
+          "line": 41,
           "label": "RESCENEが「Pretty Girl」で音楽番組初の1位を獲得"
         },
         {
           "file": "data/news.json",
-          "line": 674,
+          "line": 683,
           "label": "「Pretty Girl」で音楽番組初の1位を獲得！"
         },
         {
@@ -2344,7 +2344,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 642,
+          "line": 651,
           "label": "第7回 島の日の広報大使に任命！"
         }
       ]
@@ -2421,7 +2421,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 162,
+          "line": 171,
           "label": "「With」で4度目の1位を獲得！"
         },
         {
@@ -2467,7 +2467,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 210,
+          "line": 219,
           "label": "「With」で2度目の1位を獲得！"
         },
         {
@@ -2531,7 +2531,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 594,
+          "line": 603,
           "label": "「LOVE ATTACK」で1位を獲得！"
         },
         {
@@ -2559,7 +2559,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 242,
+          "line": 251,
           "label": "「With」で初の1位を獲得！"
         },
         {
@@ -2605,7 +2605,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 114,
+          "line": 123,
           "label": "2026 MAMA AWARDSにて｢BEST OF NEXT賞｣を受賞！"
         }
       ]
