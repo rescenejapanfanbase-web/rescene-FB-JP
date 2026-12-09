@@ -26,6 +26,7 @@ SEO_START = "<!-- SEO-AUTO-START -->"
 SEO_END = "<!-- SEO-AUTO-END -->"
 JST = timezone(timedelta(hours=9))
 NEWS_EXTRAS: dict = {}
+NO_IMAGE_SLUGS: set = set()
 
 PAGE_META = {
     "index.html": {
@@ -266,6 +267,34 @@ def local_image(path: str) -> Path:
     return candidate if candidate.exists() else ROOT / DEFAULT_SOURCE_IMAGE
 
 
+
+def is_no_image(item: dict) -> bool:
+    if item.get("noImage"):
+        return True
+    return not str(item.get("image") or "").strip()
+
+
+def gradient_base(size=(1200, 630)) -> Image.Image:
+    width, height = size
+    stops = [(36, 18, 40), (75, 30, 66), (109, 39, 88)]
+    strip = Image.new("RGB", (width, 1))
+    pixels = strip.load()
+    for x in range(width):
+        t = x / max(width - 1, 1)
+        if t < 0.52:
+            a, b, u = stops[0], stops[1], t / 0.52
+        else:
+            a, b, u = stops[1], stops[2], (t - 0.52) / 0.48
+        pixels[x, 0] = tuple(int(a[i] + (b[i] - a[i]) * u) for i in range(3))
+    base = strip.resize(size)
+    glow = Image.new("RGBA", size, (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    gd.ellipse((width - 420, -260, width + 160, 320), fill=(200, 164, 255, 110))
+    gd.ellipse((-240, height - 300, 420, height + 200), fill=(255, 111, 174, 120))
+    glow = glow.filter(ImageFilter.GaussianBlur(120))
+    return Image.alpha_composite(base.convert("RGBA"), glow).convert("RGB")
+
+
 def font_path(bold: bool = False) -> str:
     env_key = "SEO_FONT_BOLD" if bold else "SEO_FONT_REGULAR"
     if os.environ.get(env_key):
@@ -307,12 +336,15 @@ def wrap_by_pixels(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTyp
     return lines or [text]
 
 
-def create_ogp(source: Path, output: Path, title: str, label: str) -> None:
+def create_ogp(source: Path, output: Path, title: str, label: str, base_image: Image.Image | None = None) -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
-    try:
-        base = fit_crop(Image.open(source))
-    except Exception:
-        base = Image.new("RGB", (1200, 630), "#241326")
+    if base_image is not None:
+        base = fit_crop(base_image)
+    else:
+        try:
+            base = fit_crop(Image.open(source))
+        except Exception:
+            base = Image.new("RGB", (1200, 630), "#241326")
 
     base = ImageEnhance.Contrast(base).enhance(0.88)
     base = ImageEnhance.Color(base).enhance(0.82)
@@ -491,7 +523,11 @@ def create_article_page(template: str, item: dict, output: Path) -> dict:
     section = str(item.get("categoryName") or item.get("label") or "NEWS")
     source_image = local_image(str(item.get("image") or DEFAULT_SOURCE_IMAGE))
     ogp_rel = f"assets/ogp/news/{slug}.jpg"
-    create_ogp(source_image, ROOT / ogp_rel, title, str(item.get("label") or "NEWS"))
+    no_image = is_no_image(item)
+    if no_image:
+        create_ogp(source_image, ROOT / ogp_rel, title, str(item.get("label") or "NEWS"), base_image=gradient_base())
+    else:
+        create_ogp(source_image, ROOT / ogp_rel, title, str(item.get("label") or "NEWS"))
     canonical = f"{BASE_URL}/{article_href(slug)}"
     image_url = abs_url(ogp_rel)
     meta = {"title": f"{title} | {SITE_NAME}", "description": description}
@@ -533,6 +569,22 @@ def create_article_page(template: str, item: dict, output: Path) -> dict:
         source_button = f'<a class="btn btn-primary" href="{html.escape(source_link, quote=True)}"{attrs}>{html.escape(label)} ↗</a>'
     body = render_paragraphs(item.get("body") or item.get("text") or "")
     hero_image = str(item.get("image") or "news/fanbase-site.jpg")
+    if no_image:
+        member_chips = "".join(
+            f'<span class="member-chip">{html.escape(str(member))}</span>'
+            for member in (item.get("members") or [])
+            if str(member).strip()
+        )
+        members_html = f'<span class="noimage-hero__members">{member_chips}</span>' if member_chips else ""
+        hero_html = (
+            f'<div class="article-hero article-hero--noimage" data-category="{html.escape(str(item.get("category") or "notice"), quote=True)}">'
+            f'<div class="noimage-hero"><span class="noimage-hero__badge">{html.escape(str(item.get("label") or "NEWS"))}</span>'
+            f'<p class="noimage-hero__title">{html.escape(title)}</p>'
+            f'<div class="noimage-hero__meta"><time datetime="{html.escape(published[:10] if published else "", quote=True)}">{html.escape(str(item.get("date") or ""))}</time>{members_html}</div>'
+            '<span class="noimage-hero__brand">RESCENE JAPAN FANBASE</span></div></div>'
+        )
+    else:
+        hero_html = f'<div class="article-hero"><img src="{html.escape(hero_image, quote=True)}" alt="{html.escape(title, quote=True)}" loading="eager"></div>' 
     share_title = html.escape(title, quote=True)
     share_text = html.escape(f"{item.get('date') or ''} {title}".strip(), quote=True)
     share_url = html.escape(canonical, quote=True)
@@ -543,12 +595,20 @@ def create_article_page(template: str, item: dict, output: Path) -> dict:
         f'<button class="share-button" type="button" data-share-action="line" data-share-title="{share_title}" data-share-text="{share_text}" data-share-url="{share_url}">LINE</button>'
         f'<button class="share-button" type="button" data-share-action="copy" data-share-title="{share_title}" data-share-url="{share_url}">URLコピー</button></div>'
     )
+    def related_thumb(row: dict) -> str:
+        if row.get("noImage") or safe_slug(row.get("slug")) in NO_IMAGE_SLUGS:
+            return (
+                '<span class="related-news-thumb">'
+                f'<span class="related-news-thumb__label">{html.escape(str(row.get("label") or "NEWS"))}</span></span>'
+            )
+        return f'<img src="{html.escape(str(row.get("image") or DEFAULT_SOURCE_IMAGE), quote=True)}" alt="" loading="lazy">'
+
     related_rows = (NEWS_EXTRAS.get("related") or {}).get(slug, [])
     related_html = ""
     if related_rows:
         cards = "".join(
             f'<a class="card related-news-card" href="articles/{safe_slug(row.get("slug"))}.html">'
-            f'<img src="{html.escape(str(row.get("image") or DEFAULT_SOURCE_IMAGE), quote=True)}" alt="" loading="lazy">'
+            f'{related_thumb(row)}'
             f'<div><span class="news-date">{html.escape(str(row.get("date") or ""))}</span>'
             f'<h3>{html.escape(str(row.get("title") or "関連記事"))}</h3></div></a>'
             for row in related_rows
@@ -556,7 +616,7 @@ def create_article_page(template: str, item: dict, output: Path) -> dict:
         related_html = f'<section class="related-news"><h2>関連記事</h2><div class="related-news-grid">{cards}</div></section>'
     article_html = (
         f'<article class="article-shell card" id="newsArticle">'
-        f'<div class="article-hero"><img src="{html.escape(hero_image, quote=True)}" alt="{html.escape(title, quote=True)}" loading="eager"></div>'
+        f'{hero_html}'
         f'<div class="article-body"><div class="article-meta"><time class="news-date" datetime="{html.escape(published[:10] if published else "", quote=True)}">{html.escape(str(item.get("date") or "UPDATE"))}</time><span class="badge">{html.escape(str(item.get("label") or "NEWS"))}</span></div>'
         f'<h1>{html.escape(title)}</h1><div class="article-lead">{body}</div>'
         f'<div class="article-actions">{source_button}<a class="btn btn-secondary" href="news.html">ニュース一覧へ戻る</a></div>{share_html}{related_html}</div></article>'
@@ -676,13 +736,14 @@ def main() -> None:
                 "priority": meta.get("priority", "0.5"),
             })
 
-    global NEWS_EXTRAS
+    global NEWS_EXTRAS, NO_IMAGE_SLUGS
     news_payload = json.loads((ROOT / "data/news.json").read_text(encoding="utf-8"))
     try:
         NEWS_EXTRAS = json.loads((ROOT / "data/news-extras.json").read_text(encoding="utf-8"))
     except Exception:
         NEWS_EXTRAS = {}
     news = news_payload.get("news", []) if isinstance(news_payload, dict) else news_payload
+    NO_IMAGE_SLUGS = {safe_slug(it.get("slug") or it.get("title")) for it in news if isinstance(it, dict) and is_no_image(it)}
     template = (ROOT / "article.html").read_text(encoding="utf-8")
     articles = []
     expected = set()
