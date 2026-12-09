@@ -44,3 +44,49 @@ body.page-discography .release-included a:hover{text-decoration:underline}
   body.page-discography .discography-overview-card strong.discography-overview-title{font-size:1.1rem}
   body.page-discography .edition-catalog{margin-left:0}
 }
+
+/* ==== チャートページ寄せ：コントロールパネル＋ランキング型カード（2026-12-09追加） ==== */
+/* コントロールパネル：チャートページ .chart-control-panel と同じ組み立て */
+body.page-discography .discography-control-panel{align-items:end;display:flex;flex-wrap:wrap;gap:16px 22px;justify-content:space-between}
+body.page-discography .discography-view-tabs{background:rgba(255,255,255,.035);border:1px solid var(--border);border-radius:999px;display:flex;padding:4px}
+body.page-discography .discography-view-tab{background:transparent;border:0;border-radius:999px;color:var(--muted);cursor:pointer;font:inherit;font-size:.82rem;font-weight:900;padding:9px 15px}
+body.page-discography .discography-view-tab.is-active{background:linear-gradient(120deg,var(--pink),var(--purple));color:#160b14}
+body.page-discography .discography-selectors{align-items:end;display:flex;flex:1;gap:12px;justify-content:flex-end}
+body.page-discography .discography-selector{display:flex;flex-direction:column;gap:5px;min-width:180px}
+body.page-discography .discography-selector span{color:var(--muted);font-size:.7rem;font-weight:800}
+body.page-discography .discography-selector select{appearance:none;-webkit-appearance:none;background-color:var(--card2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23ff9bc7' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-position:right 12px center;background-repeat:no-repeat;border:1px solid var(--border);border-radius:12px;color:var(--text);cursor:pointer;font:inherit;font-size:.82rem;font-weight:800;padding:10px 34px 10px 12px}
+body.page-discography .discography-control-panel .discography-sync-note{flex:1 1 100%;margin:2px 2px 0}
+
+/* 作品カードのヘッダー：ランキングカード型（大きな発売日＋コピー＋スタット） */
+body.page-discography .release-card-head{align-items:center;display:grid;gap:8px 18px;grid-template-columns:104px minmax(0,1fr) auto;margin-bottom:16px}
+body.page-discography .release-date-block{display:flex;flex-direction:column;gap:2px;min-width:0}
+body.page-discography .release-date-year{color:var(--pink-soft);font-family:Montserrat,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.14em}
+body.page-discography .release-date-day{font-family:Montserrat,sans-serif;font-size:1.9rem;font-weight:900;line-height:1.05}
+body.page-discography .release-head-copy{min-width:0}
+body.page-discography .release-card .release-head-copy .release-type{display:block;margin:0 0 4px}
+body.page-discography .release-card .release-head-copy h2{color:var(--text);font-size:1.55rem;line-height:1.25;margin:0 0 8px;overflow-wrap:anywhere}
+body.page-discography .release-card .release-head-copy .release-meta{justify-content:flex-start}
+body.page-discography .release-rank-stats{display:flex;gap:20px}
+body.page-discography .release-rank-stat{display:flex;flex-direction:column;gap:2px;max-width:190px}
+body.page-discography .release-rank-stat span{color:var(--muted);font-size:.65rem;line-height:1.45}
+body.page-discography .release-rank-stat strong{font-size:.88rem;line-height:1.4}
+
+@media(max-width:1000px){
+  body.page-discography .release-card-head{grid-template-columns:92px minmax(0,1fr)}
+  body.page-discography .release-rank-stats{grid-column:1/-1}
+}
+@media(max-width:760px){
+  body.page-discography .discography-control-panel{align-items:stretch;flex-direction:column}
+  body.page-discography .discography-view-tabs{align-self:flex-start}
+  body.page-discography .discography-selectors{display:grid;grid-template-columns:1fr 1fr;justify-content:stretch}
+  body.page-discography .discography-selector{min-width:0}
+  body.page-discography .release-date-day{font-size:1.55rem}
+  body.page-discography .release-card .release-head-copy h2{font-size:1.3rem}
+}
+@media(max-width:520px){
+  body.page-discography .discography-selectors{grid-template-columns:1fr}
+  body.page-discography .release-card-head{grid-template-columns:78px minmax(0,1fr);gap:6px 12px}
+  body.page-discography .release-date-day{font-size:1.3rem}
+  body.page-discography .release-rank-stats{flex-wrap:wrap;gap:10px 16px}
+  body.page-discography .release-rank-stat{max-width:none}
+}
