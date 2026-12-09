@@ -29,9 +29,11 @@ function merge(current = [], additions = [], { matchSong = false } = {}) {
 records.musicShowWins = merge(records.musicShowWins || [], manual.musicShowWins || []);
 records.melonRecords = merge(records.melonRecords || [], manual.melonRecords || [], { matchSong: true });
 records.melonRecords.sort((a, b) => String(a.releaseDate || "9999-99-99").localeCompare(String(b.releaseDate || "9999-99-99")) || Number(a.order ?? 9999) - Number(b.order ?? 9999));
+records.awardRecords = merge(records.awardRecords || [], manual.awardRecords || []);
+records.awardRecords.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || Number(a.order ?? 9999) - Number(b.order ?? 9999));
 records.source = String(records.source || "notion").includes("manual") ? records.source : `${records.source || "notion"}+manual-fallback`;
 records.generatedAt = new Date().toISOString();
 await writeFile("data/records.json", `${JSON.stringify(records, null, 2)}\n`, "utf8");
 await writeFile("data/records-data.js", `window.RESCENE_RECORDS = ${JSON.stringify(records, null, 2)};\n`, "utf8");
 await execFileAsync(process.execPath, ["scripts/render-record-pages.mjs"]);
-console.log(`手動フォールバックを反映しました（Melon ${records.melonRecords.length}件）。`);
+console.log(`手動フォールバックを反映しました（Melon ${records.melonRecords.length}件 / 受賞歴 ${records.awardRecords.length}件）。`);
