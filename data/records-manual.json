@@ -287,5 +287,85 @@
         }
       }
     }
+  ],
+  "awardRecords": [
+    {
+      "title": "2026 Melon Music Awards — Global TOP10",
+      "date": "2026-11-14",
+      "year": 2026,
+      "ceremony": "2026 Melon Music Awards",
+      "category": "Global TOP10",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "MMA2026（DAY1）でGlobal TOP10を受賞。",
+      "officialUrl": "https://www.soompi.com/article/1886965wpp/winners-of-melon-music-awards-2026-day-1",
+      "image": "",
+      "order": 14
+    },
+    {
+      "title": "2026 Melon Music Awards — Hot Trend",
+      "date": "2026-11-14",
+      "year": 2026,
+      "ceremony": "2026 Melon Music Awards",
+      "category": "Hot Trend",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "MMA2026（DAY1）でHot Trend賞を受賞。",
+      "officialUrl": "https://www.soompi.com/article/1886965wpp/winners-of-melon-music-awards-2026-day-1",
+      "image": "",
+      "order": 15
+    },
+    {
+      "title": "2026 Melon Music Awards — KakaoBank Everyone's Star",
+      "date": "2026-11-14",
+      "year": 2026,
+      "ceremony": "2026 Melon Music Awards",
+      "category": "KakaoBank Everyone's Star",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "ファン投票で選ばれる人気賞「KakaoBank Everyone's Star」を受賞。MMA2026では3冠を達成した。",
+      "officialUrl": "https://www.soompi.com/article/1886965wpp/winners-of-melon-music-awards-2026-day-1",
+      "image": "",
+      "order": 16
+    },
+    {
+      "title": "2026 MAMA AWARDS — Fans' Choice Top 10（女性部門）",
+      "date": "2026-11-20",
+      "year": 2026,
+      "ceremony": "2026 MAMA AWARDS",
+      "category": "Fans' Choice Top 10（女性部門）",
+      "recipient": "RESCENE",
+      "status": "nominated",
+      "description": "Fans' Choice女性部門のTop 10候補にノミネート。",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999
+    },
+    {
+      "title": "Hanteo Music Awards 2025 — Rookie of the Year（女性部門）",
+      "date": "",
+      "year": 2025,
+      "ceremony": "Hanteo Music Awards 2025",
+      "category": "Rookie of the Year（女性部門）",
+      "recipient": "RESCENE",
+      "status": "nominated",
+      "description": "新人賞（女性部門）にノミネート。",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999
+    },
+    {
+      "title": "AAA 2024 — Popularity Award（アイドルグループ女性部門）",
+      "date": "",
+      "year": 2024,
+      "ceremony": "AAA 2024",
+      "category": "Popularity Award（アイドルグループ女性部門）",
+      "recipient": "RESCENE",
+      "status": "nominated",
+      "description": "人気賞（アイドルグループ女性部門）にノミネート。",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999
+    }
   ]
 }
