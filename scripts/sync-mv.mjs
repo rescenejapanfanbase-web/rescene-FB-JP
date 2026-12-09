@@ -254,6 +254,28 @@ try {
   notionRows = fallbackOverrides(previous);
 }
 
+// Manual supplements (data/mv-manual.json): treated like Notion rows set to 表示.
+// Notion takes precedence when the same videoId is registered there.
+const manualMvRows = (await readJson("data/mv-manual.json", [])).map((entry, index) => ({
+  videoId: entry.videoId,
+  state: "表示",
+  title: entry.title || "",
+  displayTitle: entry.title || "",
+  kind: entry.kind || "OFFICIAL MV",
+  group: entry.kind && entry.kind !== "OFFICIAL MV" ? "SPECIAL / OST" : "OFFICIAL MV",
+  date: entry.date || "",
+  uploaded: null,
+  imagePath: "",
+  order: Number(entry.order) || (index + 1) * 10,
+  note: entry.note || "",
+  notionUrl: "",
+  source: "manual",
+})).filter((row) => /^[A-Za-z0-9_-]{11}$/.test(row.videoId || ""));
+const notionRowIds = new Set(notionRows.map((row) => row.videoId));
+for (const row of manualMvRows) {
+  if (!notionRowIds.has(row.videoId)) notionRows.push(row);
+}
+
 const notionMap = new Map(notionRows.map((row) => [row.videoId, row]));
 const excluded = new Set(notionRows.filter((row) => row.state === "除外").map((row) => row.videoId));
 const items = [];
@@ -302,7 +324,7 @@ for (const row of notionRows) {
     note: row.note,
     order: row.order,
     autoDetected: false,
-    source: "notion",
+    source: row.source || "notion",
     notionUrl: row.notionUrl,
   });
 }

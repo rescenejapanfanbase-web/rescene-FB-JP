@@ -1,5 +1,5 @@
 window.RESCENE_MV = {
-  "generatedAt": "2026-12-07T23:11:33.273Z",
+  "generatedAt": "2026-12-09T10:33:27.669995Z",
   "source": "youtube+notion",
   "youtubeGeneratedAt": "2026-12-09T05:32:21.544Z",
   "dataSourceId": "e85d399d-5506-4ab3-8355-e94325fbf5b1",
@@ -10,15 +10,34 @@ window.RESCENE_MV = {
     "2024"
   ],
   "stats": {
-    "total": 15,
-    "official": 10,
+    "total": 17,
+    "official": 12,
     "special": 5,
     "autoDetected": 0,
-    "notionManaged": 15,
+    "notionManaged": 17,
     "excluded": 0,
-    "pendingCandidates": 20
+    "pendingCandidates": 18
   },
   "items": [
+    {
+      "videoId": "pey3E47eSc8",
+      "anchor": "mv-with-esc8",
+      "title": "With",
+      "sourceTitle": "RESCENE (리센느) 'With' Official MV",
+      "url": "https://www.youtube.com/watch?v=pey3E47eSc8",
+      "thumbnail": "assets/mv/youtube/pey3E47eSc8.jpg",
+      "date": "2026-11-03",
+      "year": "2026",
+      "publishedAt": "2026-11-03T00:00:00.000Z",
+      "kind": "OFFICIAL MV",
+      "badge": "OFFICIAL MV",
+      "type": "official",
+      "note": "",
+      "order": 10,
+      "autoDetected": false,
+      "source": "manual",
+      "notionUrl": ""
+    },
     {
       "videoId": "qZlu2j2SiBA",
       "anchor": "mv-pretty-girl",
@@ -75,6 +94,25 @@ window.RESCENE_MV = {
       "autoDetected": false,
       "source": "notion",
       "notionUrl": "https://app.notion.com/p/Busy-Boy-3a3229d219da81bca353d652f0bb3d2e"
+    },
+    {
+      "videoId": "ou2Y2vGKCyY",
+      "anchor": "mv-pinball-kcyy",
+      "title": "ピンボール (Pinball)",
+      "sourceTitle": "RESCENE (리센느) 'ピンボール (Pinball)' MV",
+      "url": "https://www.youtube.com/watch?v=ou2Y2vGKCyY",
+      "thumbnail": "assets/mv/youtube/ou2Y2vGKCyY.jpg",
+      "date": "2026-01-20",
+      "year": "2026",
+      "publishedAt": "2026-01-20T00:00:00.000Z",
+      "kind": "OFFICIAL MV",
+      "badge": "OFFICIAL MV",
+      "type": "official",
+      "note": "",
+      "order": 35,
+      "autoDetected": false,
+      "source": "manual",
+      "notionUrl": ""
     },
     {
       "videoId": "MC6-82GRK5I",
@@ -305,4 +343,4 @@ window.RESCENE_MV = {
       "notionUrl": "https://app.notion.com/p/YoYo-3a3229d219da8150a151e22bf65ad5de"
     }
   ]
-};
+}
