@@ -1,16 +1,9 @@
 {
-  "generatedAt": "2026-12-06T17:01:08.642Z",
+  "generatedAt": "2026-12-09T07:31:54.222Z",
   "source": "notion",
   "dataSourceId": "8f582d52-96eb-4148-a24b-add07379ee07",
   "notionDatabaseUrl": "https://app.notion.com/p/ca4fadead9d64128a5e8dc9730e0033d",
   "categories": [
-    {
-      "key": "special",
-      "notionName": "スペシャル／デジタル",
-      "kicker": "SPECIAL & DIGITAL SINGLE",
-      "title": "スペシャル・デジタルシングル",
-      "description": "日本語版、英語版、コラボ、配信シングルをまとめています。"
-    },
     {
       "key": "mini",
       "notionName": "ミニアルバム",
@@ -19,18 +12,18 @@
       "description": "RESCENEのミニアルバムを新しい順に掲載しています。"
     },
     {
-      "key": "full",
-      "notionName": "フルアルバム",
-      "kicker": "FULL ALBUM",
-      "title": "フルアルバム",
-      "description": "フルアルバムがリリースされた際に掲載します。"
-    },
-    {
       "key": "single",
       "notionName": "シングルアルバム",
       "kicker": "SINGLE ALBUM",
       "title": "シングルアルバム",
       "description": "フィジカル・デビュー作品を含むシングルアルバム。"
+    },
+    {
+      "key": "special",
+      "notionName": "スペシャル／デジタル",
+      "kicker": "SPECIAL & DIGITAL SINGLE",
+      "title": "スペシャル・デジタルシングル",
+      "description": "日本語版、英語版、コラボ、配信シングルをまとめています。"
     },
     {
       "key": "ost",
@@ -45,9 +38,367 @@
       "kicker": "FEATURING & COLLABORATIONS",
       "title": "Featuring・参加楽曲",
       "description": "RESCENEメンバーが他アーティストの楽曲に参加したフィーチャリング作品をまとめています。"
+    },
+    {
+      "key": "full",
+      "notionName": "フルアルバム",
+      "kicker": "FULL ALBUM",
+      "title": "フルアルバム",
+      "description": "フルアルバムがリリースされた際に掲載します。"
     }
   ],
   "releases": [
+    {
+      "anchor": "release-pulse",
+      "slug": "pulse",
+      "title": "PULSE",
+      "releaseDate": "2026-11-03",
+      "category": "mini",
+      "categoryName": "ミニアルバム",
+      "mark": "04",
+      "badge": "MINI ALBUM",
+      "type": "4th MINI ALBUM",
+      "description": "｢ムスク｣の香りをメインにした作品。\n5曲を収録した4th Mini Album。",
+      "tracks": [
+        {
+          "no": "01",
+          "title": "FINEST THING",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "02",
+          "title": "WITH",
+          "video": "https://youtu.be/pey3E47eSc8?si=bPDY2K1aXB0y6k1-",
+          "note": ""
+        },
+        {
+          "no": "03",
+          "title": "백화요란(INSIDE OUT)",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "04",
+          "title": "MEME",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "05",
+          "title": "DRAGON",
+          "video": "",
+          "note": "TRACK"
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/pulse-ep/6828335122",
+      "spotify": "https://open.spotify.com/prerelease/0bzZk1q9pdCEUSGm2tNGBO?si=8c9hwE33QA2LA2ySxoHjwQ&utm_source=copy-link&dlsi=b0ab2604f7b84553&nd=1&utm_medium=organic&_branch_referrer=H4sIAAAAAAAAA83OwU6DQBSF4ae57AQ6Q7E1IQal1IXRNK0bN2QYLgUZZsbLEMRFn91Q4zu4PudPvsY5O9wFwWCNa%2BvZF9b6qtVdcG%2FJVKN0ibGoPWBRPSpVjKSSZkmAp8ByYPky%2B3%2B1ND2w3BISKhQDAsvD8vu9W31ubfW4ezvue%2BZe9g%2BvwPOhBZ5t5LaZdpwfUvacsvn4ZZ4%2BpgOweHR9MZiRJALPpLHzzaICFlfqGpahKFkcRvVtuYnWa34VCqVKIbv%2FqwQW6wp4tvIushFao0rc1DqH5NUo3EiYGDoL3UrvQlgjUavPRUlmGpCS0%2B%2F1B7dZfImzAQAA&product=open&%24full_url=https%3A%2F%2Fopen.spotify.com%2Fprerelease%2F0bzZk1q9pdCEUSGm2tNGBO%3Fsi%3D8c9hwE33QA2LA2ySxoHjwQ%26utm_source%3Dcopy-link%26dlsi%3Db0ab2604f7b84553&~channel=twitter&feature=organic&_branch_match_id=1622870692964582996",
+      "cover": "",
+      "order": 9999,
+      "published": true,
+      "notionPageId": "3f7229d2-19da-80af-9e25-e88a692fed00",
+      "notionUrl": "https://app.notion.com/p/PULSE-3f7229d219da80af9e25e88a692fed00",
+      "editions": [
+        {
+          "catalogNo": "CMCC12484",
+          "format": "CD",
+          "version": "Standard ver."
+        },
+        {
+          "catalogNo": "CMCC12487",
+          "format": "ミュージックカード",
+          "version": "Guardian ver."
+        },
+        {
+          "catalogNo": "CMCC12491",
+          "format": "CD",
+          "version": "Wappen ver."
+        }
+      ]
+    },
+    {
+      "anchor": "release-lip-bomb",
+      "slug": "lip-bomb",
+      "title": "lip bomb",
+      "releaseDate": "2025-11-25",
+      "category": "mini",
+      "categoryName": "ミニアルバム",
+      "mark": "03",
+      "badge": "MINI ALBUM",
+      "type": "3RD MINI ALBUM",
+      "description": "メインの香りに｢Berry｣を掲げた作品。\n5曲を収録した3rd Mini Album。",
+      "tracks": [
+        {
+          "no": "01",
+          "title": "Heart Drop",
+          "video": "https://www.youtube.com/watch?v=ByX8EZq8500",
+          "note": ""
+        },
+        {
+          "no": "02",
+          "title": "Bloom",
+          "video": "https://www.youtube.com/watch?v=MC6-82GRK5I",
+          "note": ""
+        },
+        {
+          "no": "03",
+          "title": "Love Echo",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "04",
+          "title": "Hello XO",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "05",
+          "title": "MVP",
+          "video": "",
+          "note": "TRACK"
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/lip-bomb-ep/1852644693",
+      "spotify": "https://open.spotify.com/album/3H7MTJVprjcvlvCeQdRe1H",
+      "cover": "",
+      "order": 10,
+      "published": true,
+      "notionPageId": "3a3229d2-19da-81ae-8d79-c91841202c2f",
+      "notionUrl": "https://app.notion.com/p/lip-bomb-3a3229d219da81ae8d79c91841202c2f",
+      "editions": [
+        {
+          "catalogNo": "L200003485",
+          "format": "CD",
+          "version": "通常盤"
+        },
+        {
+          "catalogNo": "L200003499",
+          "format": "ミュージックカード",
+          "version": "photocard ver."
+        }
+      ]
+    },
+    {
+      "anchor": "release-glow-up",
+      "slug": "glow-up",
+      "title": "Glow Up",
+      "releaseDate": "2025-02-05",
+      "category": "mini",
+      "categoryName": "ミニアルバム",
+      "mark": "02",
+      "badge": "MINI ALBUM",
+      "type": "2ND MINI ALBUM",
+      "description": "澄んだ石けんの香りをメインにした作品。\n5曲を収録した2nd Mini Album。",
+      "tracks": [
+        {
+          "no": "01",
+          "title": "CRASH",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "02",
+          "title": "Glow Up",
+          "video": "https://www.youtube.com/watch?v=h0xUtrb_JBc",
+          "note": ""
+        },
+        {
+          "no": "03",
+          "title": "Going on",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "04",
+          "title": "In my lotion",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "05",
+          "title": "Cotton Candy",
+          "video": "",
+          "note": "TRACK"
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/glow-up-ep/1794040636",
+      "spotify": "https://open.spotify.com/intl-ja/album/0Ka3xa6oOWmW1hIjjjxEW0",
+      "cover": "",
+      "order": 20,
+      "published": true,
+      "notionPageId": "3a3229d2-19da-812c-8e24-d3565c584012",
+      "notionUrl": "https://app.notion.com/p/Glow-Up-3a3229d219da812c8e24d3565c584012",
+      "editions": [
+        {
+          "catalogNo": "L200003199",
+          "format": "CD",
+          "version": "We Ver."
+        },
+        {
+          "catalogNo": "L200003200",
+          "format": "CD",
+          "version": "Me Ver."
+        },
+        {
+          "catalogNo": "L200003226",
+          "format": "ミュージックカード",
+          "version": "WE Ver.(QR Ver.)"
+        },
+        {
+          "catalogNo": "L200003227",
+          "format": "ミュージックカード",
+          "version": "ME Ver.(QR Ver.)"
+        }
+      ]
+    },
+    {
+      "anchor": "release-scenedrome",
+      "slug": "scenedrome",
+      "title": "SCENEDROME",
+      "releaseDate": "2024-08-27",
+      "category": "mini",
+      "categoryName": "ミニアルバム",
+      "mark": "01",
+      "badge": "MINI ALBUM",
+      "type": "1ST MINI ALBUM",
+      "description": "海のAmbergris(アンバーグリス)の香りをテーマにした作品。\n4曲を収録した1st Mini Album。",
+      "tracks": [
+        {
+          "no": "01",
+          "title": "Lucky you",
+          "video": "",
+          "note": "TRACK"
+        },
+        {
+          "no": "02",
+          "title": "LOVE ATTACK",
+          "video": "https://www.youtube.com/watch?v=9XttLI0oH0I",
+          "note": ""
+        },
+        {
+          "no": "03",
+          "title": "New World",
+          "video": "https://www.youtube.com/watch?v=QNXeGm-Wkms",
+          "note": ""
+        },
+        {
+          "no": "04",
+          "title": "Pinball",
+          "video": "https://www.youtube.com/watch?v=B8JJ8RNM-60",
+          "note": ""
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/scenedrome-ep/1764485168",
+      "spotify": "https://open.spotify.com/album/0msC9kyzmtznRwIxwafISH",
+      "cover": "",
+      "order": 30,
+      "published": true,
+      "notionPageId": "3a3229d2-19da-81a7-9e41-fff1de9808ed",
+      "notionUrl": "https://app.notion.com/p/SCENEDROME-3a3229d219da81a79e41fff1de9808ed",
+      "editions": [
+        {
+          "catalogNo": "L200003057",
+          "format": "CD",
+          "version": "通常盤"
+        },
+        {
+          "catalogNo": "L200003058",
+          "format": "ミュージックカード",
+          "version": "PLVE Ver."
+        }
+      ]
+    },
+    {
+      "anchor": "release-dearest",
+      "slug": "dearest",
+      "title": "Dearest",
+      "releaseDate": "2025-07-02",
+      "category": "single",
+      "categoryName": "シングルアルバム",
+      "mark": "02",
+      "badge": "SINGLE ALBUM",
+      "type": "2ND SINGLE ALBUM",
+      "description": "雨に濡れた草葉の香りをメインにした作品。\n2曲を収録した2nd Single Album。",
+      "tracks": [
+        {
+          "no": "01",
+          "title": "Deja Vu",
+          "video": "https://www.youtube.com/watch?v=ZbO9PBdFRdc",
+          "note": ""
+        },
+        {
+          "no": "02",
+          "title": "Mood",
+          "video": "https://www.youtube.com/watch?v=v5we0mJpoDM",
+          "note": ""
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/dearest-single/1822439985",
+      "spotify": "https://open.spotify.com/intl-ja/album/2oXZPVj5JczGoUR82tc28h",
+      "cover": "",
+      "order": 10,
+      "published": true,
+      "notionPageId": "3a3229d2-19da-81aa-87e7-d8fb2a4e4eed",
+      "notionUrl": "https://app.notion.com/p/Dearest-3a3229d219da81aa87e7d8fb2a4e4eed",
+      "editions": [
+        {
+          "catalogNo": "L200003353",
+          "format": "CD",
+          "version": "通常盤"
+        },
+        {
+          "catalogNo": "L200003359",
+          "format": "ミュージックカード",
+          "version": "QR Ver."
+        }
+      ]
+    },
+    {
+      "anchor": "release-rescene",
+      "slug": "rescene",
+      "title": "Re:Scene",
+      "releaseDate": "2024-03-26",
+      "category": "single",
+      "categoryName": "シングルアルバム",
+      "mark": "01",
+      "badge": "SINGLE ALBUM",
+      "type": "1ST SINGLE ALBUM",
+      "description": "フローラルの香りをメインにしたRESCENEのデビューを飾った1st Single Album。",
+      "tracks": [
+        {
+          "no": "01",
+          "title": "YoYo",
+          "video": "https://www.youtube.com/watch?v=uDYy2UyO1X4",
+          "note": ""
+        },
+        {
+          "no": "02",
+          "title": "UhUh",
+          "video": "https://www.youtube.com/watch?v=zpSejlkSXLA",
+          "note": ""
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/re-scene-single/1737172693",
+      "spotify": "https://open.spotify.com/intl-ja/album/1C78MdRvc88435lTnGxGUF",
+      "cover": "",
+      "order": 20,
+      "published": true,
+      "notionPageId": "3a3229d2-19da-8103-bcbe-e3dd4f6fbbdd",
+      "notionUrl": "https://app.notion.com/p/Re-Scene-3a3229d219da8103bcbee3dd4f6fbbdd",
+      "editions": [
+        {
+          "catalogNo": "L200002907",
+          "format": "CD",
+          "version": "通常盤"
+        },
+        {
+          "catalogNo": "L200002935",
+          "format": "ミュージックカード",
+          "version": "PLVE ver."
+        }
+      ]
+    },
     {
       "anchor": "release-pierrot-laughs-at-us",
       "slug": "pierrot-laughs-at-us",
@@ -217,6 +568,64 @@
       "notionUrl": "https://app.notion.com/p/Pinball-3a3229d219da81659e4ff3a793343101"
     },
     {
+      "anchor": "release-heart-drop",
+      "slug": "heart-drop",
+      "title": "Heart Drop",
+      "releaseDate": "2025-11-06",
+      "category": "special",
+      "categoryName": "スペシャル／デジタル",
+      "mark": "RS",
+      "badge": "PRE-RELEASE SINGLE",
+      "type": "PRE-RELEASE SINGLE",
+      "description": "3rdミニアルバム「lip bomb」に先駆けて公開された先行シングル。",
+      "tracks": [
+        {
+          "no": "01",
+          "note": "",
+          "title": "Heart Drop",
+          "video": "https://www.youtube.com/watch?v=ByX8EZq8500"
+        }
+      ],
+      "appleMusic": "",
+      "spotify": "",
+      "cover": "",
+      "order": 9999,
+      "published": true,
+      "includedIn": "lip bomb",
+      "includedInAnchor": "release-lip-bomb"
+    },
+    {
+      "anchor": "release-dearest-sped-up",
+      "slug": "dearest-sped-up",
+      "title": "Dearest (Sped Up Version)",
+      "releaseDate": "2025-07-09",
+      "category": "special",
+      "categoryName": "スペシャル／デジタル",
+      "mark": "RS",
+      "badge": "SPED UP VERSION",
+      "type": "DIGITAL SINGLE",
+      "description": "2ndシングルアルバム「Dearest」収録曲のSped Upバージョンを収めたデジタルシングル。",
+      "tracks": [
+        {
+          "no": "01",
+          "note": "TRACK",
+          "title": "Deja Vu (Sped Up Version)",
+          "video": ""
+        },
+        {
+          "no": "02",
+          "note": "TRACK",
+          "title": "Mood (Sped Up Version)",
+          "video": ""
+        }
+      ],
+      "appleMusic": "",
+      "spotify": "",
+      "cover": "",
+      "order": 9999,
+      "published": true
+    },
+    {
       "anchor": "release-glow-up-english",
       "slug": "glow-up-english",
       "title": "Glow Up (English Version)",
@@ -298,268 +707,31 @@
       "notionUrl": "https://app.notion.com/p/YoYo-Japanese-Version-3a3229d219da815a9b48ed96a6598a50"
     },
     {
-      "anchor": "release-pulse",
-      "slug": "pulse",
-      "title": "PULSE",
-      "releaseDate": "2026-11-03",
-      "category": "mini",
-      "categoryName": "ミニアルバム",
-      "mark": "04",
-      "badge": "MINI ALBUM",
-      "type": "4th MINI ALBUM",
-      "description": "｢ムスク｣の香りをメインにした作品。\n5曲を収録した4th Mini Album。",
+      "anchor": "release-yoyo",
+      "slug": "yoyo",
+      "title": "YoYo",
+      "releaseDate": "2024-02-29",
+      "category": "special",
+      "categoryName": "スペシャル／デジタル",
+      "mark": "RS",
+      "badge": "PRE-RELEASE SINGLE",
+      "type": "PRE-DEBUT SINGLE",
+      "description": "1stシングルアルバム「Re:Scene」に先駆けて公開されたプレデビューシングル。",
       "tracks": [
         {
           "no": "01",
-          "title": "FINEST THING",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "02",
-          "title": "WITH",
-          "video": "https://youtu.be/pey3E47eSc8?si=bPDY2K1aXB0y6k1-",
-          "note": ""
-        },
-        {
-          "no": "03",
-          "title": "백화요란(INSIDE OUT)",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "04",
-          "title": "MEME",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "05",
-          "title": "DRAGON",
-          "video": "",
-          "note": "TRACK"
+          "note": "",
+          "title": "YoYo",
+          "video": "https://www.youtube.com/watch?v=uDYy2UyO1X4"
         }
       ],
-      "appleMusic": "https://music.apple.com/jp/album/pulse-ep/6828335122",
-      "spotify": "https://open.spotify.com/prerelease/0bzZk1q9pdCEUSGm2tNGBO?si=8c9hwE33QA2LA2ySxoHjwQ&utm_source=copy-link&dlsi=b0ab2604f7b84553&nd=1&utm_medium=organic&_branch_referrer=H4sIAAAAAAAAA83OwU6DQBSF4ae57AQ6Q7E1IQal1IXRNK0bN2QYLgUZZsbLEMRFn91Q4zu4PudPvsY5O9wFwWCNa%2BvZF9b6qtVdcG%2FJVKN0ibGoPWBRPSpVjKSSZkmAp8ByYPky%2B3%2B1ND2w3BISKhQDAsvD8vu9W31ubfW4ezvue%2BZe9g%2BvwPOhBZ5t5LaZdpwfUvacsvn4ZZ4%2BpgOweHR9MZiRJALPpLHzzaICFlfqGpahKFkcRvVtuYnWa34VCqVKIbv%2FqwQW6wp4tvIushFao0rc1DqH5NUo3EiYGDoL3UrvQlgjUavPRUlmGpCS0%2B%2F1B7dZfImzAQAA&product=open&%24full_url=https%3A%2F%2Fopen.spotify.com%2Fprerelease%2F0bzZk1q9pdCEUSGm2tNGBO%3Fsi%3D8c9hwE33QA2LA2ySxoHjwQ%26utm_source%3Dcopy-link%26dlsi%3Db0ab2604f7b84553&~channel=twitter&feature=organic&_branch_match_id=1622870692964582996",
+      "appleMusic": "",
+      "spotify": "",
       "cover": "",
       "order": 9999,
       "published": true,
-      "notionPageId": "3f7229d2-19da-80af-9e25-e88a692fed00",
-      "notionUrl": "https://app.notion.com/p/PULSE-3f7229d219da80af9e25e88a692fed00"
-    },
-    {
-      "anchor": "release-lip-bomb",
-      "slug": "lip-bomb",
-      "title": "lip bomb",
-      "releaseDate": "2025-11-25",
-      "category": "mini",
-      "categoryName": "ミニアルバム",
-      "mark": "03",
-      "badge": "MINI ALBUM",
-      "type": "3RD MINI ALBUM",
-      "description": "メインの香りに｢Berry｣を掲げた作品。\n5曲を収録した3rd Mini Album。",
-      "tracks": [
-        {
-          "no": "01",
-          "title": "Heart Drop",
-          "video": "https://www.youtube.com/watch?v=ByX8EZq8500",
-          "note": ""
-        },
-        {
-          "no": "02",
-          "title": "Bloom",
-          "video": "https://www.youtube.com/watch?v=MC6-82GRK5I",
-          "note": ""
-        },
-        {
-          "no": "03",
-          "title": "Love Echo",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "04",
-          "title": "Hello XO",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "05",
-          "title": "MVP",
-          "video": "",
-          "note": "TRACK"
-        }
-      ],
-      "appleMusic": "https://music.apple.com/jp/album/lip-bomb-ep/1852644693",
-      "spotify": "https://open.spotify.com/album/3H7MTJVprjcvlvCeQdRe1H",
-      "cover": "",
-      "order": 10,
-      "published": true,
-      "notionPageId": "3a3229d2-19da-81ae-8d79-c91841202c2f",
-      "notionUrl": "https://app.notion.com/p/lip-bomb-3a3229d219da81ae8d79c91841202c2f"
-    },
-    {
-      "anchor": "release-glow-up",
-      "slug": "glow-up",
-      "title": "Glow Up",
-      "releaseDate": "2025-02-05",
-      "category": "mini",
-      "categoryName": "ミニアルバム",
-      "mark": "02",
-      "badge": "MINI ALBUM",
-      "type": "2ND MINI ALBUM",
-      "description": "澄んだ石けんの香りをメインにした作品。\n5曲を収録した2nd Mini Album。",
-      "tracks": [
-        {
-          "no": "01",
-          "title": "CRASH",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "02",
-          "title": "Glow Up",
-          "video": "https://www.youtube.com/watch?v=h0xUtrb_JBc",
-          "note": ""
-        },
-        {
-          "no": "03",
-          "title": "Going on",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "04",
-          "title": "In my lotion",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "05",
-          "title": "Cotton Candy",
-          "video": "",
-          "note": "TRACK"
-        }
-      ],
-      "appleMusic": "https://music.apple.com/jp/album/glow-up-ep/1794040636",
-      "spotify": "https://open.spotify.com/intl-ja/album/0Ka3xa6oOWmW1hIjjjxEW0",
-      "cover": "",
-      "order": 20,
-      "published": true,
-      "notionPageId": "3a3229d2-19da-812c-8e24-d3565c584012",
-      "notionUrl": "https://app.notion.com/p/Glow-Up-3a3229d219da812c8e24d3565c584012"
-    },
-    {
-      "anchor": "release-scenedrome",
-      "slug": "scenedrome",
-      "title": "SCENEDROME",
-      "releaseDate": "2024-08-27",
-      "category": "mini",
-      "categoryName": "ミニアルバム",
-      "mark": "01",
-      "badge": "MINI ALBUM",
-      "type": "1ST MINI ALBUM",
-      "description": "海のAmbergris(アンバーグリス)の香りをテーマにした作品。\n4曲を収録した1st Mini Album。",
-      "tracks": [
-        {
-          "no": "01",
-          "title": "Lucky you",
-          "video": "",
-          "note": "TRACK"
-        },
-        {
-          "no": "02",
-          "title": "LOVE ATTACK",
-          "video": "https://www.youtube.com/watch?v=9XttLI0oH0I",
-          "note": ""
-        },
-        {
-          "no": "03",
-          "title": "New World",
-          "video": "https://www.youtube.com/watch?v=QNXeGm-Wkms",
-          "note": ""
-        },
-        {
-          "no": "04",
-          "title": "Pinball",
-          "video": "https://www.youtube.com/watch?v=B8JJ8RNM-60",
-          "note": ""
-        }
-      ],
-      "appleMusic": "https://music.apple.com/jp/album/scenedrome-ep/1764485168",
-      "spotify": "https://open.spotify.com/album/0msC9kyzmtznRwIxwafISH",
-      "cover": "",
-      "order": 30,
-      "published": true,
-      "notionPageId": "3a3229d2-19da-81a7-9e41-fff1de9808ed",
-      "notionUrl": "https://app.notion.com/p/SCENEDROME-3a3229d219da81a79e41fff1de9808ed"
-    },
-    {
-      "anchor": "release-dearest",
-      "slug": "dearest",
-      "title": "Dearest",
-      "releaseDate": "2025-07-02",
-      "category": "single",
-      "categoryName": "シングルアルバム",
-      "mark": "02",
-      "badge": "SINGLE ALBUM",
-      "type": "2ND SINGLE ALBUM",
-      "description": "雨に濡れた草葉の香りをメインにした作品。\n2曲を収録した2nd Single Album。",
-      "tracks": [
-        {
-          "no": "01",
-          "title": "Deja Vu",
-          "video": "https://www.youtube.com/watch?v=ZbO9PBdFRdc",
-          "note": ""
-        },
-        {
-          "no": "02",
-          "title": "Mood",
-          "video": "https://www.youtube.com/watch?v=v5we0mJpoDM",
-          "note": ""
-        }
-      ],
-      "appleMusic": "https://music.apple.com/jp/album/dearest-single/1822439985",
-      "spotify": "https://open.spotify.com/intl-ja/album/2oXZPVj5JczGoUR82tc28h",
-      "cover": "",
-      "order": 10,
-      "published": true,
-      "notionPageId": "3a3229d2-19da-81aa-87e7-d8fb2a4e4eed",
-      "notionUrl": "https://app.notion.com/p/Dearest-3a3229d219da81aa87e7d8fb2a4e4eed"
-    },
-    {
-      "anchor": "release-rescene",
-      "slug": "rescene",
-      "title": "Re:Scene",
-      "releaseDate": "2024-03-26",
-      "category": "single",
-      "categoryName": "シングルアルバム",
-      "mark": "01",
-      "badge": "SINGLE ALBUM",
-      "type": "1ST SINGLE ALBUM",
-      "description": "フローラルの香りをメインにしたRESCENEのデビューを飾った1st Single Album。",
-      "tracks": [
-        {
-          "no": "01",
-          "title": "YoYo",
-          "video": "https://www.youtube.com/watch?v=uDYy2UyO1X4",
-          "note": ""
-        },
-        {
-          "no": "02",
-          "title": "UhUh",
-          "video": "https://www.youtube.com/watch?v=zpSejlkSXLA",
-          "note": ""
-        }
-      ],
-      "appleMusic": "https://music.apple.com/jp/album/re-scene-single/1737172693",
-      "spotify": "https://open.spotify.com/intl-ja/album/1C78MdRvc88435lTnGxGUF",
-      "cover": "",
-      "order": 20,
-      "published": true,
-      "notionPageId": "3a3229d2-19da-8103-bcbe-e3dd4f6fbbdd",
-      "notionUrl": "https://app.notion.com/p/Re-Scene-3a3229d219da8103bcbee3dd4f6fbbdd"
+      "includedIn": "Re:Scene",
+      "includedInAnchor": "release-rescene"
     },
     {
       "anchor": "release-magic-from-hexed-korean-single-version",

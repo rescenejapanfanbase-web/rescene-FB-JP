@@ -1,0 +1,46 @@
+/* ディスコグラフィページ専用スタイル（韓国チャートページの型に準拠） */
+body.page-discography .discography-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+body.page-discography .discography-overview-card{display:flex;flex-direction:column;justify-content:center;min-height:142px;padding:22px}
+body.page-discography .discography-overview-card small{color:var(--pink-soft);font-size:.72rem;letter-spacing:.12em}
+body.page-discography .discography-overview-card strong{font-size:2rem;line-height:1.15;margin:7px 0;overflow-wrap:anywhere}
+body.page-discography .discography-overview-card strong.discography-overview-title{font-size:1.45rem}
+body.page-discography .discography-overview-card strong.discography-overview-time{font-size:1rem;line-height:1.45}
+body.page-discography .discography-overview-card span{color:var(--muted);font-size:.82rem}
+
+body.page-discography .discography-control-panel{padding:18px 20px}
+body.page-discography .discography-control-head{align-items:baseline;display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:14px}
+body.page-discography .discography-control-title{font-size:.95rem;font-weight:900}
+body.page-discography .discography-control-panel .filter-row{margin-bottom:0}
+body.page-discography .discography-control-panel .discography-sync-note{margin:14px 2px 0}
+
+body.page-discography .badge-mv{background:linear-gradient(120deg,var(--pink),var(--purple));color:#160b14}
+body.page-discography .release-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+body.page-discography .release-stat{background:var(--soft-bg);border:1px solid var(--border);border-radius:14px;flex:1 1 150px;padding:12px}
+body.page-discography .release-stat span{color:var(--muted);display:block;font-size:.65rem;line-height:1.5}
+body.page-discography .release-stat strong{display:block;font-size:.88rem;margin-top:3px}
+
+body.page-discography .release-editions{margin-top:18px}
+body.page-discography .release-editions-label{color:var(--pink-soft);font-size:.68rem;font-weight:900;letter-spacing:.12em}
+body.page-discography .release-editions ul{display:grid;gap:8px;list-style:none;margin:10px 0 0;padding:0}
+body.page-discography .release-editions li{align-items:center;background:var(--soft-bg);border:1px solid var(--border);border-radius:12px;display:flex;flex-wrap:wrap;gap:8px 12px;padding:9px 12px}
+body.page-discography .edition-format{border:1px solid var(--border);border-radius:999px;font-size:.68rem;font-weight:900;padding:4px 9px;white-space:nowrap}
+body.page-discography .edition-version{font-size:.8rem;font-weight:700}
+body.page-discography .edition-catalog{color:var(--muted);font-family:Montserrat,sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.05em;margin-left:auto}
+body.page-discography .release-included{color:var(--muted);font-size:.8rem;margin:14px 0 0}
+body.page-discography .release-included a{color:var(--pink-soft);font-weight:800;text-decoration:none}
+body.page-discography .release-included a:hover{text-decoration:underline}
+
+@media(max-width:1000px){
+  body.page-discography .discography-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  body.page-discography .discography-control-panel{padding:16px}
+  body.page-discography .release-stat{flex-basis:120px}
+}
+@media(max-width:520px){
+  body.page-discography .discography-overview{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  body.page-discography .discography-overview-card{min-height:112px;padding:16px}
+  body.page-discography .discography-overview-card strong{font-size:1.5rem}
+  body.page-discography .discography-overview-card strong.discography-overview-title{font-size:1.1rem}
+  body.page-discography .edition-catalog{margin-left:0}
+}

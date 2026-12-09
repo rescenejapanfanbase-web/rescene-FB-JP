@@ -12,12 +12,12 @@ if (!token) {
 }
 
 const categories = [
-  { key: "special", notionName: "スペシャル／デジタル", kicker: "SPECIAL & DIGITAL SINGLE", title: "スペシャル・デジタルシングル", description: "日本語版、英語版、コラボ、配信シングルをまとめています。" },
   { key: "mini", notionName: "ミニアルバム", kicker: "MINI ALBUM", title: "ミニアルバム", description: "RESCENEのミニアルバムを新しい順に掲載しています。" },
-  { key: "full", notionName: "フルアルバム", kicker: "FULL ALBUM", title: "フルアルバム", description: "フルアルバムがリリースされた際に掲載します。" },
   { key: "single", notionName: "シングルアルバム", kicker: "SINGLE ALBUM", title: "シングルアルバム", description: "フィジカル・デビュー作品を含むシングルアルバム。" },
+  { key: "special", notionName: "スペシャル／デジタル", kicker: "SPECIAL & DIGITAL SINGLE", title: "スペシャル・デジタルシングル", description: "日本語版、英語版、コラボ、配信シングルをまとめています。" },
   { key: "ost", notionName: "OST", kicker: "ORIGINAL SOUNDTRACK", title: "OST", description: "ドラマ・番組・特別企画で発表されたOST作品をまとめています。" },
   { key: "featuring", notionName: "featuring", kicker: "FEATURING & COLLABORATIONS", title: "Featuring・参加楽曲", description: "RESCENEメンバーが他アーティストの楽曲に参加したフィーチャリング作品をまとめています。" },
+  { key: "full", notionName: "フルアルバム", kicker: "FULL ALBUM", title: "フルアルバム", description: "フルアルバムがリリースされた際に掲載します。" },
 ];
 const categoryMap = Object.fromEntries(categories.map((category) => [category.notionName, category.key]));
 
@@ -187,6 +187,28 @@ for (const page of pages) {
   const release = await convertPage(page, previousByAnchor, previousByTitle);
   if (release) converted.push(release);
 }
+
+// 手動補完データ（data/discography-manual.json）をマージする。
+// Notionに項目が無い情報（形態・バージョン・商品番号、収録アルバム対応）と、
+// Notion未登録の作品を、同期のたびに保持するための仕組み。
+// overrides: anchorをキーに、許可フィールドだけを既存作品へ上書き・追加する。
+// additionalReleases: anchorが未登録の作品だけを追加する。
+const manual = await readJson("data/discography-manual.json", {});
+const manualOverrides = manual && typeof manual.overrides === "object" && manual.overrides !== null ? manual.overrides : {};
+const MANUAL_FIELDS = ["editions", "includedIn", "includedInAnchor"];
+for (const release of converted) {
+  const extra = manualOverrides[release.anchor];
+  if (!extra) continue;
+  for (const field of MANUAL_FIELDS) {
+    if (extra[field] !== undefined) release[field] = extra[field];
+  }
+}
+const knownAnchors = new Set(converted.map((release) => release.anchor));
+for (const extra of Array.isArray(manual?.additionalReleases) ? manual.additionalReleases : []) {
+  if (!extra?.anchor || !extra?.title || !extra?.releaseDate || knownAnchors.has(extra.anchor)) continue;
+  converted.push({ published: true, ...extra });
+  knownAnchors.add(extra.anchor);
+}
 const categoryOrder = Object.fromEntries(categories.map((category, index) => [category.key, index]));
 const releases = converted.sort((a, b) =>
   (categoryOrder[a.category] ?? 99) - (categoryOrder[b.category] ?? 99)
@@ -215,3 +237,4 @@ const previousJs = await readFile("data/discography-data.js", "utf8").catch(() =
 if (previousJson !== jsonText) await writeFile("data/discography.json", jsonText, "utf8");
 if (previousJs !== jsText) await writeFile("data/discography-data.js", jsText, "utf8");
 console.log(`${releases.length}件の公開作品を同期しました。データ変更: ${changed ? "あり" : "なし"}`);
+
