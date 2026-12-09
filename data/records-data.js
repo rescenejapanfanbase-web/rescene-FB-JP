@@ -1,5 +1,5 @@
 window.RESCENE_RECORDS = {
-  "generatedAt": "2026-12-06T13:14:05.909Z",
+  "generatedAt": "2026-12-09T10:07:45.271Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -596,6 +596,58 @@ window.RESCENE_RECORDS = {
       "notionUrl": "https://app.notion.com/p/2026-MAMA-AWARDS-BEST-OF-NEXT-423229d219da800b8a70f3776a619c65"
     },
     {
+      "title": "2026 MAMA AWARDS — Fans' Choice Top 10（女性部門）",
+      "date": "2026-11-20",
+      "year": 2026,
+      "ceremony": "2026 MAMA AWARDS",
+      "category": "Fans' Choice Top 10（女性部門）",
+      "recipient": "RESCENE",
+      "status": "nominated",
+      "description": "Fans' Choice女性部門のTop 10候補にノミネート。",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999
+    },
+    {
+      "title": "2026 Melon Music Awards — Global TOP10",
+      "date": "2026-11-14",
+      "year": 2026,
+      "ceremony": "2026 Melon Music Awards",
+      "category": "Global TOP10",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "MMA2026（DAY1）でGlobal TOP10を受賞。",
+      "officialUrl": "https://www.soompi.com/article/1886965wpp/winners-of-melon-music-awards-2026-day-1",
+      "image": "",
+      "order": 14
+    },
+    {
+      "title": "2026 Melon Music Awards — Hot Trend",
+      "date": "2026-11-14",
+      "year": 2026,
+      "ceremony": "2026 Melon Music Awards",
+      "category": "Hot Trend",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "MMA2026（DAY1）でHot Trend賞を受賞。",
+      "officialUrl": "https://www.soompi.com/article/1886965wpp/winners-of-melon-music-awards-2026-day-1",
+      "image": "",
+      "order": 15
+    },
+    {
+      "title": "2026 Melon Music Awards — KakaoBank Everyone's Star",
+      "date": "2026-11-14",
+      "year": 2026,
+      "ceremony": "2026 Melon Music Awards",
+      "category": "KakaoBank Everyone's Star",
+      "recipient": "RESCENE",
+      "status": "won",
+      "description": "ファン投票で選ばれる人気賞「KakaoBank Everyone's Star」を受賞。MMA2026では3冠を達成した。",
+      "officialUrl": "https://www.soompi.com/article/1886965wpp/winners-of-melon-music-awards-2026-day-1",
+      "image": "",
+      "order": 16
+    },
+    {
       "title": "2026 Korea Grand Music Awards — Grand Honor's Choice（大賞）",
       "date": "2026-11-07",
       "year": 2026,
@@ -789,6 +841,32 @@ window.RESCENE_RECORDS = {
       "order": 1,
       "notionPageId": "418229d2-19da-81a4-bffa-fb037c04fdf2",
       "notionUrl": "https://app.notion.com/p/2024-Asia-Model-Awards-Rising-Star-Award-418229d219da81a4bffafb037c04fdf2"
+    },
+    {
+      "title": "Hanteo Music Awards 2025 — Rookie of the Year（女性部門）",
+      "date": "",
+      "year": 2025,
+      "ceremony": "Hanteo Music Awards 2025",
+      "category": "Rookie of the Year（女性部門）",
+      "recipient": "RESCENE",
+      "status": "nominated",
+      "description": "新人賞（女性部門）にノミネート。",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999
+    },
+    {
+      "title": "AAA 2024 — Popularity Award（アイドルグループ女性部門）",
+      "date": "",
+      "year": 2024,
+      "ceremony": "AAA 2024",
+      "category": "Popularity Award（アイドルグループ女性部門）",
+      "recipient": "RESCENE",
+      "status": "nominated",
+      "description": "人気賞（アイドルグループ女性部門）にノミネート。",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999
     }
   ]
 };
