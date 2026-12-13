@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:28:17.322Z",
+  "generatedAt": "2026-12-13T23:54:05.991Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@
     "plusChatAvailable": 120,
     "plusChatAdded": 99,
     "plusChatDuplicates": 21,
-    "manual": 8,
-    "manualAdded": 8,
+    "manual": 9,
+    "manualAdded": 9,
     "manualDuplicates": 0
   },
   "plusChatGeneratedAt": "2026-12-05T02:47:39Z",
@@ -2621,6 +2621,24 @@
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-26",
+      "description": "40周年を迎える「2026 KBS芸能大賞」の祝賀公演にRESCENEが出演します。ソウル・汝矣島KBSホールで開催され、KBS2で生放送されます。",
+      "end": "",
+      "id": "manual-2026-12-26-kbs-entertainment-awards",
+      "image": "",
+      "link": "https://sports.khan.co.kr/article/202612101142003",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "2026 KBS芸能大賞 40周年祝賀公演",
+      "source": "manual",
+      "start": "2026-12-26T21:20:00+09:00",
+      "title": "2026 KBS芸能大賞 40周年祝賀公演",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "allDay": false,
