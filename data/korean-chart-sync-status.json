@@ -1,14 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T11:44:27+09:00",
+  "generatedAt": "2026-12-13T18:40:21+09:00",
   "workflow": "Sync Korean Charts",
   "ok": true,
   "partial": false,
   "successfulCharts": [
-    "bugs",
-    "flo",
-    "genie",
-    "melon"
+    "vibe"
   ],
   "failedCharts": {},
   "configuration": {
@@ -83,15 +80,15 @@
       "chartName": "VIBE Today TOP 100",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-12T20:51:51+09:00",
-      "lastSuccessAt": "2026-12-12T20:51:51+09:00",
-      "chartAt": "2026-12-12T00:00:00+09:00",
+      "lastAttemptAt": "2026-12-13T18:40:21+09:00",
+      "lastSuccessAt": "2026-12-13T18:40:21+09:00",
+      "chartAt": "2026-12-13T00:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 4,
       "error": "",
       "metadata": {
         "nativeTitle": "오늘 Top 100",
-        "nativeDate": "1797026400000"
+        "nativeDate": "1797112800000"
       }
     },
     "spotify-kr": {
@@ -211,17 +208,14 @@
   "automation": {
     "eventName": "schedule",
     "scheduled": true,
-    "schedule": "7 * * * *",
+    "schedule": "20 22 * * *",
     "resolvedCharts": [
-      "melon",
-      "genie",
-      "bugs",
-      "flo"
+      "vibe"
     ],
-    "runId": "49057852391",
-    "runNumber": "1732",
+    "runId": "49093874740",
+    "runNumber": "1733",
     "runAttempt": "1",
-    "sha": "32840a1754743f64293cc29d326884bd82680800",
-    "completedAt": "2026-12-13T11:44:32+09:00"
+    "sha": "4117f32f037a34efad7999187e61525e4fa49979",
+    "completedAt": "2026-12-13T18:40:22+09:00"
   }
 }
