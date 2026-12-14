@@ -1,5 +1,5 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2026-12-13T23:54:05.991Z",
+  "generatedAt": "2026-12-14T23:52:52.528Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
     "plusChatAvailable": 120,
     "plusChatAdded": 99,
     "plusChatDuplicates": 21,
-    "manual": 9,
-    "manualAdded": 9,
+    "manual": 11,
+    "manualAdded": 11,
     "manualDuplicates": 0
   },
   "plusChatGeneratedAt": "2026-12-05T02:47:39Z",
@@ -2661,6 +2661,24 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
     {
       "allDay": false,
       "category": "出演",
+      "date": "2026-12-31",
+      "description": "年末恒例の「2026 MBC歌謡大祭典」にRESCENEが出演します。12月14日に出演者37組が発表されました。MBCで生放送され、ロッテワールドタワーの年越しカウントダウンも中継されます。",
+      "end": "",
+      "id": "manual-2026-12-31-mbc-gayo-daejejeon",
+      "image": "",
+      "link": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "2026 MBC歌謡大祭典〈SHOUT OUT〉",
+      "source": "manual",
+      "start": "2026-12-31T20:50:00+09:00",
+      "title": "2026 MBC歌謡大祭典〈SHOUT OUT〉",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
       "date": "2027-01-10",
       "description": "第41回ゴールデンディスクアワード DAY2にRESCENEが出演します。レッドカーペット18:00〜、本編20:00〜。ABEMAで無料生中継されます。",
       "end": "",
@@ -2691,6 +2709,24 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "source": "manual",
       "start": "2027-01-16",
       "title": "D Awards 2027",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
+      "allDay": false,
+      "category": "イベント",
+      "date": "2027-01-31",
+      "description": "4th Mini Album [PULSE]の発売を記念したファンサイン会（디어마이뮤즈）です。18:00開始予定（Mnet Plus公式スケジュール表示）。",
+      "end": "",
+      "id": "manual-2027-01-31-pulse-fansign-dear-my-muse",
+      "image": "",
+      "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6ae5f6475e04b81dc54f1f05",
+      "linkLabel": "公式スケジュールを見る",
+      "notionUrl": "",
+      "originalTitle": "[PULSE] 発売記念ファンサイン会 - 디어마이뮤즈",
+      "source": "manual",
+      "start": "2027-01-31T18:00:00+09:00",
+      "title": "[PULSE] 発売記念ファンサイン会 - 디어마이뮤즈",
       "translationStatus": "original",
       "type": "event"
     },
