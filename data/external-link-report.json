@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T08:51:36Z",
-  "startedAt": "2026-12-13T08:51:30Z",
-  "elapsedSeconds": 5.7,
+  "generatedAt": "2026-12-14T09:06:37Z",
+  "startedAt": "2026-12-14T09:06:19Z",
+  "elapsedSeconds": 18.05,
   "summary": {
-    "checked": 112,
+    "checked": 113,
     "ok": 105,
-    "warning": 7,
+    "warning": 8,
     "broken": 0,
-    "hosts": 26
+    "hosts": 27
   },
   "services": [
     {
@@ -36,10 +36,18 @@
       "broken": 0
     },
     {
+      "key": "naver",
+      "label": "NAVER",
+      "checked": 4,
+      "ok": 3,
+      "warning": 1,
+      "broken": 0
+    },
+    {
       "key": "other",
       "label": "www.bntnews.co.kr",
-      "checked": 12,
-      "ok": 11,
+      "checked": 13,
+      "ok": 12,
       "warning": 1,
       "broken": 0
     },
@@ -80,14 +88,6 @@
       "label": "Mnet Plus",
       "checked": 7,
       "ok": 7,
-      "warning": 0,
-      "broken": 0
-    },
-    {
-      "key": "naver",
-      "label": "NAVER",
-      "checked": 4,
-      "ok": 4,
       "warning": 0,
       "broken": 0
     },
@@ -163,6 +163,39 @@
           "file": "index.html",
           "line": 142,
           "label": "Instagram"
+        }
+      ]
+    },
+    {
+      "url": "https://n.news.naver.com/article/030/0003430663?sid=103",
+      "normalizedUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
+      "finalUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
+      "service": "NAVER",
+      "serviceKey": "naver",
+      "status": "warning",
+      "httpStatus": null,
+      "message": "一時的な通信エラー: The read operation timed out",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "articles/geoje-ambassador.html",
+          "line": 63,
+          "label": "記事を見る ↗"
+        },
+        {
+          "file": "data/news-manual.json",
+          "line": 118,
+          "label": "慶尚南道 巨済市 広報大使に任命"
+        },
+        {
+          "file": "data/news.json",
+          "line": 774,
+          "label": "慶尚南道 巨済市 広報大使に任命"
+        },
+        {
+          "file": "geoje-ambassador.html",
+          "line": 63,
+          "label": "記事を見る ↗"
         }
       ]
     },
@@ -1293,35 +1326,20 @@
       ]
     },
     {
-      "url": "https://n.news.naver.com/article/030/0003430663?sid=103",
-      "normalizedUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
-      "finalUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
-      "service": "NAVER",
-      "serviceKey": "naver",
+      "url": "https://sports.khan.co.kr/article/202612101142003",
+      "normalizedUrl": "https://sports.khan.co.kr/article/202612101142003",
+      "finalUrl": "https://sports.khan.co.kr/article/202612101142003",
+      "service": "sports.khan.co.kr",
+      "serviceKey": "other",
       "status": "ok",
       "httpStatus": 200,
       "message": "HTTP 200",
       "method": "http-get",
       "sources": [
         {
-          "file": "articles/geoje-ambassador.html",
-          "line": 63,
-          "label": "記事を見る ↗"
-        },
-        {
-          "file": "data/news-manual.json",
-          "line": 118,
-          "label": "慶尚南道 巨済市 広報大使に任命"
-        },
-        {
-          "file": "data/news.json",
-          "line": 774,
-          "label": "慶尚南道 巨済市 広報大使に任命"
-        },
-        {
-          "file": "geoje-ambassador.html",
-          "line": 63,
-          "label": "記事を見る ↗"
+          "file": "data/schedule.json",
+          "line": 2633,
+          "label": "2026 KBS芸能大賞 40周年祝賀公演"
         }
       ]
     },
@@ -1415,7 +1433,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797151894694&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797239184670&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1481,7 +1499,7 @@
         },
         {
           "file": "data/schedule.json",
-          "line": 2633,
+          "line": 2651,
           "label": "2026 MBC放送芸能大賞（ミナミMC／ウォニ プレゼンター）"
         }
       ]
