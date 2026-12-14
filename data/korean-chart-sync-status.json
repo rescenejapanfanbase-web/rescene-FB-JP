@@ -1,13 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T03:03:51+09:00",
+  "generatedAt": "2026-12-14T16:41:38+09:00",
   "workflow": "Sync Korean Charts",
-  "ok": true,
-  "partial": false,
+  "ok": false,
+  "partial": true,
   "successfulCharts": [
-    "melon"
+    "bugs",
+    "flo",
+    "genie"
   ],
-  "failedCharts": {},
+  "failedCharts": {
+    "melon": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>"
+  },
   "configuration": {
     "source": "notion",
     "notionOk": true,
@@ -19,9 +23,9 @@
       "chartName": "FLO Chart",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-14T02:24:44+09:00",
-      "lastSuccessAt": "2026-12-14T02:24:44+09:00",
-      "chartAt": "2026-12-14T02:00:00+09:00",
+      "lastAttemptAt": "2026-12-14T16:41:38+09:00",
+      "lastSuccessAt": "2026-12-14T16:41:38+09:00",
+      "chartAt": "2026-12-14T16:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 4,
       "error": "",
@@ -34,27 +38,27 @@
       "chartName": "Bugs Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-14T02:24:44+09:00",
-      "lastSuccessAt": "2026-12-14T02:24:44+09:00",
-      "chartAt": "2026-12-14T01:00:00+09:00",
+      "lastAttemptAt": "2026-12-14T16:41:38+09:00",
+      "lastSuccessAt": "2026-12-14T16:41:38+09:00",
+      "chartAt": "2026-12-14T16:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
-        "nativeTime": "1797177600000"
+        "nativeTime": "1797231600000"
       }
     },
     "melon": {
       "chartId": "melon",
       "chartName": "Melon TOP100",
-      "ok": true,
-      "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-14T03:03:51+09:00",
+      "ok": false,
+      "retainedPrevious": true,
+      "lastAttemptAt": "2026-12-14T16:41:38+09:00",
       "lastSuccessAt": "2026-12-14T03:03:51+09:00",
       "chartAt": "2026-12-14T03:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
-      "error": "",
+      "error": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>",
       "metadata": {
         "nativeDay": "2026.12.14",
         "nativeHour": "03:00"
@@ -65,14 +69,14 @@
       "chartName": "Genie Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-14T02:24:44+09:00",
-      "lastSuccessAt": "2026-12-14T02:24:44+09:00",
-      "chartAt": "2026-12-14T02:00:00+09:00",
+      "lastAttemptAt": "2026-12-14T16:41:38+09:00",
+      "lastSuccessAt": "2026-12-14T16:41:38+09:00",
+      "chartAt": "2026-12-14T16:00:00+09:00",
       "itemCount": 200,
       "matchedCount": 5,
       "error": "",
       "metadata": {
-        "nativeTime": "02:00"
+        "nativeTime": "16:00"
       }
     },
     "vibe": {
@@ -206,16 +210,19 @@
     }
   },
   "automation": {
-    "eventName": "workflow_dispatch",
-    "scheduled": false,
-    "schedule": "",
+    "eventName": "schedule",
+    "scheduled": true,
+    "schedule": "7 * * * *",
     "resolvedCharts": [
-      "melon"
+      "melon",
+      "genie",
+      "bugs",
+      "flo"
     ],
-    "runId": "49144329916",
-    "runNumber": "1738",
+    "runId": "49237293294",
+    "runNumber": "1742",
     "runAttempt": "1",
-    "sha": "62e7aa8febf4dc05bc257588f0337c76199a7061",
-    "completedAt": "2026-12-14T03:03:53+09:00"
+    "sha": "4771bce4cb7bfab958217c7b9962a7b69193f2c1",
+    "completedAt": "2026-12-14T16:43:12+09:00"
   }
 }
