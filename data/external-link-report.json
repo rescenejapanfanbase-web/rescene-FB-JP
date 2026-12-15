@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T09:06:37Z",
-  "startedAt": "2026-12-14T09:06:19Z",
-  "elapsedSeconds": 18.05,
+  "generatedAt": "2026-12-15T15:04:28Z",
+  "startedAt": "2026-12-15T15:04:23Z",
+  "elapsedSeconds": 4.85,
   "summary": {
-    "checked": 113,
-    "ok": 105,
-    "warning": 8,
+    "checked": 115,
+    "ok": 108,
+    "warning": 7,
     "broken": 0,
-    "hosts": 27
+    "hosts": 28
   },
   "services": [
     {
@@ -36,18 +36,10 @@
       "broken": 0
     },
     {
-      "key": "naver",
-      "label": "NAVER",
-      "checked": 4,
-      "ok": 3,
-      "warning": 1,
-      "broken": 0
-    },
-    {
       "key": "other",
       "label": "www.bntnews.co.kr",
-      "checked": 13,
-      "ok": 12,
+      "checked": 14,
+      "ok": 13,
       "warning": 1,
       "broken": 0
     },
@@ -86,8 +78,16 @@
     {
       "key": "mnetplus",
       "label": "Mnet Plus",
-      "checked": 7,
-      "ok": 7,
+      "checked": 8,
+      "ok": 8,
+      "warning": 0,
+      "broken": 0
+    },
+    {
+      "key": "naver",
+      "label": "NAVER",
+      "checked": 4,
+      "ok": 4,
       "warning": 0,
       "broken": 0
     },
@@ -163,39 +163,6 @@
           "file": "index.html",
           "line": 142,
           "label": "Instagram"
-        }
-      ]
-    },
-    {
-      "url": "https://n.news.naver.com/article/030/0003430663?sid=103",
-      "normalizedUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
-      "finalUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
-      "service": "NAVER",
-      "serviceKey": "naver",
-      "status": "warning",
-      "httpStatus": null,
-      "message": "一時的な通信エラー: The read operation timed out",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "articles/geoje-ambassador.html",
-          "line": 63,
-          "label": "記事を見る ↗"
-        },
-        {
-          "file": "data/news-manual.json",
-          "line": 118,
-          "label": "慶尚南道 巨済市 広報大使に任命"
-        },
-        {
-          "file": "data/news.json",
-          "line": 774,
-          "label": "慶尚南道 巨済市 広報大使に任命"
-        },
-        {
-          "file": "geoje-ambassador.html",
-          "line": 63,
-          "label": "記事を見る ↗"
         }
       ]
     },
@@ -1227,6 +1194,24 @@
       ]
     },
     {
+      "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6ae5f6475e04b81dc54f1f05",
+      "normalizedUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6ae5f6475e04b81dc54f1f05",
+      "finalUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01?eventId=6ae5f6475e04b81dc54f1f05",
+      "service": "Mnet Plus",
+      "serviceKey": "mnetplus",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2723,
+          "label": "[PULSE] 発売記念ファンサイン会 - 디어마이뮤즈"
+        }
+      ]
+    },
+    {
       "url": "https://m.entertain.naver.com/home/article/079/0004164566",
       "normalizedUrl": "https://m.entertain.naver.com/home/article/079/0004164566",
       "finalUrl": "https://m.entertain.naver.com/home/article/079/0004164566",
@@ -1320,6 +1305,39 @@
         },
         {
           "file": "suwon-ambassador.html",
+          "line": 63,
+          "label": "記事を見る ↗"
+        }
+      ]
+    },
+    {
+      "url": "https://n.news.naver.com/article/030/0003430663?sid=103",
+      "normalizedUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
+      "finalUrl": "https://n.news.naver.com/article/030/0003430663?sid=103",
+      "service": "NAVER",
+      "serviceKey": "naver",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "articles/geoje-ambassador.html",
+          "line": 63,
+          "label": "記事を見る ↗"
+        },
+        {
+          "file": "data/news-manual.json",
+          "line": 118,
+          "label": "慶尚南道 巨済市 広報大使に任命"
+        },
+        {
+          "file": "data/news.json",
+          "line": 774,
+          "label": "慶尚南道 巨済市 広報大使に任命"
+        },
+        {
+          "file": "geoje-ambassador.html",
           "line": 63,
           "label": "記事を見る ↗"
         }
@@ -1433,7 +1451,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797239184670&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797347067232&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1524,6 +1542,24 @@
           "file": "data/news.json",
           "line": 155,
           "label": "ミナミが日本地上波ドラマで挿入歌に参加が決定！"
+        }
+      ]
+    },
+    {
+      "url": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+      "normalizedUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+      "finalUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
+      "service": "www.soompi.com",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2669,
+          "label": "2026 MBC歌謡大祭典〈SHOUT OUT〉"
         }
       ]
     },
