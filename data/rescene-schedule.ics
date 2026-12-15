@@ -2197,6 +2197,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:manual-2026-12-18-kaumol-woni@rescene-fb.jp
+DTSTAMP:20261215T235142Z
+LAST-MODIFIED:20261215T235142Z
+SUMMARY:ENA・Disney+「카우몰」第1回（ウォニ出演）
+DTSTART:20261218T113000Z
+DTEND:20261218T123000Z
+DESCRIPTION:ボードゲームバラエティ「카드 한 장에 우정이
+  흔들리는 줄은 몰랐습니다만?（카우몰）」の第1回にウ
+ ォニがゲスト出演します。ENAで放送され、Disney+でも公
+ 開されます。\n\n関連リンク: https://www.soompi.com/article/1897
+ 560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-
+ hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this\n\nRESCENE JAP
+ AN FANBASE: https://rescene-fb.jp/schedule.html?date=2026-12-18&event=manu
+ al-2026-12-18-kaumol-woni
+URL:https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-resc
+ enes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-kn
+ ew-a-card-could-do-this
+CATEGORIES:出演
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pluschat-2026-12-19-1500-18707aacdf573327b0c0e126@rescene-fb.jp
 DTSTAMP:20261214T235252Z
 LAST-MODIFIED:20261214T235252Z

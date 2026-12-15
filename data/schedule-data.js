@@ -1,5 +1,5 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2026-12-14T23:52:52.528Z",
+  "generatedAt": "2026-12-15T23:51:42.000Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
     "plusChatAvailable": 120,
     "plusChatAdded": 99,
     "plusChatDuplicates": 21,
-    "manual": 11,
-    "manualAdded": 11,
+    "manual": 12,
+    "manualAdded": 12,
     "manualDuplicates": 0
   },
   "plusChatGeneratedAt": "2026-12-05T02:47:39Z",
@@ -2581,6 +2581,24 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "source": "manual",
       "start": "2026-12-14T18:00:00+09:00",
       "title": "Mnet Plus「MY FIRST MAMA」RESCENE編 公開",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-18",
+      "description": "ボードゲームバラエティ「카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?（카우몰）」の第1回にウォニがゲスト出演します。ENAで放送され、Disney+でも公開されます。",
+      "end": "",
+      "id": "manual-2026-12-18-kaumol-woni",
+      "image": "",
+      "link": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "ENA・Disney+「카우몰」第1回（ウォニ出演）",
+      "source": "manual",
+      "start": "2026-12-18T20:30:00+09:00",
+      "title": "ENA・Disney+「카우몰」第1回（ウォニ出演）",
       "translationStatus": "original",
       "type": "event"
     },
