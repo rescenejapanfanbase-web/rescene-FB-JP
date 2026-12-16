@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T15:04:28Z",
-  "startedAt": "2026-12-15T15:04:23Z",
-  "elapsedSeconds": 4.85,
+  "generatedAt": "2026-12-16T09:18:55Z",
+  "startedAt": "2026-12-16T09:18:46Z",
+  "elapsedSeconds": 8.32,
   "summary": {
-    "checked": 115,
-    "ok": 108,
-    "warning": 7,
+    "checked": 116,
+    "ok": 110,
+    "warning": 6,
     "broken": 0,
     "hosts": 28
   },
@@ -28,18 +28,10 @@
       "broken": 0
     },
     {
-      "key": "instagram",
-      "label": "Instagram",
-      "checked": 1,
-      "ok": 0,
-      "warning": 1,
-      "broken": 0
-    },
-    {
       "key": "other",
       "label": "www.bntnews.co.kr",
-      "checked": 14,
-      "ok": 13,
+      "checked": 15,
+      "ok": 14,
       "warning": 1,
       "broken": 0
     },
@@ -72,6 +64,14 @@
       "label": "Google Play",
       "checked": 8,
       "ok": 8,
+      "warning": 0,
+      "broken": 0
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "checked": 1,
+      "ok": 1,
       "warning": 0,
       "broken": 0
     },
@@ -140,29 +140,6 @@
           "file": "data/official-links.json",
           "line": 96,
           "label": "Facebook"
-        }
-      ]
-    },
-    {
-      "url": "https://www.instagram.com/rescene_official/",
-      "normalizedUrl": "https://www.instagram.com/rescene_official",
-      "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frescene_official&is_from_rle",
-      "service": "Instagram",
-      "serviceKey": "instagram",
-      "status": "warning",
-      "httpStatus": 429,
-      "message": "HTTP 429（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 54,
-          "label": "Instagram"
-        },
-        {
-          "file": "index.html",
-          "line": 142,
-          "label": "Instagram"
         }
       ]
     },
@@ -1040,6 +1017,29 @@
       ]
     },
     {
+      "url": "https://www.instagram.com/rescene_official/",
+      "normalizedUrl": "https://www.instagram.com/rescene_official",
+      "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frescene_official&is_from_rle",
+      "service": "Instagram",
+      "serviceKey": "instagram",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 54,
+          "label": "Instagram"
+        },
+        {
+          "file": "index.html",
+          "line": 142,
+          "label": "Instagram"
+        }
+      ]
+    },
+    {
       "url": "https://jp.ktown4u.com/eventinfo?eve_no=44546496&biz_no=783",
       "normalizedUrl": "https://jp.ktown4u.com/eventinfo?eve_no=44546496&biz_no=783",
       "finalUrl": "https://jp.ktown4u.com/eventinfo?eve_no=44546496&biz_no=783",
@@ -1206,7 +1206,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2723,
+          "line": 2741,
           "label": "[PULSE] 発売記念ファンサイン会 - 디어마이뮤즈"
         }
       ]
@@ -1356,7 +1356,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2633,
+          "line": 2651,
           "label": "2026 KBS芸能大賞 40周年祝賀公演"
         }
       ]
@@ -1451,7 +1451,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797347067232&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797412733840&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1517,7 +1517,7 @@
         },
         {
           "file": "data/schedule.json",
-          "line": 2651,
+          "line": 2669,
           "label": "2026 MBC放送芸能大賞（ミナミMC／ウォニ プレゼンター）"
         }
       ]
@@ -1558,8 +1558,26 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2669,
+          "line": 2687,
           "label": "2026 MBC歌謡大祭典〈SHOUT OUT〉"
+        }
+      ]
+    },
+    {
+      "url": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
+      "normalizedUrl": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
+      "finalUrl": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
+      "service": "www.soompi.com",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2595,
+          "label": "ENA・Disney+「카우몰」第1回（ウォニ出演）"
         }
       ]
     },
