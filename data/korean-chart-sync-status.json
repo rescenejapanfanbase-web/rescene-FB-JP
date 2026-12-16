@@ -1,17 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T10:01:23+09:00",
+  "generatedAt": "2026-12-16T10:24:08+09:00",
   "workflow": "Sync Korean Charts",
-  "ok": false,
-  "partial": true,
+  "ok": true,
+  "partial": false,
   "successfulCharts": [
-    "bugs",
-    "flo",
-    "genie"
+    "melon"
   ],
-  "failedCharts": {
-    "melon": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>"
-  },
+  "failedCharts": {},
   "configuration": {
     "source": "notion",
     "notionOk": true,
@@ -51,17 +47,17 @@
     "melon": {
       "chartId": "melon",
       "chartName": "Melon TOP100",
-      "ok": false,
-      "retainedPrevious": true,
-      "lastAttemptAt": "2026-12-16T10:01:23+09:00",
-      "lastSuccessAt": "2026-12-15T13:56:29+09:00",
-      "chartAt": "2026-12-15T13:00:00+09:00",
+      "ok": true,
+      "retainedPrevious": false,
+      "lastAttemptAt": "2026-12-16T10:24:08+09:00",
+      "lastSuccessAt": "2026-12-16T10:24:08+09:00",
+      "chartAt": "2026-12-16T10:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
-      "error": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>",
+      "error": "",
       "metadata": {
-        "nativeDay": "2026.12.15",
-        "nativeHour": "13:00"
+        "nativeDay": "2026.12.16",
+        "nativeHour": "10:00"
       }
     },
     "genie": {
@@ -210,19 +206,16 @@
     }
   },
   "automation": {
-    "eventName": "schedule",
-    "scheduled": true,
-    "schedule": "7 * * * *",
+    "eventName": "workflow_dispatch",
+    "scheduled": false,
+    "schedule": "",
     "resolvedCharts": [
-      "melon",
-      "genie",
-      "bugs",
-      "flo"
+      "melon"
     ],
-    "runId": "49688790352",
-    "runNumber": "1759",
+    "runId": "49692316058",
+    "runNumber": "1760",
     "runAttempt": "1",
-    "sha": "6fd5e25790b389deb9693b5b07cc118bf8830051",
-    "completedAt": "2026-12-16T10:02:58+09:00"
+    "sha": "45251b1aabea5edb27a1ae0122c8c2cad0a7f36c",
+    "completedAt": "2026-12-16T10:24:10+09:00"
   }
 }
