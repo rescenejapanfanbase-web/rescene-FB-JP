@@ -2236,6 +2236,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:manual-2026-12-19-hangout-with-yoo-seoul-gayoje-part2@rescene-fb.jp
+DTSTAMP:20261217T235039Z
+LAST-MODIFIED:20261217T235039Z
+SUMMARY:MBC「놀면 뭐하니?」'95 서울가요제 本線2部（ミナ
+ ミ出演）
+DTSTART:20261219T093000Z
+DTEND:20261219T103000Z
+DESCRIPTION:'95 서울가요제本線2部。1部（12月12日放送）で
+ 未放送だったミナミら残り参加者のステージが公開さ
+ れ、対象も発表されます。MBCで18:30から放送されます。
+ \n\n関連リンク: https://www.topstarnews.net/news/articleView.html?idx
+ no=16299916\n\nRESCENE JAPAN FANBASE: https://rescene-fb.jp/schedule.html?
+ date=2026-12-19&event=manual-2026-12-19-hangout-with-yoo-seoul-gayoje-part
+ 2
+URL:https://www.topstarnews.net/news/articleView.html?idxno=16299916
+CATEGORIES:出演
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pluschat-2026-12-24-all-day-6f0d2d5742add05af7e83503@rescene-fb.jp
 DTSTAMP:20261214T235252Z
 LAST-MODIFIED:20261214T235252Z

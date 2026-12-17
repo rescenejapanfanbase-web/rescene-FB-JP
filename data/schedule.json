@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:51:42.000Z",
+  "generatedAt": "2026-12-17T23:50:39.000Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@
     "plusChatAvailable": 120,
     "plusChatAdded": 99,
     "plusChatDuplicates": 21,
-    "manual": 12,
-    "manualAdded": 12,
+    "manual": 13,
+    "manualAdded": 13,
     "manualDuplicates": 0
   },
   "plusChatGeneratedAt": "2026-12-05T02:47:39Z",
@@ -2620,6 +2620,24 @@
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-19",
+      "description": "'95 서울가요제本線2部。1部（12月12日放送）で未放送だったミナミら残り参加者のステージが公開され、対象も発表されます。MBCで18:30から放送されます。",
+      "end": "",
+      "id": "manual-2026-12-19-hangout-with-yoo-seoul-gayoje-part2",
+      "image": "",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299916",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "MBC「놀면 뭐하니?」'95 서울가요제 本線2部（ミナミ出演）",
+      "source": "manual",
+      "start": "2026-12-19T18:30:00+09:00",
+      "title": "MBC「놀면 뭐하니?」'95 서울가요제 本線2部（ミナミ出演）",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "id": "pluschat-2026-12-24-all-day-6f0d2d5742add05af7e83503",
