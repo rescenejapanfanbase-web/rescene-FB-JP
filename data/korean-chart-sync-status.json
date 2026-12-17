@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:25:46+09:00",
+  "generatedAt": "2026-12-17T16:30:57+09:00",
   "workflow": "Sync Korean Charts",
   "ok": true,
   "partial": false,
   "successfulCharts": [
-    "vibe"
+    "spotify-kr"
   ],
   "failedCharts": {},
   "configuration": {
@@ -96,10 +96,10 @@
       "chartName": "Spotify Top 50 South Korea",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-16T21:40:23+09:00",
+      "lastAttemptAt": "2026-12-17T16:30:57+09:00",
       "error": "",
-      "lastSuccessAt": "2026-12-16T21:40:23+09:00",
-      "chartAt": "2026-12-16T00:00:00+09:00",
+      "lastSuccessAt": "2026-12-17T16:30:57+09:00",
+      "chartAt": "2026-12-17T00:00:00+09:00",
       "itemCount": 50,
       "matchedCount": 4,
       "metadata": {
@@ -208,14 +208,14 @@
   "automation": {
     "eventName": "schedule",
     "scheduled": true,
-    "schedule": "20 22 * * *",
+    "schedule": "30 1 * * *",
     "resolvedCharts": [
-      "vibe"
+      "spotify-kr"
     ],
-    "runId": "49959110224",
-    "runNumber": "1769",
+    "runId": "50001265419",
+    "runNumber": "1770",
     "runAttempt": "1",
-    "sha": "eea10329c04fb9bcf85bc42eb688451f5833e71f",
-    "completedAt": "2026-12-17T11:25:48+09:00"
+    "sha": "2069c6990f4df3682bdcb6bded6d06524d51b9e9",
+    "completedAt": "2026-12-17T16:30:58+09:00"
   }
 }
