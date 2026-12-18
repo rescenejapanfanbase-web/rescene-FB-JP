@@ -3,8 +3,19 @@
   "generatedAt": "2026-12-18T09:45:22.654Z",
   "source": "survey",
   "surveyTitle": "RESCENE好きな曲アンケート",
-  "activeCampaign": "RESCENE好きな曲アンケート",
+  "activeCampaign": "RESCENE好きな曲アンケート 第2回",
   "campaigns": [
+    {
+      "name": "RESCENE好きな曲アンケート 第2回",
+      "responseCount": 0,
+      "totalSelections": 0,
+      "firstResponseAt": "",
+      "lastResponseAt": "",
+      "ranking": [],
+      "ratings": [],
+      "memberDistribution": [],
+      "publicComments": []
+    },
     {
       "name": "RESCENE好きな曲アンケート",
       "responseCount": 192,
