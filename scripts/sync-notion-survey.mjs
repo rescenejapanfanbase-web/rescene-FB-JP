@@ -113,7 +113,11 @@ for (const page of pages) {
   if (containsExcludedMarker(page)) continue;
   const properties = page.properties || {};
   Object.keys(properties).forEach((key) => discoveredFields.add(key));
-  const campaignName = firstText(properties, config.campaignFieldCandidates || []) || String(config.defaultCampaign || config.surveyTitle || "アンケート");
+  const responseIsoEarly = normalizedIso(propText(properties["回答日時"]) || page.created_time || "");
+  const periodCampaign = (Array.isArray(config.campaignPeriods) ? config.campaignPeriods : [])
+    .filter((period) => period?.name && period?.from && responseIsoEarly && responseIsoEarly >= normalizedIso(period.from))
+    .sort((a, b) => String(b.from).localeCompare(String(a.from)))[0]?.name;
+  const campaignName = firstText(properties, config.campaignFieldCandidates || []) || periodCampaign || String(config.defaultCampaign || config.surveyTitle || "アンケート");
   if (!campaigns.has(campaignName)) campaigns.set(campaignName, makeCampaign(campaignName));
   const campaign = campaigns.get(campaignName);
   const responseIso = normalizedIso(propText(properties["回答日時"]) || page.created_time || "");

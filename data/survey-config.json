@@ -3,7 +3,7 @@
   "dataSourceId": "19105aab-de7a-4890-b42e-c46108f83bb2",
   "surveyTitle": "RESCENE好きな曲アンケート",
   "defaultCampaign": "RESCENE好きな曲アンケート",
-  "formUrl": "",
+  "formUrl": "https://dot-beat-fed.notion.site/3b9229d219da804d9f1ff3577f2c37a5?pvs=105",
   "formStatus": "open",
   "updateIntervalMinutes": 60,
   "rankingTitle": "好きな曲ランキング",
@@ -64,5 +64,12 @@
     "【TEST】"
   ],
   "showSelectionShare": false,
-  "privacyMode": "permission-only"
+  "privacyMode": "permission-only",
+  "activeCampaign": "RESCENE好きな曲アンケート 第2回",
+  "campaignPeriods": [
+    {
+      "name": "RESCENE好きな曲アンケート 第2回",
+      "from": "2026-12-19T00:00:00+09:00"
+    }
+  ]
 }
