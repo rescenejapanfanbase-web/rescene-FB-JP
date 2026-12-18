@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T15:27:27+09:00",
+  "generatedAt": "2026-12-18T15:54:23+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -3737,13 +3737,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 136
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 137
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--spotify-kr.json"
     },
     {
@@ -3765,13 +3765,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 136
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 137
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--spotify-kr.json"
     },
     {
@@ -3779,19 +3779,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "LOVE ATTACK",
       "chartId": "spotify-kr",
       "chartName": "Spotify Top 50 South Korea",
-      "currentRank": 9,
+      "currentRank": 10,
       "previousRank": 9,
-      "movement": 0,
-      "movementType": "same",
+      "movement": -1,
+      "movementType": "down",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-08-01T00:00:00+09:00",
-      "lastChartedAt": "2026-12-17T00:00:00+09:00",
-      "chartDays": 136,
+      "lastChartedAt": "2026-12-18T00:00:00+09:00",
+      "chartDays": 137,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--spotify-kr.json"
     },
     {
@@ -3834,13 +3834,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-11-30T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 15
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 16
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--spotify-kr.json"
     },
     {
@@ -3862,13 +3862,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 136
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 137
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--spotify-kr.json"
     },
     {
@@ -3876,19 +3876,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "spotify-kr",
       "chartName": "Spotify Top 50 South Korea",
-      "currentRank": 26,
-      "previousRank": 25,
-      "movement": -1,
-      "movementType": "down",
+      "currentRank": 25,
+      "previousRank": 26,
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 4,
       "firstChartedAt": "2026-08-01T00:00:00+09:00",
-      "lastChartedAt": "2026-12-17T00:00:00+09:00",
-      "chartDays": 136,
+      "lastChartedAt": "2026-12-18T00:00:00+09:00",
+      "chartDays": 137,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--spotify-kr.json"
     },
     {
@@ -3910,13 +3910,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 136
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 137
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--spotify-kr.json"
     },
     {
@@ -3938,13 +3938,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 136
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 137
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--spotify-kr.json"
     },
     {
@@ -3966,13 +3966,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 136
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 137
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--spotify-kr.json"
     },
     {
@@ -4001,13 +4001,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-11T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-17T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-          "observations": 6
+          "lastObservedAt": "2026-12-18T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+          "observations": 7
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--spotify-kr.json"
     },
     {
@@ -4015,19 +4015,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "spotify-kr",
       "chartName": "Spotify Top 50 South Korea",
-      "currentRank": 30,
-      "previousRank": 33,
-      "movement": 3,
-      "movementType": "up",
+      "currentRank": 33,
+      "previousRank": 30,
+      "movement": -3,
+      "movementType": "down",
       "status": "in",
       "peakRank": 4,
       "firstChartedAt": "2026-08-01T00:00:00+09:00",
-      "lastChartedAt": "2026-12-17T00:00:00+09:00",
-      "chartDays": 136,
+      "lastChartedAt": "2026-12-18T00:00:00+09:00",
+      "chartDays": 137,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--spotify-kr.json"
     },
     {
@@ -4035,15 +4035,15 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "With",
       "chartId": "spotify-kr",
       "chartName": "Spotify Top 50 South Korea",
-      "currentRank": 7,
-      "previousRank": 6,
+      "currentRank": 8,
+      "previousRank": 7,
       "movement": -1,
       "movementType": "down",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-11-05T00:00:00+09:00",
-      "lastChartedAt": "2026-12-17T00:00:00+09:00",
-      "chartDays": 40,
+      "lastChartedAt": "2026-12-18T00:00:00+09:00",
+      "chartDays": 41,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
@@ -4054,8 +4054,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 12
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--spotify-kr.json"
     }
   ],
@@ -4142,10 +4142,10 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "Spotify Top 50 South Korea",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-17T16:30:57+09:00",
+      "lastAttemptAt": "2026-12-18T15:54:23+09:00",
       "error": "",
-      "lastSuccessAt": "2026-12-17T16:30:57+09:00",
-      "chartAt": "2026-12-17T00:00:00+09:00",
+      "lastSuccessAt": "2026-12-18T15:54:23+09:00",
+      "chartAt": "2026-12-18T00:00:00+09:00",
       "itemCount": 50,
       "matchedCount": 4,
       "metadata": {
