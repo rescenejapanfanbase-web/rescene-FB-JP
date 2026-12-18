@@ -269,6 +269,12 @@
       "checkedAt": "2026-12-17T18:46:03+09:00",
       "rank": 8,
       "sourceRank": 8
+    },
+    {
+      "chartAt": "2026-12-17T00:00:00+09:00",
+      "checkedAt": "2026-12-18T18:32:32+09:00",
+      "rank": 7,
+      "sourceRank": 7
     }
   ],
   "outOfChartHistory": [
@@ -280,14 +286,14 @@
       "observations": 11
     }
   ],
-  "generatedAt": "2026-12-17T18:46:03+09:00",
+  "generatedAt": "2026-12-18T18:32:32+09:00",
   "summary": {
     "peakRank": 1,
     "firstChartedAt": "2026-11-03T00:00:00+09:00",
-    "lastChartedAt": "2026-12-16T00:00:00+09:00",
-    "chartDays": 35,
-    "currentRank": 8,
+    "lastChartedAt": "2026-12-17T00:00:00+09:00",
+    "chartDays": 36,
+    "currentRank": 7,
     "status": "in",
-    "pointCount": 46
+    "pointCount": 47
   }
 }
