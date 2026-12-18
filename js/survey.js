@@ -82,8 +82,8 @@ body.append(top, track); row.append(rank, body); host.append(row);
     $("#surveyResponseCount").textContent = number(campaign?.responseCount);
 $("#surveyLastSync").textContent = dateTime(payload.generatedAt);
     $("#surveyLastResponse").textContent = campaign?.lastResponseAt ? dateTime(campaign.lastResponseAt) : "—";
-    $("#surveyRankingTitle").textContent = config.rankingTitle || "好きな曲ランキング";
-    $("#surveyRankingDescription").textContent = config.rankingDescription || "回答者が選択した楽曲を集計しています。";
+    $("#surveyRankingTitle").textContent = config.rankingTitle || "結果ランキング";
+    $("#surveyRankingDescription").textContent = config.rankingDescription || "回答者が選択した項目を集計しています。";
     ranking(campaign, config); ratings(campaign); members(campaign); comments(campaign);
   }
   function form(config) {

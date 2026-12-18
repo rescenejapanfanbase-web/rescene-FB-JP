@@ -1,13 +1,13 @@
 {
   "version": 1,
   "dataSourceId": "19105aab-de7a-4890-b42e-c46108f83bb2",
-  "surveyTitle": "RESCENE好きな曲アンケート",
-  "defaultCampaign": "RESCENE好きな曲アンケート",
+  "surveyTitle": "アンケート",
+  "defaultCampaign": "第1回 RESCENE好きな曲アンケート",
   "formUrl": "https://dot-beat-fed.notion.site/3b9229d219da804d9f1ff3577f2c37a5?pvs=105",
   "formStatus": "open",
   "updateIntervalMinutes": 60,
-  "rankingTitle": "好きな曲ランキング",
-  "rankingDescription": "アンケートで選ばれた楽曲のうち、得票数上位5曲を掲載しています。",
+  "rankingTitle": "結果ランキング",
+  "rankingDescription": "アンケートで選ばれた項目のうち、得票数上位5件を掲載しています。",
   "songFieldCandidates": [
     "好きな曲",
     "対象作品"
@@ -65,10 +65,10 @@
   ],
   "showSelectionShare": false,
   "privacyMode": "permission-only",
-  "activeCampaign": "RESCENE好きな曲アンケート 第2回",
+  "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaignPeriods": [
     {
-      "name": "RESCENE好きな曲アンケート 第2回",
+      "name": "第2回 RESCENE好きな曲アンケート",
       "from": "2026-12-19T00:00:00+09:00"
     }
   ]

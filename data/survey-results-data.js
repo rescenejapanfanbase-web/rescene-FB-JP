@@ -2,11 +2,11 @@ window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
   "generatedAt": "2026-12-18T09:45:22.654Z",
   "source": "survey",
-  "surveyTitle": "RESCENE好きな曲アンケート",
-  "activeCampaign": "RESCENE好きな曲アンケート 第2回",
+  "surveyTitle": "アンケート",
+  "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
-      "name": "RESCENE好きな曲アンケート 第2回",
+      "name": "第2回 RESCENE好きな曲アンケート",
       "responseCount": 0,
       "totalSelections": 0,
       "firstResponseAt": "",
@@ -17,7 +17,7 @@ window.RESCENE_SURVEY_RESULTS = {
       "publicComments": []
     },
     {
-      "name": "RESCENE好きな曲アンケート",
+      "name": "第1回 RESCENE好きな曲アンケート",
       "responseCount": 192,
       "totalSelections": 532,
       "firstResponseAt": "2026-08-15T12:53:00.000Z",
