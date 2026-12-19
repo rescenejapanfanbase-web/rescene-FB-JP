@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-19T09:59:06.318393+00:00",
+  "generatedAt": "2026-12-19T11:54:52.413205+00:00",
   "items": [
-    {
-      "date": "2026-12-19",
-      "title": "第2回好きな曲アンケート告知を追加し第1回記事を終了表示に更新（手動即時反映）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "0811161",
-      "files": [
-        "articles/2-rescene-5531ce2708.html",
-        "articles/rescene-7234a5e06b.html",
-        "data/news-data.js",
-        "data/news.json"
-      ]
-    },
     {
       "date": "2026-12-19",
       "title": "第2回アンケート集計を手動反映（55件）",
@@ -119,13 +107,22 @@
     },
     {
       "date": "2026-12-19",
-      "title": "アンケート集計で回答0件の第2回が消えて初期表示が第1回へ戻る問題を修正",
+      "title": "アンケート集計を手動反映（第2回 137件）",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "ae84d1b",
+      "commit": "594c16d",
       "files": [
         "data/survey-results-data.js",
-        "data/survey-results.json",
-        "scripts/sync-notion-survey.mjs"
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "アンケート集計を手動反映（第2回 108件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "92c75f0",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
       ]
     },
     {
@@ -153,6 +150,15 @@
     },
     {
       "date": "2026-12-19",
+      "title": "feat: ホームにアンケート実施中セクションとタイルを追加",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "bc38da6",
+      "files": [
+        "index.html"
+      ]
+    },
+    {
+      "date": "2026-12-19",
       "title": "chore: アンケート集計を手動反映（第2回82件）",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "d717f6a",
@@ -175,7 +181,7 @@
       "date": "2026-12-19",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "ef8c5f3",
+      "commit": "42da098",
       "files": [
         "data/external-link-report.json"
       ]
@@ -194,6 +200,47 @@
         "assets/ogp/article.jpg",
         "assets/ogp/awards.jpg",
         "assets/ogp/chants.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "chore: critical schedule sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "c2b2369",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/quality-report.json",
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
+        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
+        "scripts/__pycache__/check-external-links.cpython-313.pyc"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "4224c8b",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "articles/2-rescene-5531ce2708.html",
+        "articles/fanbase-site.html",
+        "articles/pretty-girl-1-8a4e50d816.html",
+        "articles/pretty-girl-1-bc9d88fde7.html",
+        "articles/pretty-girl-3-1-f2e88c9a20.html",
+        "articles/pretty-girl-4-1-d2818f7a01.html",
+        "articles/rescene-3-ff6ccf6554.html"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "07217f4",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
@@ -227,15 +274,6 @@
         "articles/2-rescene-5531ce2708.html",
         "articles/rescene-7234a5e06b.html",
         "scripts/generate-seo.py"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "31ac015",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {

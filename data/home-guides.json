@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:59:06.420Z",
+  "generatedAt": "2026-12-19T11:54:52.492Z",
   "source": "git-history",
   "guides": [
     {
@@ -8,8 +8,8 @@
       "summary": "アルバム、シングル、OST、収録曲と配信リンクを掲載しています。",
       "url": "discography.html",
       "category": "DISCOGRAPHY",
-      "updatedAt": "2026-12-19T09:59:06.420Z",
-      "commit": "b58b3d333"
+      "updatedAt": "2026-12-19T09:59:31Z",
+      "commit": "4224c8b6a"
     },
     {
       "key": "chants",
