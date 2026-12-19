@@ -1,10 +1,83 @@
-window.RESCENE_SURVEY_RESULTS ={
+window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-19T00:36:14.638Z",
+  "generatedAt": "2026-12-19T04:49:25.000Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
+    {
+      "name": "第2回 RESCENE好きな曲アンケート",
+      "responseCount": 21,
+      "totalSelections": 61,
+      "firstResponseAt": "2026-12-19T02:13:08.000Z",
+      "lastResponseAt": "2026-12-19T04:35:27.000Z",
+      "ranking": [
+        {
+          "name": "Deja Vu",
+          "votes": 12,
+          "respondentRate": 57.1,
+          "selectionShare": 19.7
+        },
+        {
+          "name": "WITH",
+          "votes": 9,
+          "respondentRate": 42.9,
+          "selectionShare": 14.8
+        },
+        {
+          "name": "LOVE ATTACK",
+          "votes": 6,
+          "respondentRate": 28.6,
+          "selectionShare": 9.8
+        },
+        {
+          "name": "Pinball",
+          "votes": 5,
+          "respondentRate": 23.8,
+          "selectionShare": 8.2
+        },
+        {
+          "name": "Runaway",
+          "votes": 5,
+          "respondentRate": 23.8,
+          "selectionShare": 8.2
+        }
+      ],
+      "ratings": [],
+      "memberDistribution": [],
+      "publicComments": [
+        {
+          "text": "裏メロが大好きなので選びました！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "韓流全く興味無かったのに沼っちゃいました",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "声が活きてて、他のアイドルにはあまりない曲調",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENE の世界観を体現する代表曲TOP3だから。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENEを好きになった曲なので！デビュー前の苦労を載せたYouTube観てからこの曲を聴くと泣けてきます!もっともっと大物アティーストになる予感がします！応援しています！2月のソウルコン行ってきます😆🎵",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "yoyoとuhuhは特に素晴らしい",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        }
+      ]
+    },
     {
       "name": "第1回 RESCENE好きな曲アンケート",
       "responseCount": 192,
@@ -147,17 +220,6 @@ window.RESCENE_SURVEY_RESULTS ={
           "date": "2026-08-16"
         }
       ]
-    },
-    {
-      "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 0,
-      "totalSelections": 0,
-      "firstResponseAt": "",
-      "lastResponseAt": "",
-      "ranking": [],
-      "ratings": [],
-      "memberDistribution": [],
-      "publicComments": []
     }
   ],
   "meta": {

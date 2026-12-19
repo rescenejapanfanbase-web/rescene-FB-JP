@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T00:34:31.000Z",
+  "generatedAt": "2026-12-19T04:49:13.000Z",
   "source": "manual+notion",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
-  "notionCount": 41,
+  "notionCount": 42,
   "news": [
     {
       "slug": "fanbase-site",
@@ -14,6 +14,23 @@
       "image": "news/fanbase-site.jpg",
       "sourceLink": "https://x.com/Rescene_FB_JP",
       "sourceLabel": "RESCENE JAPAN FANBASEのXを見る"
+    },
+    {
+      "slug": "rescene-3-ff6ccf6554",
+      "date": "2026.12.19",
+      "category": "notice",
+      "categoryName": "お知らせ",
+      "label": "Crowdfunding",
+      "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
+      "text": "第1目標65,000円で東京・新大久保での広告掲出を目指します🌸 ご支援・拡散での応援をよろしくお願いいたします！",
+      "body": "🌸 RESCENE 3周年記念プロジェクト 🌸\nクラウドファンディングがスタートしました！\n今回のプロジェクトでは、皆さんからの応援に合わせて、段階的に目標を設定していきます！💐\n🥇 第1目標：65,000円\n📍 東京・新大久保での広告掲出を目指します！\nまずは東京での広告実現に向けて、一歩ずつ進んでいきましょう✨\n第1目標を達成すると、次のステージが解放されます！\n皆さんと一緒に、RESCENEへの「おめでとう」と「ありがとう」を形にしていけたら嬉しいです🌸\nご支援・拡散での応援をよろしくお願いいたします！",
+      "image": "news/fanbase-site.jpg",
+      "noImage": true,
+      "sourceLink": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
+      "sourceLabel": "クラウドファンディングはこちら",
+      "translations": {},
+      "notionPageId": "43b229d2-19da-812d-9d21-e8ff6ccf6554",
+      "notionUrl": "https://app.notion.com/p/43b229d219da812d9d21e8ff6ccf6554"
     },
     {
       "slug": "2-rescene-5531ce2708",
