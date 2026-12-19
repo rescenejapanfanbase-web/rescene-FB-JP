@@ -400,6 +400,34 @@
       ]
     },
     {
+      "anchor": "release-farewall-for-myself",
+      "slug": "farewall-for-myself",
+      "title": "날 위한 이별(Farewall For Myself)",
+      "releaseDate": "2026-12-19",
+      "category": "special",
+      "categoryName": "スペシャル／デジタル",
+      "mark": "RS",
+      "badge": "Cover",
+      "type": "｢95' MBC 서울가요제｣の本選でミナミが歌ったCover曲",
+      "description": "MBC｢놀면 뭐하니?｣の企画｢95' MBC 서울가요제｣の本選でミナミが歌った｢날 위한 이별｣(原曲：김혜림)の音源リリース。",
+      "tracks": [
+        {
+          "no": "05",
+          "title": "Farewall For Myself",
+          "video": "",
+          "note": "TRACK"
+        }
+      ],
+      "appleMusic": "https://music.apple.com/jp/album/farewall-for-myself/6849067510?i=6849067518",
+      "spotify": "",
+      "spotifyUnavailable": true,
+      "cover": "assets/discography/notion/farewall-for-myself.svg",
+      "order": 9999,
+      "published": true,
+      "notionPageId": "43b229d2-19da-8146-8203-c80bcf04cc05",
+      "notionUrl": "https://app.notion.com/p/43b229d219da81468203c80bcf04cc05"
+    },
+    {
       "anchor": "release-pierrot-laughs-at-us",
       "slug": "pierrot-laughs-at-us",
       "title": "삐에로는 우릴 보고 웃지(Pierrot Laughs At Us)",

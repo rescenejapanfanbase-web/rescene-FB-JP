@@ -164,6 +164,9 @@ async function convertPage(page, previousByAnchor, previousByTitle) {
     tracks: parseTracks(propertyText(properties["曲一覧"])),
     appleMusic: properties["Apple Music"]?.url || previousRelease?.appleMusic || "",
     spotify: properties["Spotify"]?.url || previousRelease?.spotify || "",
+    ...(previousRelease?.spotifyUnavailable === true && !(properties["Spotify"]?.url || previousRelease?.spotify)
+      ? { spotifyUnavailable: true }
+      : {}),
     cover,
     order: properties["表示順"]?.number ?? 9999,
     published: true,
@@ -195,13 +198,14 @@ for (const page of pages) {
 // additionalReleases: anchorが未登録の作品だけを追加する。
 const manual = await readJson("data/discography-manual.json", {});
 const manualOverrides = manual && typeof manual.overrides === "object" && manual.overrides !== null ? manual.overrides : {};
-const MANUAL_FIELDS = ["editions", "includedIn", "includedInAnchor", "cover"];
+const MANUAL_FIELDS = ["editions", "includedIn", "includedInAnchor", "cover", "spotifyUnavailable"];
 for (const release of converted) {
   const extra = manualOverrides[release.anchor];
   if (!extra) continue;
   for (const field of MANUAL_FIELDS) {
     if (extra[field] !== undefined) release[field] = extra[field];
   }
+  if (release.spotify) delete release.spotifyUnavailable;
 }
 const knownAnchors = new Set(converted.map((release) => release.anchor));
 for (const extra of Array.isArray(manual?.additionalReleases) ? manual.additionalReleases : []) {

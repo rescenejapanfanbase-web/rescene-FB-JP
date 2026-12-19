@@ -237,6 +237,9 @@ def validate_data() -> None:
         title = item.get("title", "タイトル未設定")
         for field, host in (("appleMusic", "music.apple.com"), ("spotify", "open.spotify.com")):
             value = str(item.get(field, "")).strip()
+            if not value and field == "spotify" and item.get("spotifyUnavailable") is True:
+                # Spotify未掲載の作品だけ、manual例外指定で免除する（掲載後にリンクを入れて外す）
+                continue
             if not value:
                 add("error", f"discography.{field}-missing", f"{title}の{field}リンクがありません。", "data/discography.json")
             elif urlsplit(value).scheme != "https" or urlsplit(value).netloc.lower() != host:
