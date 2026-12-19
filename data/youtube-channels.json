@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:04:00.518Z",
+  "generatedAt": "2026-12-19T20:22:49.884Z",
   "source": "YouTube channel tabs via yt-dlp",
   "collectionMode": "all-public-videos-with-verified-publish-dates",
   "classificationVersion": 2,
@@ -401,9 +401,9 @@
         },
         {
           "videoId": "58SBYuq6wng",
-          "title": "엔딩요정만큼 탐나는 썸네일요정 | RESCENE (리센느) ‘With’, ‘백화요란’ 음악방송 Behind",
+          "title": "Thumbnail Fairy, as coveted as the Ending Fairy | RESCENE 'With', 'YoYo' Music Show Behind",
           "url": "https://www.youtube.com/watch?v=58SBYuq6wng",
-          "thumbnail": "https://i.ytimg.com/vi/58SBYuq6wng/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/58SBYuq6wng/maxresdefault.webp",
           "publishedAt": "2026-12-09T00:00:00.000Z",
           "updatedAt": "2026-12-09T00:00:00.000Z",
           "videoType": "video",
@@ -416,7 +416,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "KDNx-drjXfs",
@@ -615,8 +616,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "bwwaV0vdYKs",
@@ -660,9 +660,9 @@
         },
         {
           "videoId": "-glMdOcqLEo",
-          "title": "RESCENE (리센느) '백화요란(Inside Out)' Recording Behind",
+          "title": "RESCENE 'YoYo (Inside Out)' Recording Behind",
           "url": "https://www.youtube.com/watch?v=-glMdOcqLEo",
-          "thumbnail": "https://i.ytimg.com/vi/-glMdOcqLEo/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-glMdOcqLEo/maxresdefault.webp",
           "publishedAt": "2026-11-30T00:00:00.000Z",
           "updatedAt": "2026-11-30T00:00:00.000Z",
           "videoType": "video",
@@ -675,7 +675,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Yk6qAZnJjMk",
@@ -874,8 +875,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "VDIGT03SjV4",
@@ -1074,8 +1074,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "cN0Rm_p0Lcs",
@@ -1274,8 +1273,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "1BtPuLvMxz4",
@@ -1781,7 +1779,7 @@
           "videoId": "T7JNQkdLTiI",
           "title": "리마인 우리 안아🫂ㅣRESCENE (리센느) 'With' MV Behind",
           "url": "https://www.youtube.com/watch?v=T7JNQkdLTiI",
-          "thumbnail": "https://i.ytimg.com/vi/T7JNQkdLTiI/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/T7JNQkdLTiI/maxresdefault.webp",
           "publishedAt": "2026-11-09T00:00:00.000Z",
           "updatedAt": "2026-11-09T00:00:00.000Z",
           "videoType": "video",
@@ -1794,7 +1792,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "IrcrSlCCkGo",
@@ -1940,7 +1939,7 @@
           "videoId": "0olI9n7KozQ",
           "title": "러닝온 러닝온 러닝온 유우우우우🏃‍♀️ㅣ RESCENE (리센느) ‘PULSE’ Jacket Photoshoot Behind",
           "url": "https://www.youtube.com/watch?v=0olI9n7KozQ",
-          "thumbnail": "https://i.ytimg.com/vi/0olI9n7KozQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/0olI9n7KozQ/maxresdefault.webp",
           "publishedAt": "2026-11-05T00:00:00.000Z",
           "updatedAt": "2026-11-05T00:00:00.000Z",
           "videoType": "video",
@@ -1953,7 +1952,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "2-PnDIvhIzc",
@@ -1972,8 +1972,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "_ldpW3AQWWA",
@@ -2059,7 +2058,7 @@
           "videoId": "cL_B5W4gBRU",
           "title": "RESCENE (리센느) '백화요란(Inside Out)' 응원법 (Fanchant Guide)",
           "url": "https://www.youtube.com/watch?v=cL_B5W4gBRU",
-          "thumbnail": "https://i.ytimg.com/vi/cL_B5W4gBRU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/cL_B5W4gBRU/maxresdefault.webp",
           "publishedAt": "2026-11-03T00:00:00.000Z",
           "updatedAt": "2026-11-03T00:00:00.000Z",
           "videoType": "video",
@@ -2072,13 +2071,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "cLtl2aFq_6M",
           "title": "RESCENE (리센느) 'With' 응원법 (Fanchant Guide)",
           "url": "https://www.youtube.com/watch?v=cLtl2aFq_6M",
-          "thumbnail": "https://i.ytimg.com/vi/cLtl2aFq_6M/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/cLtl2aFq_6M/maxresdefault.webp",
           "publishedAt": "2026-11-03T00:00:00.000Z",
           "updatedAt": "2026-11-03T00:00:00.000Z",
           "videoType": "video",
@@ -2091,13 +2091,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "pey3E47eSc8",
           "title": "RESCENE (리센느) 'With' Official MV",
           "url": "https://www.youtube.com/watch?v=pey3E47eSc8",
-          "thumbnail": "https://i.ytimg.com/vi/pey3E47eSc8/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/pey3E47eSc8/maxresdefault.webp",
           "publishedAt": "2026-11-03T00:00:00.000Z",
           "updatedAt": "2026-11-03T00:00:00.000Z",
           "videoType": "video",
@@ -2110,7 +2111,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "KcTEkBTAP3I",
@@ -2156,7 +2158,7 @@
           "videoId": "SsoyXhImVGc",
           "title": "[BASE NOTES] RESCENE (리센느) MLB 광고 Behind",
           "url": "https://www.youtube.com/watch?v=SsoyXhImVGc",
-          "thumbnail": "https://i.ytimg.com/vi/SsoyXhImVGc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/SsoyXhImVGc/maxresdefault.webp",
           "publishedAt": "2026-11-01T00:00:00.000Z",
           "updatedAt": "2026-11-01T00:00:00.000Z",
           "videoType": "video",
@@ -2169,7 +2171,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "EYrU4Zphz8s",
@@ -2288,8 +2291,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "_KseVSTX0KU",
@@ -2568,8 +2570,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "wzgKCSJlgKw",
@@ -2608,8 +2609,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "C3rVwz4OD9I",
@@ -2628,8 +2628,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "gfEWFQP4nLU",
@@ -2648,8 +2647,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "jCUVvU05r1k",
@@ -2668,8 +2666,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "XOEZAjPh4Nw",
@@ -2688,8 +2685,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "JCdkBe3d2b8",
@@ -2708,14 +2704,13 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "xcGwV9UO_ZY",
           "title": "[BASE NOTES] RESCENE (리센느) 2026 더팩트 뮤직 어워즈 Behind",
           "url": "https://www.youtube.com/watch?v=xcGwV9UO_ZY",
-          "thumbnail": "https://i.ytimg.com/vi/xcGwV9UO_ZY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/xcGwV9UO_ZY/maxresdefault.webp",
           "publishedAt": "2026-10-21T00:00:00.000Z",
           "updatedAt": "2026-10-21T00:00:00.000Z",
           "videoType": "video",
@@ -2728,7 +2723,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "HE9S7yp_hV0",
@@ -2867,8 +2863,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "H0rmUNUSA5I",
@@ -2934,7 +2929,7 @@
           "videoId": "TqG08KO4kzk",
           "title": "[BASE NOTES] RESCENE (리센느) 2026 K-WORLD DREAM AWARDS & SPOTV K-POP AWARDS",
           "url": "https://www.youtube.com/watch?v=TqG08KO4kzk",
-          "thumbnail": "https://i.ytimg.com/vi/TqG08KO4kzk/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/TqG08KO4kzk/maxresdefault.webp",
           "publishedAt": "2026-10-07T00:00:00.000Z",
           "updatedAt": "2026-10-07T00:00:00.000Z",
           "videoType": "video",
@@ -2947,7 +2942,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "YJr1crCM1Fk",
@@ -3033,7 +3029,7 @@
           "videoId": "26WwZmXYEuo",
           "title": "리브와 메이를 찾아 | 몰래 온 손님 | RESCENE (리센느)",
           "url": "https://www.youtube.com/watch?v=26WwZmXYEuo",
-          "thumbnail": "https://i.ytimg.com/vi/26WwZmXYEuo/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/26WwZmXYEuo/maxresdefault.webp",
           "publishedAt": "2026-10-01T00:00:00.000Z",
           "updatedAt": "2026-10-01T00:00:00.000Z",
           "videoType": "video",
@@ -3046,7 +3042,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "lkHYRzXyGnk",
@@ -3090,9 +3087,9 @@
         },
         {
           "videoId": "--s_1b5--w0",
-          "title": "[Special Clip] RESCENE (리센느) 2026 추석 인사 영상",
+          "title": "[Special Clip] RESCENE 2026 Chuseok Greeting Video",
           "url": "https://www.youtube.com/watch?v=--s_1b5--w0",
-          "thumbnail": "https://i.ytimg.com/vi/--s_1b5--w0/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/--s_1b5--w0/maxresdefault.webp",
           "publishedAt": "2026-09-25T00:00:00.000Z",
           "updatedAt": "2026-09-25T00:00:00.000Z",
           "videoType": "video",
@@ -3105,13 +3102,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "1mG07rXW1hM",
           "title": "[BASE NOTES] RESCENE (리센느) KCON LA 2026 Behind",
           "url": "https://www.youtube.com/watch?v=1mG07rXW1hM",
-          "thumbnail": "https://i.ytimg.com/vi/1mG07rXW1hM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/1mG07rXW1hM/maxresdefault.webp",
           "publishedAt": "2026-09-23T00:00:00.000Z",
           "updatedAt": "2026-09-23T00:00:00.000Z",
           "videoType": "video",
@@ -3124,7 +3122,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "jmR6pAUw5Ps",
@@ -3363,8 +3362,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "uvnpuCAz-FE",
@@ -3470,7 +3468,7 @@
           "videoId": "ijkXse3qPG4",
           "title": "장기자랑에서 누가 돌아왔게💃 | 리센느닷없이 EP.02 | RESCENE (리센느)",
           "url": "https://www.youtube.com/watch?v=ijkXse3qPG4",
-          "thumbnail": "https://i.ytimg.com/vi/ijkXse3qPG4/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/ijkXse3qPG4/maxresdefault.webp",
           "publishedAt": "2026-09-12T00:00:00.000Z",
           "updatedAt": "2026-09-12T00:00:00.000Z",
           "videoType": "video",
@@ -3483,7 +3481,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "hXtUcbHIsOk",
@@ -3702,8 +3701,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "jGyDVoKfmOY",
@@ -3767,9 +3765,9 @@
         },
         {
           "videoId": "MOtTXqDWt2Y",
-          "title": "[티저] 느닷없이 나타나서 당황하셨다고요? | 리센느닷없이 Teaser | RESCENE (리센느)",
+          "title": "[Teaser] Surprised that we showed up out of the blue? | RESCENE-Unexpected Teaser | RESCENE",
           "url": "https://www.youtube.com/watch?v=MOtTXqDWt2Y",
-          "thumbnail": "https://i.ytimg.com/vi/MOtTXqDWt2Y/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MOtTXqDWt2Y/maxresdefault.webp",
           "publishedAt": "2026-09-04T00:00:00.000Z",
           "updatedAt": "2026-09-04T00:00:00.000Z",
           "videoType": "video",
@@ -3782,7 +3780,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "YjDFbRB29FA",
@@ -3921,8 +3920,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "JPAKX4X_9WU",
@@ -4321,8 +4319,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "d1fl84PzL2c",
@@ -4481,8 +4478,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "CSIJgpCNoO4",
@@ -4668,7 +4664,7 @@
           "videoId": "1oa2lvQAfUM",
           "title": "챌린지 열차 출발🚂 | RESCENE (리센느) 'Pretty Girl' 챌린지 Behind",
           "url": "https://www.youtube.com/watch?v=1oa2lvQAfUM",
-          "thumbnail": "https://i.ytimg.com/vi/1oa2lvQAfUM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/1oa2lvQAfUM/maxresdefault.webp",
           "publishedAt": "2026-08-05T00:00:00.000Z",
           "updatedAt": "2026-08-05T00:00:00.000Z",
           "videoType": "video",
@@ -4681,7 +4677,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "dgUOLHElpJg",
@@ -4725,9 +4722,9 @@
         },
         {
           "videoId": "KBjYld2nKiw",
-          "title": "🥟와 🐶 출동 | RESCENE (리센느) 'Pretty Girl' 음악방송 Behind #2",
+          "title": "🥟 and 🐶 Assemble | RESCENE 'Pretty Girl' Music Show Behind #2",
           "url": "https://www.youtube.com/watch?v=KBjYld2nKiw",
-          "thumbnail": "https://i.ytimg.com/vi/KBjYld2nKiw/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/KBjYld2nKiw/maxresdefault.webp",
           "publishedAt": "2026-08-01T00:00:00.000Z",
           "updatedAt": "2026-08-01T00:00:00.000Z",
           "videoType": "video",
@@ -4740,7 +4737,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "bDE6e40utiY",
@@ -4806,7 +4804,7 @@
           "videoId": "sqPUUBJzK1k",
           "title": "고마워 리마인🫶 | RESCENE (리센느) 'Pretty Girl' 음악방송 Behind #1",
           "url": "https://www.youtube.com/watch?v=sqPUUBJzK1k",
-          "thumbnail": "https://i.ytimg.com/vi/sqPUUBJzK1k/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/sqPUUBJzK1k/maxresdefault.webp",
           "publishedAt": "2026-07-29T00:00:00.000Z",
           "updatedAt": "2026-07-29T00:00:00.000Z",
           "videoType": "video",
@@ -4819,7 +4817,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Pxh0l3o8H14",
@@ -4865,7 +4864,7 @@
           "videoId": "bd42NE8dFDI",
           "title": "카라 선배님 사랑합니다🩷ㅣRESCENE (리센느) 'Pretty Girl' 스페셜 무대 Behind",
           "url": "https://www.youtube.com/watch?v=bd42NE8dFDI",
-          "thumbnail": "https://i.ytimg.com/vi/bd42NE8dFDI/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/bd42NE8dFDI/maxresdefault.webp",
           "publishedAt": "2026-07-25T00:00:00.000Z",
           "updatedAt": "2026-07-25T00:00:00.000Z",
           "videoType": "video",
@@ -4878,7 +4877,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "igJq3rvLld8",
@@ -5084,7 +5084,7 @@
           "videoId": "XhYthT7FAIY",
           "title": "난~ 프리티걸🪞ㅣRESCENE (리센느) 'Pretty Girl' Jacket Photoshoot & Special Video Behind",
           "url": "https://www.youtube.com/watch?v=XhYthT7FAIY",
-          "thumbnail": "https://i.ytimg.com/vi/XhYthT7FAIY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/XhYthT7FAIY/maxresdefault.webp",
           "publishedAt": "2026-07-22T00:00:00.000Z",
           "updatedAt": "2026-07-22T00:00:00.000Z",
           "videoType": "video",
@@ -5097,7 +5097,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "kalnsqjQD0Y",
@@ -5483,7 +5484,7 @@
           "videoId": "dglF9_PJqto",
           "title": "RESCENE (리센느) 'Pretty Girl' Dance Practice",
           "url": "https://www.youtube.com/watch?v=dglF9_PJqto",
-          "thumbnail": "https://i.ytimg.com/vi/dglF9_PJqto/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/dglF9_PJqto/maxresdefault.webp",
           "publishedAt": "2026-07-16T00:00:00.000Z",
           "updatedAt": "2026-07-16T00:00:00.000Z",
           "videoType": "video",
@@ -5496,7 +5497,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "iZwSXs8jZB4",
@@ -5522,7 +5524,7 @@
           "videoId": "zDTijSf4UHo",
           "title": "???: 리센느 영상 다봤다💗 YouTube: 어림도 없지 아직 안 푼 이야기 대방출 갑니다! | YouTube 케봉박두 EP.2 RESCENE(리센느)",
           "url": "https://www.youtube.com/watch?v=zDTijSf4UHo",
-          "thumbnail": "https://i.ytimg.com/vi/zDTijSf4UHo/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/zDTijSf4UHo/maxresdefault.webp",
           "publishedAt": "2026-07-16T00:00:00.000Z",
           "updatedAt": "2026-07-16T00:00:00.000Z",
           "videoType": "video",
@@ -5535,7 +5537,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "46SJ_LDyEDw",
@@ -6061,7 +6064,7 @@
           "videoId": "RX592yMx7P0",
           "title": "RESCENE (리센느) 'Pretty Girl' 응원법 (Fanchant Guide)",
           "url": "https://www.youtube.com/watch?v=RX592yMx7P0",
-          "thumbnail": "https://i.ytimg.com/vi/RX592yMx7P0/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/RX592yMx7P0/maxresdefault.webp",
           "publishedAt": "2026-07-09T00:00:00.000Z",
           "updatedAt": "2026-07-09T00:00:00.000Z",
           "videoType": "video",
@@ -6074,7 +6077,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "VVz51TxI8a0",
@@ -6180,7 +6184,7 @@
           "videoId": "qZlu2j2SiBA",
           "title": "RESCENE (리센느) 'Pretty Girl' Special Video",
           "url": "https://www.youtube.com/watch?v=qZlu2j2SiBA",
-          "thumbnail": "https://i.ytimg.com/vi/qZlu2j2SiBA/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/qZlu2j2SiBA/maxresdefault.webp",
           "publishedAt": "2026-07-08T00:00:00.000Z",
           "updatedAt": "2026-07-08T00:00:00.000Z",
           "videoType": "video",
@@ -6193,7 +6197,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "s5ve_1aD74k",
@@ -6379,7 +6384,7 @@
           "videoId": "NTEAtCU6kZ0",
           "title": "RESCENE (리센느) 'Pretty Girl' Special Video Teaser",
           "url": "https://www.youtube.com/watch?v=NTEAtCU6kZ0",
-          "thumbnail": "https://i.ytimg.com/vi/NTEAtCU6kZ0/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/NTEAtCU6kZ0/maxresdefault.webp",
           "publishedAt": "2026-07-06T00:00:00.000Z",
           "updatedAt": "2026-07-06T00:00:00.000Z",
           "videoType": "video",
@@ -6392,7 +6397,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "e_RTmXn5nPo",
@@ -6438,7 +6444,7 @@
           "videoId": "sa29RXO7ruM",
           "title": "[BASE NOTES] RESCENE (리센느) 그레인온 카사베르디 광고 Behind",
           "url": "https://www.youtube.com/watch?v=sa29RXO7ruM",
-          "thumbnail": "https://i.ytimg.com/vi/sa29RXO7ruM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/sa29RXO7ruM/maxresdefault.webp",
           "publishedAt": "2026-07-05T00:00:00.000Z",
           "updatedAt": "2026-07-05T00:00:00.000Z",
           "videoType": "video",
@@ -6451,13 +6457,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "4E6aUYPMmas",
           "title": "음방 오이데 오이데 마떼루용~⭐️ | RESCENE (리센느) ‘LOVE ATTACK’ 갸루 ver. 음악방송 Behind",
           "url": "https://www.youtube.com/watch?v=4E6aUYPMmas",
-          "thumbnail": "https://i.ytimg.com/vi/4E6aUYPMmas/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/4E6aUYPMmas/maxresdefault.webp",
           "publishedAt": "2026-07-04T00:00:00.000Z",
           "updatedAt": "2026-07-04T00:00:00.000Z",
           "videoType": "video",
@@ -6470,7 +6477,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "u0YZVUvlGSk",
@@ -6616,7 +6624,7 @@
           "videoId": "c13--HEy_8U",
           "title": "메이 (MAY) 'Put Your Records On' COVER (원곡: Corinne Bailey Rae) Photo Booth Ver.",
           "url": "https://www.youtube.com/watch?v=c13--HEy_8U",
-          "thumbnail": "https://i.ytimg.com/vi/c13--HEy_8U/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/c13--HEy_8U/maxresdefault.webp",
           "publishedAt": "2026-06-29T00:00:00.000Z",
           "updatedAt": "2026-06-29T00:00:00.000Z",
           "videoType": "video",
@@ -6629,7 +6637,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "vRnXOGS8ne8",
@@ -6735,7 +6744,7 @@
           "videoId": "xclVi9zCFdY",
           "title": "[Re-log] 먹짱 원짱, 대만에 가다 🍴 | RESCENE (리센느) vlog",
           "url": "https://www.youtube.com/watch?v=xclVi9zCFdY",
-          "thumbnail": "https://i.ytimg.com/vi/xclVi9zCFdY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/xclVi9zCFdY/maxresdefault.webp",
           "publishedAt": "2026-06-24T00:00:00.000Z",
           "updatedAt": "2026-06-24T00:00:00.000Z",
           "videoType": "video",
@@ -6748,7 +6757,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "j8dkkFeaq4Q",
@@ -6874,7 +6884,7 @@
           "videoId": "mD2pNO7mbbg",
           "title": "고기다리고 고기다리셨습니다🏃‍♀️✨ | 메이의 걸어서 거제 속으로 | RESCENE (리센느)",
           "url": "https://www.youtube.com/watch?v=mD2pNO7mbbg",
-          "thumbnail": "https://i.ytimg.com/vi/mD2pNO7mbbg/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/mD2pNO7mbbg/maxresdefault.webp",
           "publishedAt": "2026-06-20T00:00:00.000Z",
           "updatedAt": "2026-06-20T00:00:00.000Z",
           "videoType": "video",
@@ -6887,7 +6897,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Ax10wKRN10Q",
@@ -7013,7 +7024,7 @@
           "videoId": "Gdez_IKDK-I",
           "title": "[Re:Creation] 리센느의 방방곡곡 in 거제 | RESCENE (리센느)",
           "url": "https://www.youtube.com/watch?v=Gdez_IKDK-I",
-          "thumbnail": "https://i.ytimg.com/vi/Gdez_IKDK-I/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/Gdez_IKDK-I/maxresdefault.webp",
           "publishedAt": "2026-06-17T00:00:00.000Z",
           "updatedAt": "2026-06-17T00:00:00.000Z",
           "videoType": "video",
@@ -7026,7 +7037,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "jvIClammRHs",
@@ -7112,7 +7124,7 @@
           "videoId": "V-Tz0gvDiG4",
           "title": "[Re-log] 미나미의 메이크업 교실🪞💄 with 메이 | RESCENE (리센느) vlog",
           "url": "https://www.youtube.com/watch?v=V-Tz0gvDiG4",
-          "thumbnail": "https://i.ytimg.com/vi/V-Tz0gvDiG4/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/V-Tz0gvDiG4/maxresdefault.webp",
           "publishedAt": "2026-06-13T00:00:00.000Z",
           "updatedAt": "2026-06-13T00:00:00.000Z",
           "videoType": "video",
@@ -7125,7 +7137,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "aEaCLkOJdG8",
@@ -7331,7 +7344,7 @@
           "videoId": "jyQnpPFQ2PA",
           "title": "💗리마인의 하트를 픽업~💗 | Re:Creation 센느 센느 룬 | RESCENE (리센느)",
           "url": "https://www.youtube.com/watch?v=jyQnpPFQ2PA",
-          "thumbnail": "https://i.ytimg.com/vi/jyQnpPFQ2PA/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/jyQnpPFQ2PA/maxresdefault.webp",
           "publishedAt": "2026-06-07T00:00:00.000Z",
           "updatedAt": "2026-06-07T00:00:00.000Z",
           "videoType": "video",
@@ -7344,7 +7357,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "O_QATiHzjK4",
@@ -7428,9 +7442,9 @@
         },
         {
           "videoId": "ZZRcStcyalM",
-          "title": "RESCENE (리센느) 'LOVE ATTACK' Dance Practice (갸루 ver.)",
+          "title": "RESCENE 'LOVE ATTACK' Dance Practice (Gyaru ver.)",
           "url": "https://www.youtube.com/watch?v=ZZRcStcyalM",
-          "thumbnail": "https://i.ytimg.com/vi/ZZRcStcyalM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/ZZRcStcyalM/maxresdefault.webp",
           "publishedAt": "2026-06-04T00:00:00.000Z",
           "updatedAt": "2026-06-04T00:00:00.000Z",
           "videoType": "video",
@@ -7443,7 +7457,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "I_C6jACrTSI",
@@ -7549,7 +7564,7 @@
           "videoId": "3sFoaAhh6GM",
           "title": "[BASE NOTES] RESCENE (리센느) KCON JAPAN 2026 Behind",
           "url": "https://www.youtube.com/watch?v=3sFoaAhh6GM",
-          "thumbnail": "https://i.ytimg.com/vi/3sFoaAhh6GM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/3sFoaAhh6GM/maxresdefault.webp",
           "publishedAt": "2026-05-30T00:00:00.000Z",
           "updatedAt": "2026-05-30T00:00:00.000Z",
           "videoType": "video",
@@ -7562,7 +7577,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "egyho1BVbhU",
@@ -7586,9 +7602,9 @@
         },
         {
           "videoId": "WvDMIvcUc2Q",
-          "title": "𝗥𝗘𝗦𝗖𝗘𝗡𝗘 𝗣𝗟𝗔𝗬𝗟𝗜𝗦𝗧 | 걸으면서 파라파라나 춰야지🏃🏻🏃🏻‍♀️ | 산책할 때 듣기 좋은 플레이리스트💿",
+          "title": "RESECTENE PARAYLIST | Time to dance Parapara while walking 🏃🏻🏃🏻‍♀️ | A playlist perfect for a walk 💿",
           "url": "https://www.youtube.com/watch?v=WvDMIvcUc2Q",
-          "thumbnail": "https://i.ytimg.com/vi/WvDMIvcUc2Q/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/WvDMIvcUc2Q/maxresdefault.webp",
           "publishedAt": "2026-05-30T00:00:00.000Z",
           "updatedAt": "2026-05-30T00:00:00.000Z",
           "videoType": "video",
@@ -7601,7 +7617,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "qnHKH05VqU4",
@@ -7727,7 +7744,7 @@
           "videoId": "3JHcXOBYERA",
           "title": "[Re-log] 까엉티비 🐹 | 우리 막내가 벌써 성인 준비를?! | RESCENE (리센느) vlog",
           "url": "https://www.youtube.com/watch?v=3JHcXOBYERA",
-          "thumbnail": "https://i.ytimg.com/vi/3JHcXOBYERA/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/3JHcXOBYERA/maxresdefault.webp",
           "publishedAt": "2026-05-24T00:00:00.000Z",
           "updatedAt": "2026-05-24T00:00:00.000Z",
           "videoType": "video",
@@ -7740,7 +7757,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "bClA2Os6vpE",
@@ -7866,7 +7884,7 @@
           "videoId": "O0BVlom5poY",
           "title": "리브 (LIV) '내 남자 친구에게' COVER (원곡: Fin.K.L) Photo Booth Ver.",
           "url": "https://www.youtube.com/watch?v=O0BVlom5poY",
-          "thumbnail": "https://i.ytimg.com/vi/O0BVlom5poY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/O0BVlom5poY/maxresdefault.webp",
           "publishedAt": "2026-05-20T00:00:00.000Z",
           "updatedAt": "2026-05-20T00:00:00.000Z",
           "videoType": "video",
@@ -7879,7 +7897,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "rsDGUsjekn0",
@@ -8085,7 +8104,7 @@
           "videoId": "v_lvcboab9w",
           "title": "추구미 실현👑 | RESCENE (리센느) ‘Runaway’ 음악방송 Behind #2",
           "url": "https://www.youtube.com/watch?v=v_lvcboab9w",
-          "thumbnail": "https://i.ytimg.com/vi/v_lvcboab9w/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/v_lvcboab9w/maxresdefault.webp",
           "publishedAt": "2026-05-13T00:00:00.000Z",
           "updatedAt": "2026-05-13T00:00:00.000Z",
           "videoType": "video",
@@ -8098,7 +8117,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "ymDN-fE7tEI",
@@ -8464,7 +8484,7 @@
           "videoId": "h-gPZhMkvFo",
           "title": "이어져 가서는 닿기를💓 | RESCENE (리센느) ‘Runaway’ 음악방송 Behind #1",
           "url": "https://www.youtube.com/watch?v=h-gPZhMkvFo",
-          "thumbnail": "https://i.ytimg.com/vi/h-gPZhMkvFo/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/h-gPZhMkvFo/maxresdefault.webp",
           "publishedAt": "2026-05-07T00:00:00.000Z",
           "updatedAt": "2026-05-07T00:00:00.000Z",
           "videoType": "video",
@@ -8477,7 +8497,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "fNvJkt1ZkVQ",
@@ -8543,7 +8564,7 @@
           "videoId": "pZ0ZM-2jvwg",
           "title": "다들 많이 기다렸지?💃ㅣRESCENE (리센느) 'Runaway' Dance Practice Behind",
           "url": "https://www.youtube.com/watch?v=pZ0ZM-2jvwg",
-          "thumbnail": "https://i.ytimg.com/vi/pZ0ZM-2jvwg/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/pZ0ZM-2jvwg/maxresdefault.webp",
           "publishedAt": "2026-05-05T00:00:00.000Z",
           "updatedAt": "2026-05-05T00:00:00.000Z",
           "videoType": "video",
@@ -8556,7 +8577,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "wea0W6E0a_E",
@@ -8642,7 +8664,7 @@
           "videoId": "4NvNGILmy0Y",
           "title": "어서와~ 게릴라 콘서트는 처음이지?😎 | 'GIRL GROOVE' GUERRILLA CONCERT | RESCENE (리센느)",
           "url": "https://www.youtube.com/watch?v=4NvNGILmy0Y",
-          "thumbnail": "https://i.ytimg.com/vi/4NvNGILmy0Y/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/4NvNGILmy0Y/maxresdefault.webp",
           "publishedAt": "2026-04-30T00:00:00.000Z",
           "updatedAt": "2026-04-30T00:00:00.000Z",
           "videoType": "video",
@@ -8655,7 +8677,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "dzTYVtH8XJw",
@@ -8821,7 +8844,7 @@
           "videoId": "h_hW4FoKadc",
           "title": "[BASE NOTES] RESCENE (리센느) 'Runaway' Recording Behind",
           "url": "https://www.youtube.com/watch?v=h_hW4FoKadc",
-          "thumbnail": "https://i.ytimg.com/vi/h_hW4FoKadc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/h_hW4FoKadc/maxresdefault.webp",
           "publishedAt": "2026-04-28T00:00:00.000Z",
           "updatedAt": "2026-04-28T00:00:00.000Z",
           "videoType": "video",
@@ -8834,7 +8857,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "n2mgA4HQdcI",
@@ -9220,7 +9244,7 @@
           "videoId": "qrYBehtpojM",
           "title": "찾았다 리센느🦌ㅣRESCENE (리센느) 'Runaway' MV Behind",
           "url": "https://www.youtube.com/watch?v=qrYBehtpojM",
-          "thumbnail": "https://i.ytimg.com/vi/qrYBehtpojM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/qrYBehtpojM/maxresdefault.webp",
           "publishedAt": "2026-04-23T00:00:00.000Z",
           "updatedAt": "2026-04-23T00:00:00.000Z",
           "videoType": "video",
@@ -9233,7 +9257,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Yf1DMWGvWxA",
@@ -9439,7 +9464,7 @@
           "videoId": "LA46XZjrrZk",
           "title": "너만의 지니가 되어 줄게🧞‍♂️ㅣRESCENE (리센느) 'Runaway' Jacket Photoshoot Behind",
           "url": "https://www.youtube.com/watch?v=LA46XZjrrZk",
-          "thumbnail": "https://i.ytimg.com/vi/LA46XZjrrZk/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/LA46XZjrrZk/maxresdefault.webp",
           "publishedAt": "2026-04-21T00:00:00.000Z",
           "updatedAt": "2026-04-21T00:00:00.000Z",
           "videoType": "video",
@@ -9452,7 +9477,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "r4KtC_X87uQ",
@@ -9778,7 +9804,7 @@
           "videoId": "aDtNrdAk5gg",
           "title": "RESCENE (리센느) 'Runaway' Band Live ver.",
           "url": "https://www.youtube.com/watch?v=aDtNrdAk5gg",
-          "thumbnail": "https://i.ytimg.com/vi/aDtNrdAk5gg/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/aDtNrdAk5gg/maxresdefault.webp",
           "publishedAt": "2026-04-16T00:00:00.000Z",
           "updatedAt": "2026-04-16T00:00:00.000Z",
           "videoType": "video",
@@ -9791,7 +9817,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "b8vrQtvW2HM",
@@ -10077,7 +10104,7 @@
           "videoId": "wiZhzVP25H8",
           "title": "RESCENE (리센느) 'Runaway' Dance Practice",
           "url": "https://www.youtube.com/watch?v=wiZhzVP25H8",
-          "thumbnail": "https://i.ytimg.com/vi/wiZhzVP25H8/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/wiZhzVP25H8/maxresdefault.webp",
           "publishedAt": "2026-04-14T00:00:00.000Z",
           "updatedAt": "2026-04-14T00:00:00.000Z",
           "videoType": "video",
@@ -10090,7 +10117,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "bDV1iZpWTi8",
@@ -10336,7 +10364,7 @@
           "videoId": "c7n5ZNS_9sg",
           "title": "RESCENE (리센느) 'Runaway' MV Reaction",
           "url": "https://www.youtube.com/watch?v=c7n5ZNS_9sg",
-          "thumbnail": "https://i.ytimg.com/vi/c7n5ZNS_9sg/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/c7n5ZNS_9sg/maxresdefault.webp",
           "publishedAt": "2026-04-10T00:00:00.000Z",
           "updatedAt": "2026-04-10T00:00:00.000Z",
           "videoType": "video",
@@ -10349,7 +10377,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "hDWUlMcr8vA",
@@ -10415,7 +10444,7 @@
           "videoId": "Gu_4J16N2fY",
           "title": "RESCENE (리센느) 'Runaway' Performance Video",
           "url": "https://www.youtube.com/watch?v=Gu_4J16N2fY",
-          "thumbnail": "https://i.ytimg.com/vi/Gu_4J16N2fY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/Gu_4J16N2fY/maxresdefault.webp",
           "publishedAt": "2026-04-09T00:00:00.000Z",
           "updatedAt": "2026-04-09T00:00:00.000Z",
           "videoType": "video",
@@ -10428,7 +10457,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "iPXWk8tbpmA",
@@ -10494,7 +10524,7 @@
           "videoId": "7DZlkZ4bMpU",
           "title": "RESCENE (리센느) 'Runaway' 응원법 (Fanchant Guide)",
           "url": "https://www.youtube.com/watch?v=7DZlkZ4bMpU",
-          "thumbnail": "https://i.ytimg.com/vi/7DZlkZ4bMpU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/7DZlkZ4bMpU/maxresdefault.webp",
           "publishedAt": "2026-04-08T00:00:00.000Z",
           "updatedAt": "2026-04-08T00:00:00.000Z",
           "videoType": "video",
@@ -10507,7 +10537,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "HJSWawrN0MY",
@@ -10593,7 +10624,7 @@
           "videoId": "rsZwrTNklos",
           "title": "RESCENE (리센느) 'Runaway' Official MV",
           "url": "https://www.youtube.com/watch?v=rsZwrTNklos",
-          "thumbnail": "https://i.ytimg.com/vi/rsZwrTNklos/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/rsZwrTNklos/maxresdefault.webp",
           "publishedAt": "2026-04-08T00:00:00.000Z",
           "updatedAt": "2026-04-08T00:00:00.000Z",
           "videoType": "video",
@@ -10606,7 +10637,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "SsZwyvEUi2A",
@@ -10632,7 +10664,7 @@
           "videoId": "GDuMrCcZ0Ls",
           "title": "RESCENE (리센느) 'Runaway' Official MV Teaser 2",
           "url": "https://www.youtube.com/watch?v=GDuMrCcZ0Ls",
-          "thumbnail": "https://i.ytimg.com/vi/GDuMrCcZ0Ls/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/GDuMrCcZ0Ls/maxresdefault.webp",
           "publishedAt": "2026-04-07T00:00:00.000Z",
           "updatedAt": "2026-04-07T00:00:00.000Z",
           "videoType": "video",
@@ -10645,7 +10677,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "LtwcIffpIqc",
@@ -10729,9 +10762,9 @@
         },
         {
           "videoId": "G-1Nc7tTJns",
-          "title": "RESCENE (리센느) '다시 만난 세계 (Into The New World)' Dance Practice (원곡: 소녀시대)",
+          "title": "RESCENE 'Into the New World' Dance Practice (Original: Girls' Generation)",
           "url": "https://www.youtube.com/watch?v=G-1Nc7tTJns",
-          "thumbnail": "https://i.ytimg.com/vi/G-1Nc7tTJns/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/G-1Nc7tTJns/maxresdefault.webp",
           "publishedAt": "2026-04-05T00:00:00.000Z",
           "updatedAt": "2026-04-05T00:00:00.000Z",
           "videoType": "video",
@@ -10744,7 +10777,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "tLRsC95ILBw",
@@ -10770,7 +10804,7 @@
           "videoId": "uOOJQqXyTh0",
           "title": "리미니(x) 레미니(o) 이렇게 부르면 발음이 더 귀엽그든요~🩷 | remini 캐릭터 발표회 | RESCENE (리센느)",
           "url": "https://www.youtube.com/watch?v=uOOJQqXyTh0",
-          "thumbnail": "https://i.ytimg.com/vi/uOOJQqXyTh0/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/uOOJQqXyTh0/maxresdefault.webp",
           "publishedAt": "2026-04-04T00:00:00.000Z",
           "updatedAt": "2026-04-04T00:00:00.000Z",
           "videoType": "video",
@@ -10783,7 +10817,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "V3zzQr244dc",
@@ -10809,7 +10844,7 @@
           "videoId": "mW8lnWqcAmg",
           "title": "RESCENE (리센느) 'Runaway' Official MV Teaser 1",
           "url": "https://www.youtube.com/watch?v=mW8lnWqcAmg",
-          "thumbnail": "https://i.ytimg.com/vi/mW8lnWqcAmg/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/mW8lnWqcAmg/maxresdefault.webp",
           "publishedAt": "2026-04-03T00:00:00.000Z",
           "updatedAt": "2026-04-03T00:00:00.000Z",
           "videoType": "video",
@@ -10822,7 +10857,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "VR0U-SQfc_c",
@@ -11248,7 +11284,7 @@
           "videoId": "WkUINlol-OY",
           "title": "[RESCENE HAPPY 2nd ANNIVERSARY] FAKE RE:SCENE ㅣ 리센느, 학교에 가다?!🏫",
           "url": "https://www.youtube.com/watch?v=WkUINlol-OY",
-          "thumbnail": "https://i.ytimg.com/vi/WkUINlol-OY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/WkUINlol-OY/maxresdefault.webp",
           "publishedAt": "2026-03-26T00:00:00.000Z",
           "updatedAt": "2026-03-26T00:00:00.000Z",
           "videoType": "video",
@@ -11261,7 +11297,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "ZoKjU232QKg",
@@ -11487,7 +11524,7 @@
           "videoId": "r17X1HWHxsM",
           "title": "[Re-log] 먹짱 원짱 😋🍽️ | RESCENE (리센느) vlog",
           "url": "https://www.youtube.com/watch?v=r17X1HWHxsM",
-          "thumbnail": "https://i.ytimg.com/vi/r17X1HWHxsM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/r17X1HWHxsM/maxresdefault.webp",
           "publishedAt": "2026-03-18T00:00:00.000Z",
           "updatedAt": "2026-03-18T00:00:00.000Z",
           "videoType": "video",
@@ -11500,7 +11537,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "ibXfcqYoeW4",
@@ -11586,7 +11624,7 @@
           "videoId": "uJ_MG1I_6MU",
           "title": "[Re-log] LIV’s Bertie Bott's Every Flavour Beans Taste Test🍬 | RESCENE (리센느) vlog",
           "url": "https://www.youtube.com/watch?v=uJ_MG1I_6MU",
-          "thumbnail": "https://i.ytimg.com/vi/uJ_MG1I_6MU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/uJ_MG1I_6MU/maxresdefault.webp",
           "publishedAt": "2026-03-11T00:00:00.000Z",
           "updatedAt": "2026-03-11T00:00:00.000Z",
           "videoType": "video",
@@ -11599,7 +11637,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "sqT3TPgiYMs",
@@ -11805,7 +11844,7 @@
           "videoId": "RiBPfWXPS9Y",
           "title": "[Re-log] 까엉티비 🐹 | RESCENE (리센느) vlog",
           "url": "https://www.youtube.com/watch?v=RiBPfWXPS9Y",
-          "thumbnail": "https://i.ytimg.com/vi/RiBPfWXPS9Y/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/RiBPfWXPS9Y/maxresdefault.webp",
           "publishedAt": "2026-03-04T00:00:00.000Z",
           "updatedAt": "2026-03-04T00:00:00.000Z",
           "videoType": "video",
@@ -11818,7 +11857,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "xtFS2K9aA9Q",
@@ -12324,7 +12364,7 @@
           "videoId": "wf7AR9GsZsk",
           "title": "[BASE NOTES] RESCENE (리센느) I-SHA 렌즈 광고 Behind",
           "url": "https://www.youtube.com/watch?v=wf7AR9GsZsk",
-          "thumbnail": "https://i.ytimg.com/vi/wf7AR9GsZsk/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/wf7AR9GsZsk/maxresdefault.webp",
           "publishedAt": "2026-02-25T00:00:00.000Z",
           "updatedAt": "2026-02-25T00:00:00.000Z",
           "videoType": "video",
@@ -12337,7 +12377,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "FtxkInW30-c",
@@ -12523,7 +12564,7 @@
           "videoId": "u-2SUo7p_vI",
           "title": "[BASE NOTES] RESCENE (리센느) 2025 인천공항 SKY FESTIVAL Behind",
           "url": "https://www.youtube.com/watch?v=u-2SUo7p_vI",
-          "thumbnail": "https://i.ytimg.com/vi/u-2SUo7p_vI/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/u-2SUo7p_vI/maxresdefault.webp",
           "publishedAt": "2026-02-19T00:00:00.000Z",
           "updatedAt": "2026-02-19T00:00:00.000Z",
           "videoType": "video",
@@ -12536,7 +12577,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "2zykenbgorw",
@@ -12560,9 +12602,9 @@
         },
         {
           "videoId": "B47O9OcvCXA",
-          "title": "[Special Clip] RESCENE (리센느) 2026 설 인사 영상",
+          "title": "[Special Clip] RESCENE 2026 Lunar New Year Greeting Video",
           "url": "https://www.youtube.com/watch?v=B47O9OcvCXA",
-          "thumbnail": "https://i.ytimg.com/vi/B47O9OcvCXA/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/B47O9OcvCXA/maxresdefault.webp",
           "publishedAt": "2026-02-17T00:00:00.000Z",
           "updatedAt": "2026-02-17T00:00:00.000Z",
           "videoType": "video",
@@ -12575,7 +12617,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "8MOVpzXlRow",
@@ -12839,9 +12882,9 @@
         },
         {
           "videoId": "fZIZYl6QMYQ",
-          "title": "[Re:Creation] 함께 꾸며요🎀 신년 맞이 메이의 다이어리 꾸미기📒✨ | RESCENE (리센느)",
+          "title": "[Re:Creation] Let’s decorate together🎀 MAY’s New Year’s journal decorating📒✨ | RESCENE",
           "url": "https://www.youtube.com/watch?v=fZIZYl6QMYQ",
-          "thumbnail": "https://i.ytimg.com/vi/fZIZYl6QMYQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/fZIZYl6QMYQ/maxresdefault.webp",
           "publishedAt": "2026-02-11T00:00:00.000Z",
           "updatedAt": "2026-02-11T00:00:00.000Z",
           "videoType": "video",
@@ -12854,7 +12897,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "HTj4NplR11M",
@@ -12918,9 +12962,9 @@
         },
         {
           "videoId": "97YE7zPrON8",
-          "title": "[Re-log] 미나미의 휴가 브이로그 in JAPAN 🏠 | RESCENE (리센느) vlog",
+          "title": "[Re-log] Minami's Vacation Vlog in JAPAN 🏠 | RESCENE vlog",
           "url": "https://www.youtube.com/watch?v=97YE7zPrON8",
-          "thumbnail": "https://i.ytimg.com/vi/97YE7zPrON8/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/97YE7zPrON8/maxresdefault.webp",
           "publishedAt": "2026-02-04T00:00:00.000Z",
           "updatedAt": "2026-02-04T00:00:00.000Z",
           "videoType": "video",
@@ -12933,7 +12977,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "CYi5QwYnPj8",
@@ -13217,9 +13262,9 @@
         },
         {
           "videoId": "UhgtuFEIAys",
-          "title": "[Re-log] JAPAN Convenience Store 🍨 | RESCENE (리센느) vlog",
+          "title": "[Re-log] JAPAN Convenience Store 🍨 | RESCENE vlog",
           "url": "https://www.youtube.com/watch?v=UhgtuFEIAys",
-          "thumbnail": "https://i.ytimg.com/vi/UhgtuFEIAys/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/UhgtuFEIAys/maxresdefault.webp",
           "publishedAt": "2026-01-30T00:00:00.000Z",
           "updatedAt": "2026-01-30T00:00:00.000Z",
           "videoType": "video",
@@ -13232,7 +13277,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "dwknw3eWQ0g",
@@ -13516,9 +13562,9 @@
         },
         {
           "videoId": "o4ZB_NVoCuw",
-          "title": "어질어질 시작된 공놀이 게임 🏓 | 리센느 운동회 | RESCENE (리센느)",
+          "title": "A Dizzying Start to the Ball Game 🏓 | RESCENE Sports Day | RESCENE",
           "url": "https://www.youtube.com/watch?v=o4ZB_NVoCuw",
-          "thumbnail": "https://i.ytimg.com/vi/o4ZB_NVoCuw/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/o4ZB_NVoCuw/maxresdefault.webp",
           "publishedAt": "2026-01-24T00:00:00.000Z",
           "updatedAt": "2026-01-24T00:00:00.000Z",
           "videoType": "video",
@@ -13531,7 +13577,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "pu2zJ8dw1EI",
@@ -13677,7 +13724,7 @@
           "videoId": "vDt7xQkCCtM",
           "title": "[BASE NOTES] RESCENE (리센느) 'Bloom' 음악방송 챌린지 Behind",
           "url": "https://www.youtube.com/watch?v=vDt7xQkCCtM",
-          "thumbnail": "https://i.ytimg.com/vi/vDt7xQkCCtM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/vDt7xQkCCtM/maxresdefault.webp",
           "publishedAt": "2026-01-22T00:00:00.000Z",
           "updatedAt": "2026-01-22T00:00:00.000Z",
           "videoType": "video",
@@ -13690,7 +13737,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "wdJgOyvLfns",
@@ -13856,7 +13904,7 @@
           "videoId": "ou2Y2vGKCyY",
           "title": "RESCENE (리센느) 'ピンボール (Pinball)' MV",
           "url": "https://www.youtube.com/watch?v=ou2Y2vGKCyY",
-          "thumbnail": "https://i.ytimg.com/vi/ou2Y2vGKCyY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/ou2Y2vGKCyY/maxresdefault.webp",
           "publishedAt": "2026-01-20T00:00:00.000Z",
           "updatedAt": "2026-01-20T00:00:00.000Z",
           "videoType": "video",
@@ -13869,7 +13917,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "pKk_XZxxFX0",
@@ -14013,9 +14062,9 @@
         },
         {
           "videoId": "FehXr6GSRKo",
-          "title": "[BASE NOTES] RESCENE (리센느) 'Heart Drop' 음악방송 챌린지 Behind",
+          "title": "[BASE NOTES] RESCENE 'Heart Drop' Music Show Challenge Behind",
           "url": "https://www.youtube.com/watch?v=FehXr6GSRKo",
-          "thumbnail": "https://i.ytimg.com/vi/FehXr6GSRKo/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/FehXr6GSRKo/maxresdefault.webp",
           "publishedAt": "2026-01-16T00:00:00.000Z",
           "updatedAt": "2026-01-16T00:00:00.000Z",
           "videoType": "video",
@@ -14028,7 +14077,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "1BOV5yRwCr8",
@@ -14192,9 +14242,9 @@
         },
         {
           "videoId": "1cxLn6elYn0",
-          "title": "왔다 리마인들의 두쫀쿠🧆 | RESCENE (리센느) ‘Bloom’ 음악방송 Behind #2",
+          "title": "The Re-Minis have arrived: The Second Week🧆 | RESCENE ‘Bloom’ Music Show Behind #2",
           "url": "https://www.youtube.com/watch?v=1cxLn6elYn0",
-          "thumbnail": "https://i.ytimg.com/vi/1cxLn6elYn0/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/1cxLn6elYn0/maxresdefault.webp",
           "publishedAt": "2026-01-12T00:00:00.000Z",
           "updatedAt": "2026-01-12T00:00:00.000Z",
           "videoType": "video",
@@ -14207,7 +14257,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "WdSrNnj0sZE",
@@ -14331,9 +14382,9 @@
         },
         {
           "videoId": "nxR4my5whlU",
-          "title": "더 아름답게 피어나지💐 | RESCENE (리센느) ‘Bloom’ 음악방송 Behind #1",
+          "title": "Blooming Even More Beautifully💐 | RESCENE ‘Bloom’ Music Show Behind #1",
           "url": "https://www.youtube.com/watch?v=nxR4my5whlU",
-          "thumbnail": "https://i.ytimg.com/vi/nxR4my5whlU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/nxR4my5whlU/maxresdefault.webp",
           "publishedAt": "2026-01-07T00:00:00.000Z",
           "updatedAt": "2026-01-07T00:00:00.000Z",
           "videoType": "video",
@@ -14346,13 +14397,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "TD9f8ymdq14",
-          "title": "우리 오늘 좀 멋있을지도 몰라~ 😎 | RESCENE (리센느) 'lip bomb' Showcase Behind",
+          "title": "We might look pretty cool today~ 😎 | RESCENE 'lip bomb' Showcase Behind",
           "url": "https://www.youtube.com/watch?v=TD9f8ymdq14",
-          "thumbnail": "https://i.ytimg.com/vi/TD9f8ymdq14/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/TD9f8ymdq14/maxresdefault.webp",
           "publishedAt": "2026-01-05T00:00:00.000Z",
           "updatedAt": "2026-01-05T00:00:00.000Z",
           "videoType": "video",
@@ -14365,7 +14417,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "lrab7TYy6UE",
@@ -14409,9 +14462,9 @@
         },
         {
           "videoId": "iV3UtGz3JKU",
-          "title": "왕 크니까 왕 귀엽잖아...?!🫢 | RESCENE (리센느) 'Heart Drop' 음악방송 Behind",
+          "title": "It's huge so it's super cute...?!🫢 | RESCENE 'Heart Drop' Music Show Behind",
           "url": "https://www.youtube.com/watch?v=iV3UtGz3JKU",
-          "thumbnail": "https://i.ytimg.com/vi/iV3UtGz3JKU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/iV3UtGz3JKU/maxresdefault.webp",
           "publishedAt": "2025-12-31T00:00:00.000Z",
           "updatedAt": "2025-12-31T00:00:00.000Z",
           "videoType": "video",
@@ -14424,13 +14477,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "oVC1aQDDoGI",
           "title": "[BASE NOTES] RESCENE (리센느) 'Bloom' Recording Behind",
           "url": "https://www.youtube.com/watch?v=oVC1aQDDoGI",
-          "thumbnail": "https://i.ytimg.com/vi/oVC1aQDDoGI/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/oVC1aQDDoGI/maxresdefault.webp",
           "publishedAt": "2025-12-29T00:00:00.000Z",
           "updatedAt": "2025-12-29T00:00:00.000Z",
           "videoType": "video",
@@ -14443,7 +14497,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "TS0gWNB3_bw",
@@ -14529,7 +14584,7 @@
           "videoId": "Krqqjcs6188",
           "title": "[Special Clip] RESCENE (리센느) 2025 크리스마스 인사ㅣChristmas Message 💌",
           "url": "https://www.youtube.com/watch?v=Krqqjcs6188",
-          "thumbnail": "https://i.ytimg.com/vi/Krqqjcs6188/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/Krqqjcs6188/maxresdefault.webp",
           "publishedAt": "2025-12-25T00:00:00.000Z",
           "updatedAt": "2025-12-25T00:00:00.000Z",
           "videoType": "video",
@@ -14542,7 +14597,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "2ryUBaAqygw",
@@ -14588,7 +14644,7 @@
           "videoId": "qhLDO3nIYfc",
           "title": "RESCENE (리센느) 'MVP' (Christmas ver.) Special Live",
           "url": "https://www.youtube.com/watch?v=qhLDO3nIYfc",
-          "thumbnail": "https://i.ytimg.com/vi/qhLDO3nIYfc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/qhLDO3nIYfc/maxresdefault.webp",
           "publishedAt": "2025-12-24T00:00:00.000Z",
           "updatedAt": "2025-12-24T00:00:00.000Z",
           "videoType": "video",
@@ -14601,7 +14657,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Txha4_7eHYo",
@@ -14627,7 +14684,7 @@
           "videoId": "sOp-isQ1MAE",
           "title": "RESCENE (리센느) 'lip bomb' Album Live",
           "url": "https://www.youtube.com/watch?v=sOp-isQ1MAE",
-          "thumbnail": "https://i.ytimg.com/vi/sOp-isQ1MAE/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/sOp-isQ1MAE/maxresdefault.webp",
           "publishedAt": "2025-12-23T00:00:00.000Z",
           "updatedAt": "2025-12-23T00:00:00.000Z",
           "videoType": "video",
@@ -14640,7 +14697,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "BoC4w57eP0k",
@@ -14826,7 +14884,7 @@
           "videoId": "lmuyh52fwGc",
           "title": "RESCENE (리센느) 'Heart Drop' Dance Practice",
           "url": "https://www.youtube.com/watch?v=lmuyh52fwGc",
-          "thumbnail": "https://i.ytimg.com/vi/lmuyh52fwGc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/lmuyh52fwGc/maxresdefault.webp",
           "publishedAt": "2025-12-17T00:00:00.000Z",
           "updatedAt": "2025-12-17T00:00:00.000Z",
           "videoType": "video",
@@ -14839,7 +14897,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "FxVpjcr7b88",
@@ -14865,7 +14924,7 @@
           "videoId": "638f3ttCR20",
           "title": "RESCENE (리센느) 'Heart Drop' Performance Video",
           "url": "https://www.youtube.com/watch?v=638f3ttCR20",
-          "thumbnail": "https://i.ytimg.com/vi/638f3ttCR20/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/638f3ttCR20/maxresdefault.webp",
           "publishedAt": "2025-12-15T00:00:00.000Z",
           "updatedAt": "2025-12-15T00:00:00.000Z",
           "videoType": "video",
@@ -14878,7 +14937,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "lk4M8L6nCtA",
@@ -14962,9 +15022,9 @@
         },
         {
           "videoId": "DT8fJqmk8fY",
-          "title": "센둥이들 동물의 숲에 놀러 오신 걸 환영 합니다🤗 | RESCENE (리센느) 'Bloom' MV Behind",
+          "title": "Welcome to Animal Crossing, Sendungi! 🤗 | RESCENE 'Bloom' MV Behind-the-scenes",
           "url": "https://www.youtube.com/watch?v=DT8fJqmk8fY",
-          "thumbnail": "https://i.ytimg.com/vi/DT8fJqmk8fY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/DT8fJqmk8fY/maxresdefault.webp",
           "publishedAt": "2025-12-13T00:00:00.000Z",
           "updatedAt": "2025-12-13T00:00:00.000Z",
           "videoType": "video",
@@ -14977,7 +15037,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "U3_euq93Quo",
@@ -15183,7 +15244,7 @@
           "videoId": "qYOnNqXcMls",
           "title": "RESCENE (리센느) 'Bloom' Dance Practice",
           "url": "https://www.youtube.com/watch?v=qYOnNqXcMls",
-          "thumbnail": "https://i.ytimg.com/vi/qYOnNqXcMls/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/qYOnNqXcMls/maxresdefault.webp",
           "publishedAt": "2025-12-10T00:00:00.000Z",
           "updatedAt": "2025-12-10T00:00:00.000Z",
           "videoType": "video",
@@ -15196,7 +15257,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "YcbwWtrYZQM",
@@ -15342,7 +15404,7 @@
           "videoId": "_zzAi5x0cXc",
           "title": "RESCENE (리센느) 'Bloom' Performance Video",
           "url": "https://www.youtube.com/watch?v=_zzAi5x0cXc",
-          "thumbnail": "https://i.ytimg.com/vi/_zzAi5x0cXc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/_zzAi5x0cXc/maxresdefault.webp",
           "publishedAt": "2025-12-08T00:00:00.000Z",
           "updatedAt": "2025-12-08T00:00:00.000Z",
           "videoType": "video",
@@ -15355,7 +15417,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "aa2XkGuslag",
@@ -15561,7 +15624,7 @@
           "videoId": "0nIG0brWRao",
           "title": "RESCENE (리센느) | 'Bloom' @ 2025 RESCENE 3rd Mini Album [lip bomb] SHOWCASE",
           "url": "https://www.youtube.com/watch?v=0nIG0brWRao",
-          "thumbnail": "https://i.ytimg.com/vi/0nIG0brWRao/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/0nIG0brWRao/maxresdefault.webp",
           "publishedAt": "2025-12-06T00:00:00.000Z",
           "updatedAt": "2025-12-06T00:00:00.000Z",
           "videoType": "video",
@@ -15574,7 +15637,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "AHirVrBoZGM",
@@ -15680,7 +15744,7 @@
           "videoId": "rAR6A_y3P68",
           "title": "RESCENE (리센느) | 'Love Echo' @ 2025 RESCENE 3rd Mini Album [lip bomb] SHOWCASE",
           "url": "https://www.youtube.com/watch?v=rAR6A_y3P68",
-          "thumbnail": "https://i.ytimg.com/vi/rAR6A_y3P68/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/rAR6A_y3P68/maxresdefault.webp",
           "publishedAt": "2025-12-06T00:00:00.000Z",
           "updatedAt": "2025-12-06T00:00:00.000Z",
           "videoType": "video",
@@ -15693,13 +15757,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "UUvDItkBMMY",
           "title": "RESCENE (리센느) | 'Heart Drop' @ 2025 RESCENE 3rd Mini Album [lip bomb] SHOWCASE",
           "url": "https://www.youtube.com/watch?v=UUvDItkBMMY",
-          "thumbnail": "https://i.ytimg.com/vi/UUvDItkBMMY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/UUvDItkBMMY/maxresdefault.webp",
           "publishedAt": "2025-12-06T00:00:00.000Z",
           "updatedAt": "2025-12-06T00:00:00.000Z",
           "videoType": "video",
@@ -15712,7 +15777,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "9V5AZhyrpLc",
@@ -15798,7 +15864,7 @@
           "videoId": "JdqQpNg9LP0",
           "title": "마늘 아니고🧄 메이ㄹㅏㄱㅜ...😤ㅣRESCENE (리센느) 'lip bomb' Jacket Photoshoot Behind",
           "url": "https://www.youtube.com/watch?v=JdqQpNg9LP0",
-          "thumbnail": "https://i.ytimg.com/vi/JdqQpNg9LP0/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/JdqQpNg9LP0/maxresdefault.webp",
           "publishedAt": "2025-12-05T00:00:00.000Z",
           "updatedAt": "2025-12-05T00:00:00.000Z",
           "videoType": "video",
@@ -15811,7 +15877,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "J5aD2N04BCQ",
@@ -16115,9 +16182,9 @@
         },
         {
           "videoId": "N1WckPLsJ3k",
-          "title": "생각이 많을 땐💡 미나미 브이로그지🎁 ㅣ MINAMI HBD TO ME🎂ㅣMINAMI’s B-Day Vlog",
+          "title": "When you have a lot on your mind💡 it's time for a Minami vlog🎁 | MINAMI HBD TO ME🎂 | MINAMI’s B-D...",
           "url": "https://www.youtube.com/watch?v=N1WckPLsJ3k",
-          "thumbnail": "https://i.ytimg.com/vi/N1WckPLsJ3k/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/N1WckPLsJ3k/maxresdefault.webp",
           "publishedAt": "2025-11-29T00:00:00.000Z",
           "updatedAt": "2025-11-29T00:00:00.000Z",
           "videoType": "video",
@@ -16130,7 +16197,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "wA0SLPlRXes",
@@ -16314,9 +16382,9 @@
         },
         {
           "videoId": "W6F7n8DDgnk",
-          "title": "제나의 생일 어드벤처🎡ㅣ ZENA HBD TO ME🎂ㅣZENA’s B-Day Vlog",
+          "title": "ZENA’s Birthday Adventure🎡ㅣZENA HBD TO ME🎂ㅣZENA’s B-Day Vlog",
           "url": "https://www.youtube.com/watch?v=W6F7n8DDgnk",
-          "thumbnail": "https://i.ytimg.com/vi/W6F7n8DDgnk/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/W6F7n8DDgnk/maxresdefault.webp",
           "publishedAt": "2025-11-27T00:00:00.000Z",
           "updatedAt": "2025-11-27T00:00:00.000Z",
           "videoType": "video",
@@ -16329,7 +16397,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "ZYoxSGcZBQM",
@@ -16413,9 +16482,9 @@
         },
         {
           "videoId": "cW_T-j47MLI",
-          "title": "RESCENE (리센느) 'Bloom' MV Reaction",
+          "title": "RESCENE 'Bloom' MV Reaction",
           "url": "https://www.youtube.com/watch?v=cW_T-j47MLI",
-          "thumbnail": "https://i.ytimg.com/vi/cW_T-j47MLI/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/cW_T-j47MLI/maxresdefault.webp",
           "publishedAt": "2025-11-26T00:00:00.000Z",
           "updatedAt": "2025-11-26T00:00:00.000Z",
           "videoType": "video",
@@ -16428,7 +16497,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "yHFSt-e6pIs",
@@ -16494,7 +16564,7 @@
           "videoId": "Ma6IENHO584",
           "title": "RESCENE (리센느) 'Bloom' 응원법 (Fanchant Guide)",
           "url": "https://www.youtube.com/watch?v=Ma6IENHO584",
-          "thumbnail": "https://i.ytimg.com/vi/Ma6IENHO584/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/Ma6IENHO584/maxresdefault.webp",
           "publishedAt": "2025-11-25T00:00:00.000Z",
           "updatedAt": "2025-11-25T00:00:00.000Z",
           "videoType": "video",
@@ -16507,7 +16577,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "MAGjOr5W9rU",
@@ -16533,7 +16604,7 @@
           "videoId": "MC6-82GRK5I",
           "title": "RESCENE (리센느) 'Bloom' Official MV",
           "url": "https://www.youtube.com/watch?v=MC6-82GRK5I",
-          "thumbnail": "https://i.ytimg.com/vi/MC6-82GRK5I/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MC6-82GRK5I/maxresdefault.webp",
           "publishedAt": "2025-11-25T00:00:00.000Z",
           "updatedAt": "2025-11-25T00:00:00.000Z",
           "videoType": "video",
@@ -16546,7 +16617,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "5lMHym1ioK8",
@@ -16572,7 +16644,7 @@
           "videoId": "4rQhT9QwG5Q",
           "title": "RESCENE (리센느) 'Bloom' Official MV Teaser #2",
           "url": "https://www.youtube.com/watch?v=4rQhT9QwG5Q",
-          "thumbnail": "https://i.ytimg.com/vi/4rQhT9QwG5Q/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/4rQhT9QwG5Q/maxresdefault.webp",
           "publishedAt": "2025-11-24T00:00:00.000Z",
           "updatedAt": "2025-11-24T00:00:00.000Z",
           "videoType": "video",
@@ -16585,7 +16657,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "WwiqeDUwTtU",
@@ -16691,7 +16764,7 @@
           "videoId": "doGCcKx9F1Q",
           "title": "[BASE NOTES] RESCENE (리센느) 'Heart Drop' Recording Behind",
           "url": "https://www.youtube.com/watch?v=doGCcKx9F1Q",
-          "thumbnail": "https://i.ytimg.com/vi/doGCcKx9F1Q/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/doGCcKx9F1Q/maxresdefault.webp",
           "publishedAt": "2025-11-21T00:00:00.000Z",
           "updatedAt": "2025-11-21T00:00:00.000Z",
           "videoType": "video",
@@ -16704,7 +16777,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "G95ac3qS2f8",
@@ -16750,7 +16824,7 @@
           "videoId": "JGG9ZO-7PG8",
           "title": "RESCENE (리센느) 'Bloom' Official MV Teaser #1",
           "url": "https://www.youtube.com/watch?v=JGG9ZO-7PG8",
-          "thumbnail": "https://i.ytimg.com/vi/JGG9ZO-7PG8/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/JGG9ZO-7PG8/maxresdefault.webp",
           "publishedAt": "2025-11-21T00:00:00.000Z",
           "updatedAt": "2025-11-21T00:00:00.000Z",
           "videoType": "video",
@@ -16763,7 +16837,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "yO9EwNLSUdI",
@@ -16929,7 +17004,7 @@
           "videoId": "LN-mjYZ_Amk",
           "title": "RESCENE [lip bomb] 𝙃𝙞𝙜𝙝𝙡𝙞𝙜𝙝𝙩 𝙈𝙚𝙙𝙡𝙚𝙮",
           "url": "https://www.youtube.com/watch?v=LN-mjYZ_Amk",
-          "thumbnail": "https://i.ytimg.com/vi/LN-mjYZ_Amk/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/LN-mjYZ_Amk/maxresdefault.webp",
           "publishedAt": "2025-11-19T00:00:00.000Z",
           "updatedAt": "2025-11-19T00:00:00.000Z",
           "videoType": "video",
@@ -16942,7 +17017,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Lyipu8YHFps",
@@ -17206,9 +17282,9 @@
         },
         {
           "videoId": "mw9lpLi_HJA",
-          "title": "우리 막내가 벌써 운전을?! 🚗 | RESCENE (리센느) 'Heart Drop' MV Behind",
+          "title": "Our youngest is already driving?! 🚗 | RESCENE 'Heart Drop' MV Behind",
           "url": "https://www.youtube.com/watch?v=mw9lpLi_HJA",
-          "thumbnail": "https://i.ytimg.com/vi/mw9lpLi_HJA/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/mw9lpLi_HJA/maxresdefault.webp",
           "publishedAt": "2025-11-14T00:00:00.000Z",
           "updatedAt": "2025-11-14T00:00:00.000Z",
           "videoType": "video",
@@ -17221,7 +17297,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "WWI3a1ZdC-o",
@@ -17365,9 +17442,9 @@
         },
         {
           "videoId": "kxJNpgmfWjE",
-          "title": "[Special Clip] RESCENE (리센느) 2026년 수능 응원 영상",
+          "title": "[Special Clip] RESCENE 2026 CSAT Cheer Message",
           "url": "https://www.youtube.com/watch?v=kxJNpgmfWjE",
-          "thumbnail": "https://i.ytimg.com/vi/kxJNpgmfWjE/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/kxJNpgmfWjE/maxresdefault.webp",
           "publishedAt": "2025-11-12T00:00:00.000Z",
           "updatedAt": "2025-11-12T00:00:00.000Z",
           "videoType": "video",
@@ -17380,7 +17457,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "NBSFagbxBek",
@@ -17746,7 +17824,7 @@
           "videoId": "1svqy_8D7eE",
           "title": "RESCENE (리센느) 'Heart Drop' MV Reaction",
           "url": "https://www.youtube.com/watch?v=1svqy_8D7eE",
-          "thumbnail": "https://i.ytimg.com/vi/1svqy_8D7eE/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/1svqy_8D7eE/maxresdefault.webp",
           "publishedAt": "2025-11-07T00:00:00.000Z",
           "updatedAt": "2025-11-07T00:00:00.000Z",
           "videoType": "video",
@@ -17759,7 +17837,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "agtZ5J1MXOg",
@@ -17905,7 +17984,7 @@
           "videoId": "ByX8EZq8500",
           "title": "RESCENE (리센느) 'Heart Drop' Official MV",
           "url": "https://www.youtube.com/watch?v=ByX8EZq8500",
-          "thumbnail": "https://i.ytimg.com/vi/ByX8EZq8500/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/ByX8EZq8500/maxresdefault.webp",
           "publishedAt": "2025-11-06T00:00:00.000Z",
           "updatedAt": "2025-11-06T00:00:00.000Z",
           "videoType": "video",
@@ -17918,7 +17997,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "EsXDnEwXztw",
@@ -17964,7 +18044,7 @@
           "videoId": "VKlrVbgJG-g",
           "title": "RESCENE (리센느) 'Heart Drop' 응원법 (Fanchant Guide)",
           "url": "https://www.youtube.com/watch?v=VKlrVbgJG-g",
-          "thumbnail": "https://i.ytimg.com/vi/VKlrVbgJG-g/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/VKlrVbgJG-g/maxresdefault.webp",
           "publishedAt": "2025-11-06T00:00:00.000Z",
           "updatedAt": "2025-11-06T00:00:00.000Z",
           "videoType": "video",
@@ -17977,7 +18057,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "-85ikAuV4M0",
@@ -18003,7 +18084,7 @@
           "videoId": "jMLAV3LTpoU",
           "title": "RESCENE (리센느) 'Heart Drop' Official MV Teaser #2",
           "url": "https://www.youtube.com/watch?v=jMLAV3LTpoU",
-          "thumbnail": "https://i.ytimg.com/vi/jMLAV3LTpoU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/jMLAV3LTpoU/maxresdefault.webp",
           "publishedAt": "2025-11-05T00:00:00.000Z",
           "updatedAt": "2025-11-05T00:00:00.000Z",
           "videoType": "video",
@@ -18016,7 +18097,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "bxWaT4GjgGQ",
@@ -18062,7 +18144,7 @@
           "videoId": "UYGWDfGbIzI",
           "title": "RESCENE (리센느) 'Heart Drop' Official MV Teaser #1",
           "url": "https://www.youtube.com/watch?v=UYGWDfGbIzI",
-          "thumbnail": "https://i.ytimg.com/vi/UYGWDfGbIzI/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/UYGWDfGbIzI/maxresdefault.webp",
           "publishedAt": "2025-11-04T00:00:00.000Z",
           "updatedAt": "2025-11-04T00:00:00.000Z",
           "videoType": "video",
@@ -18075,7 +18157,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "2tfe_d4i--U",
@@ -18121,7 +18204,7 @@
           "videoId": "IeVLW300i3w",
           "title": "2025년 10월 30일",
           "url": "https://www.youtube.com/watch?v=IeVLW300i3w",
-          "thumbnail": "https://i.ytimg.com/vi/IeVLW300i3w/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/IeVLW300i3w/maxresdefault.webp",
           "publishedAt": "2025-10-30T00:00:00.000Z",
           "updatedAt": "2025-10-30T00:00:00.000Z",
           "videoType": "video",
@@ -18134,13 +18217,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "nO9U9dx1ILY",
           "title": "RESCENE [lip bomb] 𝙎𝙥𝙚𝙘𝙞𝙖𝙡 𝙑𝙞𝙙𝙚𝙤",
           "url": "https://www.youtube.com/watch?v=nO9U9dx1ILY",
-          "thumbnail": "https://i.ytimg.com/vi/nO9U9dx1ILY/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/nO9U9dx1ILY/maxresdefault.webp",
           "publishedAt": "2025-10-30T00:00:00.000Z",
           "updatedAt": "2025-10-30T00:00:00.000Z",
           "videoType": "video",
@@ -18153,7 +18237,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Btex-qIePJ8",
@@ -18179,7 +18264,7 @@
           "videoId": "hwuuVgI3iuo",
           "title": "Can’t stop, won’t stop Can’t stop, won’t stop Can’t stop, won’t stop Can’t stop, won’t stop",
           "url": "https://www.youtube.com/watch?v=hwuuVgI3iuo",
-          "thumbnail": "https://i.ytimg.com/vi/hwuuVgI3iuo/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/hwuuVgI3iuo/maxresdefault.webp",
           "publishedAt": "2025-10-27T00:00:00.000Z",
           "updatedAt": "2025-10-27T00:00:00.000Z",
           "videoType": "video",
@@ -18192,7 +18277,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "RkO-i76OOBA",
@@ -18318,7 +18404,7 @@
           "videoId": "uec8lTxOV6k",
           "title": "[BASE NOTES] RESCENE (리센느) 2025 RESCENE 1st FAN-CON in TAIPEI : RE:MIND 본공연 Behind",
           "url": "https://www.youtube.com/watch?v=uec8lTxOV6k",
-          "thumbnail": "https://i.ytimg.com/vi/uec8lTxOV6k/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/uec8lTxOV6k/maxresdefault.webp",
           "publishedAt": "2025-10-24T00:00:00.000Z",
           "updatedAt": "2025-10-24T00:00:00.000Z",
           "videoType": "video",
@@ -18331,7 +18417,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "WPra128W_jQ",
@@ -18535,9 +18622,9 @@
         },
         {
           "videoId": "vwsH71lpyG4",
-          "title": "[BASE NOTES] RESCENE (리센느) 전북특별자치도민체육대회 개회식 공연 Behind",
+          "title": "[BASE NOTES] RESCENE Jeonbuk Provincial Sports Festival Opening Ceremony Performance Behind",
           "url": "https://www.youtube.com/watch?v=vwsH71lpyG4",
-          "thumbnail": "https://i.ytimg.com/vi/vwsH71lpyG4/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/vwsH71lpyG4/maxresdefault.webp",
           "publishedAt": "2025-10-17T00:00:00.000Z",
           "updatedAt": "2025-10-17T00:00:00.000Z",
           "videoType": "video",
@@ -18550,7 +18637,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "3aBKVZc7xJ0",
@@ -18616,7 +18704,7 @@
           "videoId": "O623FzKis10",
           "title": "🎀오늘은 리브 하고 싶은 거 다 해🎂ㅣ LIV HBD TO ME🎂ㅣLIV B-Day Vlog",
           "url": "https://www.youtube.com/watch?v=O623FzKis10",
-          "thumbnail": "https://i.ytimg.com/vi/O623FzKis10/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/O623FzKis10/maxresdefault.webp",
           "publishedAt": "2025-10-11T00:00:00.000Z",
           "updatedAt": "2025-10-11T00:00:00.000Z",
           "videoType": "video",
@@ -18629,7 +18717,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "yH3_XtSKW9U",
@@ -18713,9 +18802,9 @@
         },
         {
           "videoId": "G-tdsyfG90M",
-          "title": "[Special Clip] RESCENE (리센느) 2025 추석 인사 영상",
+          "title": "[Special Clip] RESCENE 2025 Chuseok Greeting Video",
           "url": "https://www.youtube.com/watch?v=G-tdsyfG90M",
-          "thumbnail": "https://i.ytimg.com/vi/G-tdsyfG90M/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/G-tdsyfG90M/maxresdefault.webp",
           "publishedAt": "2025-10-06T00:00:00.000Z",
           "updatedAt": "2025-10-06T00:00:00.000Z",
           "videoType": "video",
@@ -18728,7 +18817,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "icSF3JyWY4A",
@@ -18892,9 +18982,9 @@
         },
         {
           "videoId": "wfrXzdw1SR4",
-          "title": "[BASE NOTES] RESCENE (리센느) 요코하마 & 나고야 공연 Behind",
+          "title": "[BASE NOTES] RESCENE Yokohama & Nagoya Concert Behind",
           "url": "https://www.youtube.com/watch?v=wfrXzdw1SR4",
-          "thumbnail": "https://i.ytimg.com/vi/wfrXzdw1SR4/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/wfrXzdw1SR4/maxresdefault.webp",
           "publishedAt": "2025-09-26T00:00:00.000Z",
           "updatedAt": "2025-09-26T00:00:00.000Z",
           "videoType": "video",
@@ -18907,7 +18997,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "N06m6oN44Uo",
@@ -19033,7 +19124,7 @@
           "videoId": "AhJb7wPiOjQ",
           "title": "미나미 (MINAMI) 'TITANIUM' COVER (원곡: David Guetta)",
           "url": "https://www.youtube.com/watch?v=AhJb7wPiOjQ",
-          "thumbnail": "https://i.ytimg.com/vi/AhJb7wPiOjQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/AhJb7wPiOjQ/maxresdefault.webp",
           "publishedAt": "2025-09-19T00:00:00.000Z",
           "updatedAt": "2025-09-19T00:00:00.000Z",
           "videoType": "video",
@@ -19046,7 +19137,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "y4HWAbDB4ak",
@@ -19230,9 +19322,9 @@
         },
         {
           "videoId": "9fEfAacMpDE",
-          "title": "[BASE NOTES] RESCENE (리센느) 2025 RESCENE X ELITE 엘리트 학생복 촬영 Behind",
+          "title": "[BASE NOTES] RESCENE 2025 RESCENE X ELITE School Uniform Photoshoot Behind",
           "url": "https://www.youtube.com/watch?v=9fEfAacMpDE",
-          "thumbnail": "https://i.ytimg.com/vi/9fEfAacMpDE/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/9fEfAacMpDE/maxresdefault.webp",
           "publishedAt": "2025-09-12T00:00:00.000Z",
           "updatedAt": "2025-09-12T00:00:00.000Z",
           "videoType": "video",
@@ -19245,7 +19337,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "3zWV9lPx8YY",
@@ -19491,7 +19584,7 @@
           "videoId": "YfrsyCN30rs",
           "title": "[BASE NOTES] RESCENE (리센느) 2025 RESCENE 1st FAN-CON : Project 326 본공연 Behind",
           "url": "https://www.youtube.com/watch?v=YfrsyCN30rs",
-          "thumbnail": "https://i.ytimg.com/vi/YfrsyCN30rs/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/YfrsyCN30rs/maxresdefault.webp",
           "publishedAt": "2025-09-05T00:00:00.000Z",
           "updatedAt": "2025-09-05T00:00:00.000Z",
           "videoType": "video",
@@ -19504,7 +19597,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "44d_XKn-yXs",
@@ -19688,9 +19782,9 @@
         },
         {
           "videoId": "D0hHQRTADII",
-          "title": "[BASE NOTES] RESCENE (리센느) 2025 RESCENE 1st FAN-CON : Project 326 VCR 촬영 Behind",
+          "title": "[BASE NOTES] RESCENE 2025 RESCENE 1st FAN-CON : Project 326 VCR Filming Behind",
           "url": "https://www.youtube.com/watch?v=D0hHQRTADII",
-          "thumbnail": "https://i.ytimg.com/vi/D0hHQRTADII/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/D0hHQRTADII/maxresdefault.webp",
           "publishedAt": "2025-08-29T00:00:00.000Z",
           "updatedAt": "2025-08-29T00:00:00.000Z",
           "videoType": "video",
@@ -19703,7 +19797,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "o3U_sfcLtqk",
@@ -19869,7 +19964,7 @@
           "videoId": "1Jms0oQkL2k",
           "title": "RESCENE (리센느) Official Character Teaser",
           "url": "https://www.youtube.com/watch?v=1Jms0oQkL2k",
-          "thumbnail": "https://i.ytimg.com/vi/1Jms0oQkL2k/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/1Jms0oQkL2k/maxresdefault.webp",
           "publishedAt": "2025-08-21T00:00:00.000Z",
           "updatedAt": "2025-08-21T00:00:00.000Z",
           "videoType": "video",
@@ -19882,7 +19977,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "JnN4wITPDHw",
@@ -19908,7 +20004,7 @@
           "videoId": "qAdGlDfw7_U",
           "title": "Playlist 🎧 | 2025 RESCENE 1st FAN-CON : Project 326",
           "url": "https://www.youtube.com/watch?v=qAdGlDfw7_U",
-          "thumbnail": "https://i.ytimg.com/vi/qAdGlDfw7_U/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/qAdGlDfw7_U/maxresdefault.webp",
           "publishedAt": "2025-08-21T00:00:00.000Z",
           "updatedAt": "2025-08-21T00:00:00.000Z",
           "videoType": "video",
@@ -19921,7 +20017,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "2pXEWmJAT4I",
@@ -19965,9 +20062,9 @@
         },
         {
           "videoId": "G2QpiBYo7Pc",
-          "title": "오늘은 메이를 위한 하루 ✨ㅣMAY HBD TO ME🎂ㅣMAY's B-Day Vlog",
+          "title": "A Day for May ✨ㅣMAY HBD TO ME🎂ㅣMAY's B-Day Vlog",
           "url": "https://www.youtube.com/watch?v=G2QpiBYo7Pc",
-          "thumbnail": "https://i.ytimg.com/vi/G2QpiBYo7Pc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/G2QpiBYo7Pc/maxresdefault.webp",
           "publishedAt": "2025-08-19T00:00:00.000Z",
           "updatedAt": "2025-08-19T00:00:00.000Z",
           "videoType": "video",
@@ -19980,7 +20077,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "GJt7tayeACg",
@@ -20066,7 +20164,7 @@
           "videoId": "HVsMGlboV_s",
           "title": "RESCENE (리센느) | '중독 (Overdose) Cover' @ 2025 RESCENE 1st FAN-CON : Project 326",
           "url": "https://www.youtube.com/watch?v=HVsMGlboV_s",
-          "thumbnail": "https://i.ytimg.com/vi/HVsMGlboV_s/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/HVsMGlboV_s/maxresdefault.webp",
           "publishedAt": "2025-08-18T00:00:00.000Z",
           "updatedAt": "2025-08-18T00:00:00.000Z",
           "videoType": "video",
@@ -20079,7 +20177,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "siVpQ_yKpho",
@@ -20105,7 +20204,7 @@
           "videoId": "vCkkkE7ktes",
           "title": "RESCENE (리센느) | 'UhUh (Dance Break Ver.)' @ 2025 RESCENE 1st FAN-CON : Project 326",
           "url": "https://www.youtube.com/watch?v=vCkkkE7ktes",
-          "thumbnail": "https://i.ytimg.com/vi/vCkkkE7ktes/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/vCkkkE7ktes/maxresdefault.webp",
           "publishedAt": "2025-08-18T00:00:00.000Z",
           "updatedAt": "2025-08-18T00:00:00.000Z",
           "videoType": "video",
@@ -20118,7 +20217,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "95V4tkGpdhM",
@@ -20184,7 +20284,7 @@
           "videoId": "bTLbLf2z8pQ",
           "title": "[BASE NOTES] RESCENE (리센느) 홍콩 공연 Behind",
           "url": "https://www.youtube.com/watch?v=bTLbLf2z8pQ",
-          "thumbnail": "https://i.ytimg.com/vi/bTLbLf2z8pQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/bTLbLf2z8pQ/maxresdefault.webp",
           "publishedAt": "2025-08-14T00:00:00.000Z",
           "updatedAt": "2025-08-14T00:00:00.000Z",
           "videoType": "video",
@@ -20197,7 +20297,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "F5SzzzdAswU",
@@ -20283,7 +20384,7 @@
           "videoId": "e8CfO3CwiGI",
           "title": "RESCENE (리센느) | ‘중독 (Overdose) Cover’ Dance Practice ver. @ 2025 RESCENE 1st FAN-CON : Project 326",
           "url": "https://www.youtube.com/watch?v=e8CfO3CwiGI",
-          "thumbnail": "https://i.ytimg.com/vi/e8CfO3CwiGI/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/e8CfO3CwiGI/maxresdefault.webp",
           "publishedAt": "2025-08-13T00:00:00.000Z",
           "updatedAt": "2025-08-13T00:00:00.000Z",
           "videoType": "video",
@@ -20296,7 +20397,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "xB7zYBVeug0",
@@ -20442,7 +20544,7 @@
           "videoId": "TucLh-PYwwE",
           "title": "HAPPY – DAY6 | Cover by 규빈  X 미나미 of RESCENE",
           "url": "https://www.youtube.com/watch?v=TucLh-PYwwE",
-          "thumbnail": "https://i.ytimg.com/vi/TucLh-PYwwE/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/TucLh-PYwwE/maxresdefault.webp",
           "publishedAt": "2025-08-08T00:00:00.000Z",
           "updatedAt": "2025-08-08T00:00:00.000Z",
           "videoType": "video",
@@ -20455,7 +20557,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "2G5PsJzv23A",
@@ -20514,8 +20617,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "FsYTspqcI-w",
@@ -20614,8 +20716,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "jxyTHnMvmRI",
@@ -20874,8 +20975,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "yfjJ8qdeFl8",
@@ -20914,8 +21014,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "rAhHTMrV6XM",
@@ -20994,8 +21093,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "_RRTrgg1Vxc",
@@ -21194,8 +21292,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "k2vT9x9_wQE",
@@ -21214,8 +21311,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "yuVQvvFkOQ4",
@@ -21434,8 +21530,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "FnHD6yzi_eo",
@@ -21834,8 +21929,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "mLPAh8hu5Uw",
@@ -21894,8 +21988,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "XBMgL_iGofE",
@@ -22034,8 +22127,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "jRKuHMpbrvk",
@@ -22174,8 +22266,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "qZSxSafi3BA",
@@ -22614,8 +22705,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Ny5SHiJjdRg",
@@ -22754,8 +22844,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "9FlQOv6-Mjc",
@@ -22774,8 +22863,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "nZpzNuAMxn0",
@@ -22854,8 +22942,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "1-IOC-BAHU4",
@@ -22894,8 +22981,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "MX87YV6FWhg",
@@ -22914,8 +23000,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "ybJFf4TeeXg",
@@ -22974,8 +23059,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "d1va-qw2GVI",
@@ -23254,8 +23338,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "uuCBqyINkhw",
@@ -23274,8 +23357,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "kMN22lDAO1Y",
@@ -23354,8 +23436,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "chTehUvNx9c",
@@ -23414,8 +23495,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "6S5Kka-R1Ns",
@@ -23534,8 +23614,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "njsuSTLjqBs",
@@ -23714,8 +23793,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "BL7LtqeEcM8",
@@ -24094,8 +24172,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "LHJNCuB2EJ4",
@@ -24174,8 +24251,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "86JsX9_Khm0",
@@ -24334,8 +24410,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "LzU1uBE2aW4",
@@ -24414,8 +24489,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "XS84PgPR3uw",
@@ -24594,8 +24668,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "OzM3SIoG9Mk",
@@ -24674,8 +24747,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "i0UW8-8UCvc",
@@ -24694,8 +24766,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "mnvhEw6vhnY",
@@ -24894,8 +24965,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "HM5OzsRZHK4",
@@ -25114,8 +25184,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "qDyL8w8TEcE",
@@ -25174,8 +25243,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Elj0eeFvOek",
@@ -25374,8 +25442,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "eoRptRVB8rg",
@@ -25494,8 +25561,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "7ALQVuM_4rs",
@@ -25594,8 +25660,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "sB4umQ0eouk",
@@ -25674,8 +25739,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "J2T2yyuH3r0",
@@ -25774,8 +25838,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Zhnf1ebTuW8",
@@ -26034,8 +26097,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "86R-0sINdq8",
@@ -26234,8 +26296,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "K8zDP3vdofg",
@@ -26594,8 +26655,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "G8Xu6ZXx37g",
@@ -26674,8 +26734,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "y7lAixpeK78",
@@ -26834,8 +26893,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "soiQFAd98ck",
@@ -27354,8 +27412,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "98i4tToe2OA",
@@ -27394,8 +27451,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "CpXuvyMl70E",
@@ -27434,8 +27490,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "jjtAPVz2_s8",
@@ -27474,8 +27529,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "qpZrJLheWHY",
@@ -27534,8 +27588,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "jubn7tJGSv4",
@@ -27634,8 +27687,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "AUVAzmJXtwc",
@@ -27734,8 +27786,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "nv5JnstJCmI",
@@ -27894,8 +27945,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "apoPobosOjE",
@@ -27934,8 +27984,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "uj6-zSUwlc0",
@@ -27994,8 +28043,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "UAVL6qhNeG4",
@@ -28034,8 +28082,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "PPgn-Tbeo0I",
@@ -28194,8 +28241,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "BtNVDQe0MMI",
@@ -28234,8 +28280,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "zPT-NDffl8c",
@@ -28394,8 +28439,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "NpwZZXNxYAQ",
@@ -28534,8 +28578,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "eCKpavz9aZk",
@@ -28574,8 +28617,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "gHt6WOR-KHA",
@@ -28834,8 +28876,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "RxIhBp6dJCk",
@@ -29134,8 +29175,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "oyUiOiS8T3U",
@@ -29274,8 +29314,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Bmc9g02knGM",
@@ -29374,8 +29413,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "K2lJDwP3MdQ",
@@ -29474,8 +29512,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "bf2nRE9F-Ms",
@@ -29554,8 +29591,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "-NgiROaraMw",
@@ -29774,8 +29810,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "6ZWvLFrzDd4",
@@ -30094,8 +30129,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "wMafswIJhUg",
@@ -30514,8 +30548,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "nMKGFG60mP4",
@@ -30934,8 +30967,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Y3B4Udb2Jys",
@@ -31334,8 +31366,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "srHF_NQ95w8",
@@ -31634,8 +31665,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "UGOzYGLVefg",
@@ -31794,8 +31824,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "3chloGw-XLA",
@@ -31854,8 +31883,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Hsg7cN583M0",
@@ -32014,8 +32042,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "YyixhiYpkkY",
@@ -32034,8 +32061,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "RhA19QtHGdU",
@@ -32114,8 +32140,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "G5yNyuglFok",
@@ -32314,8 +32339,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "mBxAen4c608",
@@ -32574,8 +32598,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "q_CAAHIxhrk",
@@ -32774,8 +32797,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "CcilLydxEUc",
@@ -32854,8 +32876,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "c8Ezfg5VSTM",
@@ -32894,8 +32915,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "GIcv332LH70",
@@ -33074,8 +33094,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "LwQpQSqhdn4",
@@ -33254,8 +33273,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "NR_P6NODTW0",
@@ -33494,8 +33512,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "dyedIOKtdbk",
@@ -33534,8 +33551,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "6Y18ec3lnaM",
@@ -33674,8 +33690,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "VwQjpvHy2s0",
@@ -33814,8 +33829,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "qnHU_DKghxw",
@@ -33874,8 +33888,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Mjoh-0UZPRA",
@@ -33934,8 +33947,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "xZ3giD0oDVY",
@@ -34034,8 +34046,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "OBxzy2X4mZI",
@@ -34074,8 +34085,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "OWdAY9fwPyM",
@@ -34134,8 +34144,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "d1t48TZBkS4",
@@ -34214,8 +34223,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "esfTjwMNRNs",
@@ -34394,8 +34402,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "fXLOqcmaQDA",
@@ -34694,8 +34701,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "NJAekwY6E9g",
@@ -34794,8 +34800,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "z6nVt3t_qUw",
@@ -34974,8 +34979,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "SAc0ZrJzS9U",
@@ -35294,8 +35298,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Khnaf5iGp0Y",
@@ -35354,8 +35357,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "c4viFEXGS7w",
@@ -35394,8 +35396,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "CX_MnDiM6o4",
@@ -35454,8 +35455,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "s_nHzgAD9bU",
@@ -35494,8 +35494,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "1A_2MrMPcds",
@@ -35594,8 +35593,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "b1EJ3YqTAwk",
@@ -35614,8 +35612,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "_dBYm-Q3WQs",
@@ -35654,8 +35651,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "ni0lb6YYPwQ",
@@ -35674,8 +35670,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "3_bTKN1bb6o",
@@ -35734,8 +35729,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "sIcqxw_enMc",
@@ -35794,8 +35788,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "b-x8O2jyDkk",
@@ -35814,8 +35807,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "ZA58hDEvUEc",
@@ -35934,8 +35926,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "aESkMeWiH2g",
@@ -35994,8 +35985,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "p1ezAw31mh0",
@@ -36034,8 +36024,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "tGxv4kiPqec",
@@ -36054,8 +36043,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Z2D-bxU9cZA",
@@ -36114,8 +36102,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "bqEAFISE7hc",
@@ -36134,8 +36121,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "czq2GsxdmNI",
@@ -36174,8 +36160,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "B_y_aSfo7QU",
@@ -36214,8 +36199,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "4SGMAtGDY3Q",
@@ -36274,8 +36258,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "rDCQNWWWkE0",
@@ -36294,8 +36277,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "_tZPKM-uaQc",
@@ -36394,8 +36376,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "zJ13Pog83RA",
@@ -36434,8 +36415,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "3FU4v5wY7T8",
@@ -36474,8 +36454,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "rNiEtj7vseE",
@@ -36714,8 +36693,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "SXAr_9coQTI",
@@ -36894,8 +36872,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "tJgQ1Q6_f6k",
@@ -36974,8 +36951,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "Vrlg81irVJw",
@@ -37034,8 +37010,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "wKoIL4KobIs",
@@ -37434,8 +37409,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "kYUReoNVrXs",
@@ -37454,8 +37428,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "s1S-lnU-yMI",
@@ -37474,8 +37447,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "8T0J9NrvxYs",
@@ -37534,8 +37506,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "xJTFvn450Wk",
@@ -37554,8 +37525,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "3YigfCN3rKg",
@@ -37574,8 +37544,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "BvwONwBT3w0",
@@ -37594,8 +37563,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "ONAW3Es4JwE",
@@ -37614,8 +37582,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "xkzCywGa1Eg",
@@ -37634,8 +37601,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "aA9DTVRSTbo",
@@ -37654,8 +37620,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "g-EGc6wVp9I",
@@ -37674,14 +37639,13 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "bJvUwy_gq3A",
-          "title": "RESCENE (리센느) Introduction Film : My Own Scent - #1 MINAMI (SUB)",
+          "title": "RESCENE Introduction Film : My Own Scent - #1 MINAMI (SUB)",
           "url": "https://www.youtube.com/watch?v=bJvUwy_gq3A",
-          "thumbnail": "https://i.ytimg.com/vi/bJvUwy_gq3A/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/bJvUwy_gq3A/maxresdefault.webp",
           "publishedAt": "2024-03-04T00:00:00.000Z",
           "updatedAt": "2024-03-04T00:00:00.000Z",
           "videoType": "video",
@@ -37694,13 +37658,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "uDYy2UyO1X4",
           "title": "RESCENE (리센느) ‘YoYo’ MV",
           "url": "https://www.youtube.com/watch?v=uDYy2UyO1X4",
-          "thumbnail": "https://i.ytimg.com/vi/uDYy2UyO1X4/hq720.jpg?v=65dfec6c",
+          "thumbnail": "https://i.ytimg.com/vi_webp/uDYy2UyO1X4/maxresdefault.webp",
           "publishedAt": "2024-02-29T00:00:00.000Z",
           "updatedAt": "2024-02-29T00:00:00.000Z",
           "videoType": "video",
@@ -37713,13 +37678,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "JR5CxaHZ1Cc",
           "title": "RESCENE (리센느) ‘YoYo’ MV Teaser",
           "url": "https://www.youtube.com/watch?v=JR5CxaHZ1Cc",
-          "thumbnail": "https://i.ytimg.com/vi/JR5CxaHZ1Cc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/JR5CxaHZ1Cc/maxresdefault.webp",
           "publishedAt": "2024-02-28T00:00:00.000Z",
           "updatedAt": "2024-02-28T00:00:00.000Z",
           "videoType": "video",
@@ -37732,7 +37698,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "gU5fP2e777Q",
@@ -37751,8 +37718,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "l-RMOXHFMVk",
@@ -37771,8 +37737,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "I_K54WugHtQ",
@@ -37791,8 +37756,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "JnVAt6ZMuG4",
@@ -37811,8 +37775,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "D88uhaLAGoM",
@@ -37831,8 +37794,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "4fqiTeVz504",
@@ -37851,8 +37813,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         },
         {
           "videoId": "V5bUfTzKEy0",
@@ -37891,8 +37852,7 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live",
-          "classificationVersion": 2
+          "liveStatus": "not_live"
         }
       ]
     },
@@ -37928,7 +37888,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "fnL5kiz1Q6I",
@@ -37947,7 +37908,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "U7ZZYmDRVus",
@@ -38026,7 +37988,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "N3MX2W5_Zfs",
@@ -38085,7 +38048,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Ky4R8o5cTKQ",
@@ -38104,7 +38068,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "1kHqK1oqHzc",
@@ -38123,7 +38088,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "3Vb2TGjxDes",
@@ -38142,7 +38108,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "8e0FfuwOI9M",
@@ -38161,7 +38128,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "DKDmFgXzxs8",
@@ -38200,7 +38168,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "zxNoW_LtVLE",
@@ -38224,9 +38193,9 @@
         },
         {
           "videoId": "JYUilbw34Z0",
-          "title": "[추석 특집] 제나의 트로트 메들리",
+          "title": "[Chuseok Special] Jena's Trot Medley",
           "url": "https://www.youtube.com/watch?v=JYUilbw34Z0",
-          "thumbnail": "https://i.ytimg.com/vi/JYUilbw34Z0/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/JYUilbw34Z0/maxresdefault.webp",
           "publishedAt": "2026-09-18T00:00:00.000Z",
           "updatedAt": "2026-09-18T00:00:00.000Z",
           "videoType": "video",
@@ -38239,7 +38208,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "mFM2hP5LEhM",
@@ -38263,9 +38233,9 @@
         },
         {
           "videoId": "GJuMbGXXedY",
-          "title": "살과의 전쟁: 20kg의 진실",
+          "title": "War on Weight: The Truth About the 20kg",
           "url": "https://www.youtube.com/watch?v=GJuMbGXXedY",
-          "thumbnail": "https://i.ytimg.com/vi/GJuMbGXXedY/hq720.jpg?v=6aa3c5e9",
+          "thumbnail": "https://i.ytimg.com/vi_webp/GJuMbGXXedY/maxresdefault.webp",
           "publishedAt": "2026-09-11T00:00:00.000Z",
           "updatedAt": "2026-09-11T00:00:00.000Z",
           "videoType": "video",
@@ -38278,7 +38248,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "xCvbDeMKm3E",
@@ -38302,9 +38273,9 @@
         },
         {
           "videoId": "WQIerKK8zUQ",
-          "title": "지금 기분이 어때요?",
+          "title": "How are you feeling right now?",
           "url": "https://www.youtube.com/watch?v=WQIerKK8zUQ",
-          "thumbnail": "https://i.ytimg.com/vi/WQIerKK8zUQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/WQIerKK8zUQ/maxresdefault.webp",
           "publishedAt": "2026-09-04T00:00:00.000Z",
           "updatedAt": "2026-09-04T00:00:00.000Z",
           "videoType": "video",
@@ -38317,7 +38288,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "GsYq_ouLAMQ",
@@ -38361,9 +38333,9 @@
         },
         {
           "videoId": "EsKmhBMmqIM",
-          "title": "원이 근황",
+          "title": "Won's latest update",
           "url": "https://www.youtube.com/watch?v=EsKmhBMmqIM",
-          "thumbnail": "https://i.ytimg.com/vi/EsKmhBMmqIM/hq720.jpg?v=6a914e8e",
+          "thumbnail": "https://i.ytimg.com/vi_webp/EsKmhBMmqIM/maxresdefault.webp",
           "publishedAt": "2026-08-28T00:00:00.000Z",
           "updatedAt": "2026-08-28T00:00:00.000Z",
           "videoType": "video",
@@ -38376,7 +38348,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "7Q_myxhlcwE",
@@ -38400,9 +38373,9 @@
         },
         {
           "videoId": "6y_g78FQ3io",
-          "title": "고윤정을 좋아하세요?",
+          "title": "Do you like Go Youn-jung?",
           "url": "https://www.youtube.com/watch?v=6y_g78FQ3io",
-          "thumbnail": "https://i.ytimg.com/vi/6y_g78FQ3io/hq720.jpg?v=6a881ef3",
+          "thumbnail": "https://i.ytimg.com/vi_webp/6y_g78FQ3io/maxresdefault.webp",
           "publishedAt": "2026-08-21T00:00:00.000Z",
           "updatedAt": "2026-08-21T00:00:00.000Z",
           "videoType": "video",
@@ -38415,7 +38388,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "COnZ3rYrAXc",
@@ -38459,9 +38433,9 @@
         },
         {
           "videoId": "hqSzEdrSpno",
-          "title": "너 도와주러 온거야",
+          "title": "I came here to help you",
           "url": "https://www.youtube.com/watch?v=hqSzEdrSpno",
-          "thumbnail": "https://i.ytimg.com/vi/hqSzEdrSpno/hq720.jpg?v=6a802d92",
+          "thumbnail": "https://i.ytimg.com/vi_webp/hqSzEdrSpno/maxresdefault.webp",
           "publishedAt": "2026-08-14T00:00:00.000Z",
           "updatedAt": "2026-08-14T00:00:00.000Z",
           "videoType": "video",
@@ -38474,13 +38448,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "WTdyA5N4K0k",
-          "title": "제나야 말 좀 해라!!!!!!!!!!!!!!",
+          "title": "Jena, please say something!!!!!!!!!!!!!!",
           "url": "https://www.youtube.com/watch?v=WTdyA5N4K0k",
-          "thumbnail": "https://i.ytimg.com/vi/WTdyA5N4K0k/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/WTdyA5N4K0k/maxresdefault.webp",
           "publishedAt": "2026-08-11T00:00:00.000Z",
           "updatedAt": "2026-08-11T00:00:00.000Z",
           "videoType": "video",
@@ -38493,7 +38468,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "o-B0F16GwL0",
@@ -38537,9 +38513,9 @@
         },
         {
           "videoId": "4m9eLr-NofA",
-          "title": "경주에서 올라온 아이돌",
+          "title": "The Idol Who Came Up from Gyeongju",
           "url": "https://www.youtube.com/watch?v=4m9eLr-NofA",
-          "thumbnail": "https://i.ytimg.com/vi/4m9eLr-NofA/hq720.jpg?v=6a75a592",
+          "thumbnail": "https://i.ytimg.com/vi_webp/4m9eLr-NofA/maxresdefault.webp",
           "publishedAt": "2026-08-07T00:00:00.000Z",
           "updatedAt": "2026-08-07T00:00:00.000Z",
           "videoType": "video",
@@ -38552,13 +38528,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "8r-YPb_tKlM",
-          "title": "안원잘부 미방분",
+          "title": "Anwon Jalbu unreleased footage",
           "url": "https://www.youtube.com/watch?v=8r-YPb_tKlM",
-          "thumbnail": "https://i.ytimg.com/vi/8r-YPb_tKlM/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/8r-YPb_tKlM/maxresdefault.webp",
           "publishedAt": "2026-07-17T00:00:00.000Z",
           "updatedAt": "2026-07-17T00:00:00.000Z",
           "videoType": "video",
@@ -38571,7 +38548,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "F5CbMShscuk",
@@ -38635,9 +38613,9 @@
         },
         {
           "videoId": "5spDxl-yzUQ",
-          "title": "양키의 하루 배워보기 | 캐릭터 외전",
+          "title": "Trying Out a Day as a Delinquent | Character Side Story",
           "url": "https://www.youtube.com/watch?v=5spDxl-yzUQ",
-          "thumbnail": "https://i.ytimg.com/vi/5spDxl-yzUQ/hq720.jpg?v=6a50b460",
+          "thumbnail": "https://i.ytimg.com/vi_webp/5spDxl-yzUQ/maxresdefault.webp",
           "publishedAt": "2026-07-10T00:00:00.000Z",
           "updatedAt": "2026-07-10T00:00:00.000Z",
           "videoType": "video",
@@ -38650,7 +38628,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "jilQNKreZBM",
@@ -38714,9 +38693,9 @@
         },
         {
           "videoId": "Yy58f1A6F-c",
-          "title": "미나미의 뿌리를 찾아서 | 최종화",
+          "title": "Finding Minami's Roots | Finale",
           "url": "https://www.youtube.com/watch?v=Yy58f1A6F-c",
-          "thumbnail": "https://i.ytimg.com/vi/Yy58f1A6F-c/hq720.jpg?v=6a4b8db0",
+          "thumbnail": "https://i.ytimg.com/vi_webp/Yy58f1A6F-c/maxresdefault.webp",
           "publishedAt": "2026-07-03T00:00:00.000Z",
           "updatedAt": "2026-07-03T00:00:00.000Z",
           "videoType": "video",
@@ -38729,7 +38708,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "5qmyo1nR3no",
@@ -38793,9 +38773,9 @@
         },
         {
           "videoId": "wdH5_I7UiHA",
-          "title": "미나미의 본모습",
+          "title": "Minami's true colors",
           "url": "https://www.youtube.com/watch?v=wdH5_I7UiHA",
-          "thumbnail": "https://i.ytimg.com/vi/wdH5_I7UiHA/hq720.jpg?v=6a40e2aa",
+          "thumbnail": "https://i.ytimg.com/vi_webp/wdH5_I7UiHA/maxresdefault.webp",
           "publishedAt": "2026-06-28T00:00:00.000Z",
           "updatedAt": "2026-06-28T00:00:00.000Z",
           "videoType": "video",
@@ -38808,7 +38788,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "beKjAiS8n44",
@@ -38832,9 +38813,9 @@
         },
         {
           "videoId": "xYLNDE4RXsg",
-          "title": "갑자기 떡상해서 찍는 댓글읽기",
+          "title": "Reading comments because we suddenly went viral",
           "url": "https://www.youtube.com/watch?v=xYLNDE4RXsg",
-          "thumbnail": "https://i.ytimg.com/vi/xYLNDE4RXsg/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/xYLNDE4RXsg/maxresdefault.webp",
           "publishedAt": "2026-06-26T00:00:00.000Z",
           "updatedAt": "2026-06-26T00:00:00.000Z",
           "videoType": "video",
@@ -38847,7 +38828,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Gnf3QzdopbM",
@@ -38931,9 +38913,9 @@
         },
         {
           "videoId": "XD3rCGvMPJE",
-          "title": "진짜 '야호' 하는지 물어봤습니다",
+          "title": "I asked if they actually say \"Yaho\"",
           "url": "https://www.youtube.com/watch?v=XD3rCGvMPJE",
-          "thumbnail": "https://i.ytimg.com/vi/XD3rCGvMPJE/hq720.jpg?v=6a350b6c",
+          "thumbnail": "https://i.ytimg.com/vi_webp/XD3rCGvMPJE/maxresdefault.webp",
           "publishedAt": "2026-06-19T00:00:00.000Z",
           "updatedAt": "2026-06-19T00:00:00.000Z",
           "videoType": "video",
@@ -38946,7 +38928,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "5zg26mxu4_w",
@@ -38970,9 +38953,9 @@
         },
         {
           "videoId": "5JZ5biQ_hMI",
-          "title": "저희도 리센느입니다...",
+          "title": "We are also RESCENE...",
           "url": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
-          "thumbnail": "https://i.ytimg.com/vi/5JZ5biQ_hMI/hq720.jpg?v=6a35217b",
+          "thumbnail": "https://i.ytimg.com/vi_webp/5JZ5biQ_hMI/maxresdefault.webp",
           "publishedAt": "2026-06-12T00:00:00.000Z",
           "updatedAt": "2026-06-12T00:00:00.000Z",
           "videoType": "video",
@@ -38985,7 +38968,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "ORksT1QDf3k",
@@ -39069,9 +39053,9 @@
         },
         {
           "videoId": "SF29doLuBfc",
-          "title": "갸루와 거제 2편",
+          "title": "Gyaru and Geoje Part 2",
           "url": "https://www.youtube.com/watch?v=SF29doLuBfc",
-          "thumbnail": "https://i.ytimg.com/vi/SF29doLuBfc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/SF29doLuBfc/maxresdefault.webp",
           "publishedAt": "2026-06-05T00:00:00.000Z",
           "updatedAt": "2026-06-05T00:00:00.000Z",
           "videoType": "video",
@@ -39084,7 +39068,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "XJQMnwcMvcw",
@@ -39208,9 +39193,9 @@
         },
         {
           "videoId": "JJBf0jCcfrQ",
-          "title": "떡상 전 성수나들이 (사투리2편)",
+          "title": "A day out in Seongsu before the blowout (Dialect Part 2)",
           "url": "https://www.youtube.com/watch?v=JJBf0jCcfrQ",
-          "thumbnail": "https://i.ytimg.com/vi/JJBf0jCcfrQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/JJBf0jCcfrQ/maxresdefault.webp",
           "publishedAt": "2026-05-29T00:00:00.000Z",
           "updatedAt": "2026-05-29T00:00:00.000Z",
           "videoType": "video",
@@ -39223,7 +39208,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "PiKBQ65QE1g",
@@ -39387,9 +39373,9 @@
         },
         {
           "videoId": "OrCOflk2QmQ",
-          "title": "갸루와 거제에 왔습니다 (거제 1편)",
+          "title": "I brought a Gal to Geoje (Geoje Part 1)",
           "url": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
-          "thumbnail": "https://i.ytimg.com/vi/OrCOflk2QmQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/OrCOflk2QmQ/maxresdefault.webp",
           "publishedAt": "2026-05-22T00:00:00.000Z",
           "updatedAt": "2026-05-22T00:00:00.000Z",
           "videoType": "video",
@@ -39402,13 +39388,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "TpajmJJlHSE",
-          "title": "선배지만 친구가 하고 싶어",
+          "title": "Let’s Be Friends, Sullyoon!",
           "url": "https://www.youtube.com/watch?v=TpajmJJlHSE",
-          "thumbnail": "https://i.ytimg.com/vi/TpajmJJlHSE/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/TpajmJJlHSE/maxresdefault.webp",
           "publishedAt": "2026-05-15T00:00:00.000Z",
           "updatedAt": "2026-05-15T00:00:00.000Z",
           "videoType": "video",
@@ -39421,13 +39408,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "_AqXSSQ0Cmo",
-          "title": "미나미에게 위협을 느끼나요? | 10만 기념 Q&A",
+          "title": "Do you feel threatened by Minami? | 100,000 Subscriber Celebration Q&A",
           "url": "https://www.youtube.com/watch?v=_AqXSSQ0Cmo",
-          "thumbnail": "https://i.ytimg.com/vi/_AqXSSQ0Cmo/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/_AqXSSQ0Cmo/maxresdefault.webp",
           "publishedAt": "2026-05-08T00:00:00.000Z",
           "updatedAt": "2026-05-08T00:00:00.000Z",
           "videoType": "video",
@@ -39440,7 +39428,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "c8vCVztYVg8",
@@ -39564,9 +39553,9 @@
         },
         {
           "videoId": "NS7tSrMrWsc",
-          "title": "하루종일 사투리만 써봤습니다",
+          "title": "I tried speaking only in dialect all day long.",
           "url": "https://www.youtube.com/watch?v=NS7tSrMrWsc",
-          "thumbnail": "https://i.ytimg.com/vi/NS7tSrMrWsc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/NS7tSrMrWsc/maxresdefault.webp",
           "publishedAt": "2026-05-01T00:00:00.000Z",
           "updatedAt": "2026-05-01T00:00:00.000Z",
           "videoType": "video",
@@ -39579,13 +39568,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "giWNmOtwsR4",
-          "title": "유영우 삼촌과 눈물 참기 대결",
+          "title": "Tears-holding contest with Uncle Yoo Young-woo",
           "url": "https://www.youtube.com/watch?v=giWNmOtwsR4",
-          "thumbnail": "https://i.ytimg.com/vi/giWNmOtwsR4/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/giWNmOtwsR4/maxresdefault.webp",
           "publishedAt": "2026-04-17T00:00:00.000Z",
           "updatedAt": "2026-04-17T00:00:00.000Z",
           "videoType": "video",
@@ -39598,7 +39588,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "Hqv_N2h4Ym4",
@@ -39664,7 +39655,7 @@
           "videoId": "FcMaC8akSU8",
           "title": "미나미의 갸루라이브 메들리!",
           "url": "https://www.youtube.com/watch?v=FcMaC8akSU8",
-          "thumbnail": "https://i.ytimg.com/vi/FcMaC8akSU8/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/FcMaC8akSU8/maxresdefault.webp",
           "publishedAt": "2026-04-09T00:00:00.000Z",
           "updatedAt": "2026-04-09T00:00:00.000Z",
           "videoType": "video",
@@ -39677,7 +39668,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "mDwMojRzdD0",
@@ -39741,9 +39733,9 @@
         },
         {
           "videoId": "inaTPJiZ734",
-          "title": "인생 첫 파인다이닝에 간 셋",
+          "title": "Our First Fine Dining Experience",
           "url": "https://www.youtube.com/watch?v=inaTPJiZ734",
-          "thumbnail": "https://i.ytimg.com/vi/inaTPJiZ734/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/inaTPJiZ734/maxresdefault.webp",
           "publishedAt": "2026-03-29T00:00:00.000Z",
           "updatedAt": "2026-03-29T00:00:00.000Z",
           "videoType": "video",
@@ -39756,7 +39748,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "jesKrPOh9aE",
@@ -39840,9 +39833,9 @@
         },
         {
           "videoId": "heifaIjlSUc",
-          "title": "갸루의 자세에 대해서 배워보았습니다",
+          "title": "I Tried Learning the Gyaru Attitude",
           "url": "https://www.youtube.com/watch?v=heifaIjlSUc",
-          "thumbnail": "https://i.ytimg.com/vi/heifaIjlSUc/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/heifaIjlSUc/maxresdefault.webp",
           "publishedAt": "2026-03-20T00:00:00.000Z",
           "updatedAt": "2026-03-20T00:00:00.000Z",
           "videoType": "video",
@@ -39855,7 +39848,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "LWOehrdWzD8",
@@ -39999,9 +39993,9 @@
         },
         {
           "videoId": "bvUS-ri9nqQ",
-          "title": "갸루 출신 일본인에게 일본어 배우기",
+          "title": "Learning Japanese from a Former Gyaru",
           "url": "https://www.youtube.com/watch?v=bvUS-ri9nqQ",
-          "thumbnail": "https://i.ytimg.com/vi/bvUS-ri9nqQ/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/bvUS-ri9nqQ/maxresdefault.webp",
           "publishedAt": "2026-03-06T00:00:00.000Z",
           "updatedAt": "2026-03-06T00:00:00.000Z",
           "videoType": "video",
@@ -40014,7 +40008,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "UoEqF2_aIJk",
@@ -40038,9 +40033,9 @@
         },
         {
           "videoId": "ZLWqgD03tFU",
-          "title": "인간에게 가장 위험한 동물 TOP 5 (사망률 기준)",
+          "title": "TOP 5 Deadliest Creatures to Humans",
           "url": "https://www.youtube.com/watch?v=ZLWqgD03tFU",
-          "thumbnail": "https://i.ytimg.com/vi/ZLWqgD03tFU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/ZLWqgD03tFU/maxresdefault.webp",
           "publishedAt": "2026-02-27T00:00:00.000Z",
           "updatedAt": "2026-02-27T00:00:00.000Z",
           "videoType": "video",
@@ -40053,7 +40048,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "JPKJA5UCkiA",
@@ -40077,9 +40073,9 @@
         },
         {
           "videoId": "1O4hJxumimA",
-          "title": "정일영 교수님과 달팽이 요리",
+          "title": "Escargot with a French Professor",
           "url": "https://www.youtube.com/watch?v=1O4hJxumimA",
-          "thumbnail": "https://i.ytimg.com/vi/1O4hJxumimA/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/1O4hJxumimA/maxresdefault.webp",
           "publishedAt": "2026-02-20T00:00:00.000Z",
           "updatedAt": "2026-02-20T00:00:00.000Z",
           "videoType": "video",
@@ -40092,7 +40088,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "2bwRDVLzho4",
@@ -40196,9 +40193,9 @@
         },
         {
           "videoId": "6sIeZF5_ixU",
-          "title": "곰을 만났을 때 대처법 (실전편)",
+          "title": "How to Survive a Bear Encounter (Real-Life Scenario)",
           "url": "https://www.youtube.com/watch?v=6sIeZF5_ixU",
-          "thumbnail": "https://i.ytimg.com/vi/6sIeZF5_ixU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/6sIeZF5_ixU/maxresdefault.webp",
           "publishedAt": "2026-02-10T00:00:00.000Z",
           "updatedAt": "2026-02-10T00:00:00.000Z",
           "videoType": "video",
@@ -40211,13 +40208,14 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "fbgmOeTkKHw",
-          "title": "곰을 만났을 때 대처법 (상상편)",
+          "title": "How to React If You Encounter a Bear (Imaginary Edition)",
           "url": "https://www.youtube.com/watch?v=fbgmOeTkKHw",
-          "thumbnail": "https://i.ytimg.com/vi/fbgmOeTkKHw/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/fbgmOeTkKHw/maxresdefault.webp",
           "publishedAt": "2026-02-10T00:00:00.000Z",
           "updatedAt": "2026-02-10T00:00:00.000Z",
           "videoType": "video",
@@ -40230,7 +40228,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "FvGQHwTrDuA",
@@ -40336,7 +40335,7 @@
           "videoId": "lSxqQYipZoU",
           "title": "선민 삼촌과 콩나물 국밥",
           "url": "https://www.youtube.com/watch?v=lSxqQYipZoU",
-          "thumbnail": "https://i.ytimg.com/vi/lSxqQYipZoU/hq720.jpg",
+          "thumbnail": "https://i.ytimg.com/vi_webp/lSxqQYipZoU/maxresdefault.webp",
           "publishedAt": "2026-02-05T00:00:00.000Z",
           "updatedAt": "2026-02-05T00:00:00.000Z",
           "videoType": "video",
@@ -40349,7 +40348,8 @@
           "dateAccuracy": "exact",
           "dateMetadataVerified": true,
           "liveMetadataVerified": true,
-          "liveStatus": "not_live"
+          "liveStatus": "not_live",
+          "classificationVersion": 2
         },
         {
           "videoId": "MJNJs0_cgUs",
