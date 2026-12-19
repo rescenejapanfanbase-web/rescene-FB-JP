@@ -32,6 +32,7 @@ run_step "Notion ストリーミング" node scripts/sync-notion-streaming.mjs
 run_step "Notion 公式リンク" node scripts/sync-notion-official-links.mjs
 run_step "Notion お問い合わせ" node scripts/sync-notion-contact.mjs
 run_step "Notion ホーム・共通表示" node scripts/sync-notion-homepage.mjs
+run_step "Notion アンケート集計" node scripts/sync-notion-survey.mjs
 if [[ "${SKIP_YOUTUBE_SYNC:-0}" == "1" ]]; then
   echo
   echo "ℹ 自動実行ではYouTube専用ワークフローへ同期を任せます。"
