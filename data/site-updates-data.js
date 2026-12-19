@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-19T15:27:47.378063+00:00",
+  "generatedAt": "2026-12-19T16:57:27.882497+00:00",
   "items": [
     {
       "date": "2026-12-19",
@@ -49,33 +49,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "e14995b",
       "files": [
         "css/discography.css"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "ディスコグラフィ3作品のApple Music / Spotifyリンクを追加（品質検査エラー解消）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "008bd1d",
-      "files": [
-        "data/discography-data.js",
-        "data/discography-manual.json",
-        "data/discography.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "ディスコグラフィ11作品にジャケット画像を追加（Notion設定済み、即時表示用SVG）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "a8d6a14",
-      "files": [
-        "assets/discography/notion/busy-boy-galantis-remix.svg",
-        "assets/discography/notion/busy-boy.svg",
-        "assets/discography/notion/glow-up-english.svg",
-        "assets/discography/notion/magic-from-hexed-korean-single-version.svg",
-        "assets/discography/notion/pierrot-laughs-at-us.svg",
-        "assets/discography/notion/pinball-japanese.svg",
-        "assets/discography/notion/pretty-girl.svg",
-        "assets/discography/notion/rescene.svg"
       ]
     },
     {
@@ -213,23 +186,23 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-19",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "4224c8b",
+      "commit": "df547f5",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "articles/2-rescene-5531ce2708.html",
-        "articles/fanbase-site.html",
-        "articles/pretty-girl-1-8a4e50d816.html",
-        "articles/pretty-girl-1-bc9d88fde7.html",
-        "articles/pretty-girl-3-1-f2e88c9a20.html",
-        "articles/pretty-girl-4-1-d2818f7a01.html",
-        "articles/rescene-3-ff6ccf6554.html"
+        "assets/mv/youtube/638f3ttCR20.jpg",
+        "assets/mv/youtube/Gu_4J16N2fY.jpg",
+        "assets/mv/youtube/_zzAi5x0cXc.jpg",
+        "assets/mv/youtube/ou2Y2vGKCyY.jpg",
+        "assets/mv/youtube/pey3E47eSc8.jpg",
+        "assets/optimized/393707ab5831b637/ou2y2vgkcyy-w1280.webp",
+        "assets/optimized/393707ab5831b637/ou2y2vgkcyy-w480.webp"
       ]
     },
     {
       "date": "2026-12-19",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "5528b91",
+      "commit": "cb441f8",
       "files": [
         "data/youtube-channels.json"
       ]

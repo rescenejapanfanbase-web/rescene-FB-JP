@@ -1,51 +1,66 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T15:27:46.284Z",
+  "generatedAt": "2026-12-19T16:57:24.802Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 180,
-      "totalSelections": 511,
+      "responseCount": 194,
+      "totalSelections": 550,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T15:27:00.000Z",
+      "lastResponseAt": "2026-12-19T16:55:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 71,
-          "respondentRate": 39.4,
-          "selectionShare": 13.9
+          "votes": 74,
+          "respondentRate": 38.1,
+          "selectionShare": 13.5
         },
         {
           "name": "WITH",
-          "votes": 52,
-          "respondentRate": 28.9,
-          "selectionShare": 10.2
+          "votes": 53,
+          "respondentRate": 27.3,
+          "selectionShare": 9.6
         },
         {
           "name": "Runaway",
-          "votes": 45,
-          "respondentRate": 25,
-          "selectionShare": 8.8
+          "votes": 49,
+          "respondentRate": 25.3,
+          "selectionShare": 8.9
         },
         {
           "name": "Bloom",
-          "votes": 39,
-          "respondentRate": 21.7,
-          "selectionShare": 7.6
+          "votes": 45,
+          "respondentRate": 23.2,
+          "selectionShare": 8.2
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 39,
-          "respondentRate": 21.7,
-          "selectionShare": 7.6
+          "votes": 41,
+          "respondentRate": 21.1,
+          "selectionShare": 7.5
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "いつものRESCENEとはひと味違うlucky youが大好きです💕",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "初めて聞いたときに　これだ！！　と思ったから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "リセンヌというグループ名に込められた意味について調べたときに感じた思いをこれらの曲を聴いている時に感じるんです。ふとした時に思い出すような、あの頃の幻想的とも言える思い出や、儚い雰囲気を想起させるような曲調がとてもリセンヌというグループに似合っていると思い、これらの曲を選びました。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "どれも好きですけど、あえて選ぶならで",
           "author": "匿名REMINE",
@@ -128,21 +143,6 @@
         },
         {
           "text": "MVPは神",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "bloomが1番好き！派手な曲では無いけど、心が落ち着く個人的にk-pop史上一番の名曲！",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "メイちゃんの声の良さが全面に出された1曲｡メイちゃんの優しい歌声が春の季節にピッタリ!もっと人気になって欲しい1曲です！",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "New submission",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
