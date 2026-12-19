@@ -1,11 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T14:33:02+09:00",
+  "generatedAt": "2026-12-19T17:30:56+09:00",
   "summary": {
     "errors": 0,
-    "warnings": 0,
-    "htmlPages": 109
+    "warnings": 2,
+    "htmlPages": 114
   },
   "errors": [],
-  "warnings": []
+  "warnings": [
+    {
+      "code": "performance.image-size",
+      "message": "2番目の画像にwidth/heightがありません。",
+      "file": "articles/fanbase-site.html"
+    },
+    {
+      "code": "performance.image-size",
+      "message": "1番目の画像にwidth/heightがありません。",
+      "file": "articles/rescene-3-ff6ccf6554.html"
+    }
+  ]
 }

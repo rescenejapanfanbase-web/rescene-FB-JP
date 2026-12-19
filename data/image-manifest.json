@@ -1,7 +1,7 @@
 {
   "version": 1,
   "settingsVersion": 2,
-  "generatedAt": "2026-12-07T23:11:44Z",
+  "generatedAt": "2026-12-19T08:44:59Z",
   "baseDirectory": "assets/optimized",
   "images": {
     "assets/chants/notion/insideout.png": {
@@ -57,6 +57,762 @@
         }
       ],
       "default": "assets/optimized/563d10dc3c137396/with-w1440.webp"
+    },
+    "assets/discography/notion/bambambam.jpg": {
+      "asset": "7a85caf1c9f622f4",
+      "originalBytes": 384532,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/7a85caf1c9f622f4/bambambam-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 40362
+        },
+        {
+          "src": "assets/optimized/7a85caf1c9f622f4/bambambam-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 82072
+        },
+        {
+          "src": "assets/optimized/7a85caf1c9f622f4/bambambam-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 235114
+        }
+      ],
+      "default": "assets/optimized/7a85caf1c9f622f4/bambambam-w1400.webp"
+    },
+    "assets/discography/notion/busy-boy-galantis-remix.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/busy-boy.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/counting-star.jpg": {
+      "asset": "50cdc3b60dc3c163",
+      "originalBytes": 298358,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/50cdc3b60dc3c163/counting-star-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 31824
+        },
+        {
+          "src": "assets/optimized/50cdc3b60dc3c163/counting-star-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 64454
+        },
+        {
+          "src": "assets/optimized/50cdc3b60dc3c163/counting-star-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 165210
+        }
+      ],
+      "default": "assets/optimized/50cdc3b60dc3c163/counting-star-w1400.webp"
+    },
+    "assets/discography/notion/dearest-sped-up.jpg": {
+      "asset": "8241bd85ab62b984",
+      "originalBytes": 894877,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 72300
+        },
+        {
+          "src": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 181454
+        },
+        {
+          "src": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 665298
+        }
+      ],
+      "default": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w1400.webp"
+    },
+    "assets/discography/notion/dearest.jpg": {
+      "asset": "f5dc7d4178e1a7dc",
+      "originalBytes": 692102,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/f5dc7d4178e1a7dc/dearest-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 64284
+        },
+        {
+          "src": "assets/optimized/f5dc7d4178e1a7dc/dearest-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 140936
+        },
+        {
+          "src": "assets/optimized/f5dc7d4178e1a7dc/dearest-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 496716
+        }
+      ],
+      "default": "assets/optimized/f5dc7d4178e1a7dc/dearest-w1400.webp"
+    },
+    "assets/discography/notion/even-if-i-can-t-have-you-my-love-is-enough.jpg": {
+      "asset": "d158014c6629ee9b",
+      "originalBytes": 450256,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 20424
+        },
+        {
+          "src": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 47780
+        },
+        {
+          "src": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 289064
+        }
+      ],
+      "default": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w1400.webp"
+    },
+    "assets/discography/notion/glow-up-english.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/glow-up.jpg": {
+      "asset": "26fb06c9fe7e0f33",
+      "originalBytes": 487715,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/26fb06c9fe7e0f33/glow-up-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 43952
+        },
+        {
+          "src": "assets/optimized/26fb06c9fe7e0f33/glow-up-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 99210
+        },
+        {
+          "src": "assets/optimized/26fb06c9fe7e0f33/glow-up-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 317430
+        }
+      ],
+      "default": "assets/optimized/26fb06c9fe7e0f33/glow-up-w1400.webp"
+    },
+    "assets/discography/notion/heart-drop.jpg": {
+      "asset": "8ce4bf11dfbebabf",
+      "originalBytes": 577942,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 54640
+        },
+        {
+          "src": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 134444
+        },
+        {
+          "src": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 376472
+        }
+      ],
+      "default": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w1400.webp"
+    },
+    "assets/discography/notion/lip-bomb.jpg": {
+      "asset": "062253896bd823fa",
+      "originalBytes": 252389,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/062253896bd823fa/lip-bomb-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 30860
+        },
+        {
+          "src": "assets/optimized/062253896bd823fa/lip-bomb-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 59520
+        },
+        {
+          "src": "assets/optimized/062253896bd823fa/lip-bomb-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 153820
+        }
+      ],
+      "default": "assets/optimized/062253896bd823fa/lip-bomb-w1400.webp"
+    },
+    "assets/discography/notion/love-again-feat-of-rescene.jpg": {
+      "asset": "816d8ad1e84ad9f1",
+      "originalBytes": 627896,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 79754
+        },
+        {
+          "src": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 176112
+        },
+        {
+          "src": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 451118
+        }
+      ],
+      "default": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w1400.webp"
+    },
+    "assets/discography/notion/love-frequency.jpg": {
+      "asset": "9764e4bffc347d59",
+      "originalBytes": 477730,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/9764e4bffc347d59/love-frequency-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 42364
+        },
+        {
+          "src": "assets/optimized/9764e4bffc347d59/love-frequency-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 100820
+        },
+        {
+          "src": "assets/optimized/9764e4bffc347d59/love-frequency-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 331454
+        }
+      ],
+      "default": "assets/optimized/9764e4bffc347d59/love-frequency-w1400.webp"
+    },
+    "assets/discography/notion/magic-from-hexed-korean-single-version.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/pierrot-laughs-at-us.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/pinball-japanese.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/pretty-girl.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/pulse.jpg": {
+      "asset": "eff6a653d9d41dc7",
+      "originalBytes": 401563,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/eff6a653d9d41dc7/pulse-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 33634
+        },
+        {
+          "src": "assets/optimized/eff6a653d9d41dc7/pulse-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 71238
+        },
+        {
+          "src": "assets/optimized/eff6a653d9d41dc7/pulse-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 213672
+        }
+      ],
+      "default": "assets/optimized/eff6a653d9d41dc7/pulse-w1400.webp"
+    },
+    "assets/discography/notion/ready-to-love.jpg": {
+      "asset": "df44acb4738de69f",
+      "originalBytes": 427359,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/df44acb4738de69f/ready-to-love-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 53222
+        },
+        {
+          "src": "assets/optimized/df44acb4738de69f/ready-to-love-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 111036
+        },
+        {
+          "src": "assets/optimized/df44acb4738de69f/ready-to-love-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 296876
+        }
+      ],
+      "default": "assets/optimized/df44acb4738de69f/ready-to-love-w1400.webp"
+    },
+    "assets/discography/notion/rescene.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/runaway.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/scenedrome.jpg": {
+      "asset": "5399cdcfc68b28b1",
+      "originalBytes": 403972,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/5399cdcfc68b28b1/scenedrome-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 41632
+        },
+        {
+          "src": "assets/optimized/5399cdcfc68b28b1/scenedrome-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 82078
+        },
+        {
+          "src": "assets/optimized/5399cdcfc68b28b1/scenedrome-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 235146
+        }
+      ],
+      "default": "assets/optimized/5399cdcfc68b28b1/scenedrome-w1400.webp"
+    },
+    "assets/discography/notion/specials-ost.jpg": {
+      "asset": "a55d3b42b68ddd25",
+      "originalBytes": 106627,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/a55d3b42b68ddd25/specials-ost-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13884
+        },
+        {
+          "src": "assets/optimized/a55d3b42b68ddd25/specials-ost-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 22440
+        },
+        {
+          "src": "assets/optimized/a55d3b42b68ddd25/specials-ost-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 44040
+        }
+      ],
+      "default": "assets/optimized/a55d3b42b68ddd25/specials-ost-w1400.webp"
+    },
+    "assets/discography/notion/tata-feat-minami-of-rescene.jpg": {
+      "asset": "a70b41ad02bd0892",
+      "originalBytes": 217540,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 28096
+        },
+        {
+          "src": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 50022
+        },
+        {
+          "src": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 106886
+        }
+      ],
+      "default": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w1400.webp"
+    },
+    "assets/discography/notion/teachmehowtoloveyou-feat-minami-of-rescene.jpg": {
+      "asset": "a2fd4de0855c1702",
+      "originalBytes": 180656,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 9870
+        },
+        {
+          "src": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 19006
+        },
+        {
+          "src": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 49074
+        }
+      ],
+      "default": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w1400.webp"
+    },
+    "assets/discography/notion/uhuh-japanese.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/yoyo-japanese.jpg": {
+      "asset": "96064d78a05939a1",
+      "originalBytes": 50521,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
+    "assets/discography/notion/yoyo.jpg": {
+      "asset": "f00a24d8cfca76ff",
+      "originalBytes": 825425,
+      "width": 1400,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "assets/optimized/f00a24d8cfca76ff/yoyo-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 45174
+        },
+        {
+          "src": "assets/optimized/f00a24d8cfca76ff/yoyo-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 135754
+        },
+        {
+          "src": "assets/optimized/f00a24d8cfca76ff/yoyo-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 613330
+        }
+      ],
+      "default": "assets/optimized/f00a24d8cfca76ff/yoyo-w1400.webp"
     },
     "assets/group/debut-era.png": {
       "asset": "6bf301e3bea18e0f",
@@ -8534,6 +9290,36 @@
       "skippedWidths": [],
       "default": "assets/optimized/04fa29219325297f/article-w1200.webp"
     },
+    "062253896bd823fa": {
+      "hash": "062253896bd823fa365132e1c22f730c0153067de25c469233de39cdcb7a33d2",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/062253896bd823fa/lip-bomb-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 30860
+        },
+        {
+          "src": "assets/optimized/062253896bd823fa/lip-bomb-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 59520
+        },
+        {
+          "src": "assets/optimized/062253896bd823fa/lip-bomb-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 153820
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/062253896bd823fa/lip-bomb-w1400.webp"
+    },
     "062e5448fa2e96b6": {
       "hash": "062e5448fa2e96b6982ab2aaf8797bd57aca5a1951a53b6d1b4fc1eed985e842",
       "width": 1600,
@@ -9335,6 +10121,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/26a9337c4eaed5e4/notion-41a229d219da8071969af161587e9e36-26a9337c-w1200.webp"
+    },
+    "26fb06c9fe7e0f33": {
+      "hash": "26fb06c9fe7e0f33ae2d6f0d509efad14423377016a3752ae3365f7d37cf18e7",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/26fb06c9fe7e0f33/glow-up-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 43952
+        },
+        {
+          "src": "assets/optimized/26fb06c9fe7e0f33/glow-up-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 99210
+        },
+        {
+          "src": "assets/optimized/26fb06c9fe7e0f33/glow-up-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 317430
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/26fb06c9fe7e0f33/glow-up-w1400.webp"
     },
     "271d0b11817bd3fe": {
       "hash": "271d0b11817bd3fe9185a57afbb65093919b03c5ab14cb8c19660465eceb8458",
@@ -10506,6 +11322,36 @@
       "skippedWidths": [],
       "default": "assets/optimized/50063afb159a0deb/zena-preview-w1177.webp"
     },
+    "50cdc3b60dc3c163": {
+      "hash": "50cdc3b60dc3c163447fa80a6485f769184c57c9e33b1bfbfb0b1b7394219798",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/50cdc3b60dc3c163/counting-star-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 31824
+        },
+        {
+          "src": "assets/optimized/50cdc3b60dc3c163/counting-star-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 64454
+        },
+        {
+          "src": "assets/optimized/50cdc3b60dc3c163/counting-star-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 165210
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/50cdc3b60dc3c163/counting-star-w1400.webp"
+    },
     "50dd387dbd2b5f7f": {
       "hash": "50dd387dbd2b5f7fef892ffee1f95fb0823aa80e69ff087297c3eac9a5777186",
       "width": 512,
@@ -10581,6 +11427,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/52a30a1aafaeaf6a/higher-vote-1-w1028.webp"
+    },
+    "5399cdcfc68b28b1": {
+      "hash": "5399cdcfc68b28b12ba06b3318df23f6bdd6e123d991bfee7aa3669eb2ed2f70",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/5399cdcfc68b28b1/scenedrome-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 41632
+        },
+        {
+          "src": "assets/optimized/5399cdcfc68b28b1/scenedrome-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 82078
+        },
+        {
+          "src": "assets/optimized/5399cdcfc68b28b1/scenedrome-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 235146
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/5399cdcfc68b28b1/scenedrome-w1400.webp"
     },
     "541985b3f1f30444": {
       "hash": "541985b3f1f30444deb9144c14d78034025a0b0b5c2a42aee767bd1d782d1ad0",
@@ -11588,6 +12464,36 @@
       "skippedWidths": [],
       "default": "assets/optimized/7a3899ca9452e5aa/record-3a8229d219da80fe8d32c0d44c0b54e2-7a3899ca-w1280.webp"
     },
+    "7a85caf1c9f622f4": {
+      "hash": "7a85caf1c9f622f4fc5bdadb2b7636ab3bcf87c91cf15a673ef5af9ebf6f1f1b",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/7a85caf1c9f622f4/bambambam-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 40362
+        },
+        {
+          "src": "assets/optimized/7a85caf1c9f622f4/bambambam-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 82072
+        },
+        {
+          "src": "assets/optimized/7a85caf1c9f622f4/bambambam-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 235114
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/7a85caf1c9f622f4/bambambam-w1400.webp"
+    },
     "7e4e6b589f6f3848": {
       "hash": "7e4e6b589f6f38486d61203516a492c4e8f23464c268859a8f8d4622f4d5ffaf",
       "width": 3024,
@@ -11678,6 +12584,36 @@
       "skippedWidths": [],
       "default": "assets/optimized/80e99ff7ab1f3e7b/musiccore-score-w1440.webp"
     },
+    "816d8ad1e84ad9f1": {
+      "hash": "816d8ad1e84ad9f1978e63db7a01623c9856f3f287ec1594eb70776c80480e44",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 79754
+        },
+        {
+          "src": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 176112
+        },
+        {
+          "src": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 451118
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/816d8ad1e84ad9f1/love-again-feat-of-rescene-w1400.webp"
+    },
     "81e2815fe097b614": {
       "hash": "81e2815fe097b6141905cf69a09ab0830a916c6adaf7cd38c87c055ef901dc66",
       "width": 1366,
@@ -11707,6 +12643,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/81e2815fe097b614/notion-420229d219da80848552d120030fbec6-81e2815f-w1366.webp"
+    },
+    "8241bd85ab62b984": {
+      "hash": "8241bd85ab62b98468e1c0cecdd9be6829804317c80a0b0066ce034b12d20881",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 72300
+        },
+        {
+          "src": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 181454
+        },
+        {
+          "src": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 665298
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/8241bd85ab62b984/dearest-sped-up-w1400.webp"
     },
     "85f19200de32fb6c": {
       "hash": "85f19200de32fb6c528ee0fd2080fc5bb71e1961d2aa8aff070b1f2c8a6d32fe",
@@ -12028,6 +12994,36 @@
       "skippedWidths": [],
       "default": "assets/optimized/8cc08e70975e7226/notion-3e2229d219da803b9cb9f0a5ddba3cc6-8cc08e70-w768.webp"
     },
+    "8ce4bf11dfbebabf": {
+      "hash": "8ce4bf11dfbebabf3bbb6416707542266c4efd9c5e61206e34f79b4f1e16eee2",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 54640
+        },
+        {
+          "src": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 134444
+        },
+        {
+          "src": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 376472
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/8ce4bf11dfbebabf/heart-drop-w1400.webp"
+    },
     "8da6f083a616443f": {
       "hash": "8da6f083a616443f40f8b6a40649c9768913a5be84aa079a34bae5efddaa6839",
       "width": 580,
@@ -12312,6 +13308,36 @@
       "skippedWidths": [],
       "default": "assets/optimized/94d2c7ee6d3d1616/record-40d229d219da80a4a547df25cc06469f-94d2c7ee-w1440.webp"
     },
+    "96064d78a05939a1": {
+      "hash": "96064d78a05939a1a18450dbe093cf1787183fea782dba3ffe2588ace3c3cda1",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3940
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 7074
+        },
+        {
+          "src": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 15820
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/96064d78a05939a1/busy-boy-galantis-remix-w1400.webp"
+    },
     "963879f527005a22": {
       "hash": "963879f527005a22c68c634aa07cc6814863d7b2c3b72a899d687412ab9421bd",
       "width": 1639,
@@ -12401,6 +13427,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/97631d523ccd9ae7/notion-3f8229d219da80f1a216e8caaa5f7b37-97631d52-w900.webp"
+    },
+    "9764e4bffc347d59": {
+      "hash": "9764e4bffc347d5910ed840590cbe96b56138738e6a249ed858d6afb791dcfe6",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/9764e4bffc347d59/love-frequency-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 42364
+        },
+        {
+          "src": "assets/optimized/9764e4bffc347d59/love-frequency-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 100820
+        },
+        {
+          "src": "assets/optimized/9764e4bffc347d59/love-frequency-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 331454
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/9764e4bffc347d59/love-frequency-w1400.webp"
     },
     "99ec98275f907ee7": {
       "hash": "99ec98275f907ee73b863bc636f449bd9a0378075398d8ac859390b418d97062",
@@ -12708,6 +13764,36 @@
       "skippedWidths": [],
       "default": "assets/optimized/a2d99454b93da480/pinball-jp-w1440.webp"
     },
+    "a2fd4de0855c1702": {
+      "hash": "a2fd4de0855c170241ed4641933cefe68e973d0bd2a0b9aa8efe0c009d432ba3",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 9870
+        },
+        {
+          "src": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 19006
+        },
+        {
+          "src": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 49074
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/a2fd4de0855c1702/teachmehowtoloveyou-feat-minami-of-rescene-w1400.webp"
+    },
     "a422090f0c752a82": {
       "hash": "a422090f0c752a82600cb2a4915b662ea1d250529d70f88515157f16c649fac1",
       "width": 1600,
@@ -12793,6 +13879,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/a4f477aaa72913f3/pretty-girl-w1280.webp"
+    },
+    "a55d3b42b68ddd25": {
+      "hash": "a55d3b42b68ddd25d28746c2c96b3ae8862a0f52e3f0df9b36dc361238f230fa",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/a55d3b42b68ddd25/specials-ost-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13884
+        },
+        {
+          "src": "assets/optimized/a55d3b42b68ddd25/specials-ost-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 22440
+        },
+        {
+          "src": "assets/optimized/a55d3b42b68ddd25/specials-ost-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 44040
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/a55d3b42b68ddd25/specials-ost-w1400.webp"
     },
     "a580e20cada9ca2f": {
       "hash": "a580e20cada9ca2f1a0b21aef7fe7c6257367dab7c16b99c082fd7748f9da6db",
@@ -12883,6 +13999,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/a6e0636b4a12daee/muniverse-earn-2-w1179.webp"
+    },
+    "a70b41ad02bd0892": {
+      "hash": "a70b41ad02bd089289e5946c5cbc89bb3316536156d0dcfec2dc4c791cb04b5d",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 28096
+        },
+        {
+          "src": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 50022
+        },
+        {
+          "src": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 106886
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/a70b41ad02bd0892/tata-feat-minami-of-rescene-w1400.webp"
     },
     "ab09e0ec14e2083b": {
       "hash": "ab09e0ec14e2083b0a5937489ed011a95bca79e380d995d87af0dcd66179ddbb",
@@ -13672,6 +14818,36 @@
       ],
       "default": "assets/optimized/d12680a96965a2e2/wm1vxmk5yty-w768.webp"
     },
+    "d158014c6629ee9b": {
+      "hash": "d158014c6629ee9b88bb0bf93a397c113bd25e34f0032e1c334413b7cffa4670",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 20424
+        },
+        {
+          "src": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 47780
+        },
+        {
+          "src": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 289064
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/d158014c6629ee9b/even-if-i-can-t-have-you-my-love-is-enough-w1400.webp"
+    },
     "d219c2db36b12d8e": {
       "hash": "d219c2db36b12d8ef31c885ff8134c290acfb9ef4afb767cf2b5c1d8b23d2b90",
       "width": 1200,
@@ -14027,6 +15203,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/dca1f20e7f7ef971/mubeat-vote-2-w1179.webp"
+    },
+    "df44acb4738de69f": {
+      "hash": "df44acb4738de69ff9e3ee8d7da4f39e8f97f4851e05824969246c8ef25b21e8",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/df44acb4738de69f/ready-to-love-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 53222
+        },
+        {
+          "src": "assets/optimized/df44acb4738de69f/ready-to-love-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 111036
+        },
+        {
+          "src": "assets/optimized/df44acb4738de69f/ready-to-love-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 296876
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/df44acb4738de69f/ready-to-love-w1400.webp"
     },
     "dfbcce2c96eda8d7": {
       "hash": "dfbcce2c96eda8d7d31a89deb1d5813406d8cdfb5a52e0736a94f65b1a6883a2",
@@ -14546,6 +15752,66 @@
       "skippedWidths": [],
       "default": "assets/optimized/ef736c647017c157/dearest-release-w1200.webp"
     },
+    "eff6a653d9d41dc7": {
+      "hash": "eff6a653d9d41dc7b9b4b4e41afc43bbb8fe3ed40fb87a411ae583e0ea4d34b7",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/eff6a653d9d41dc7/pulse-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 33634
+        },
+        {
+          "src": "assets/optimized/eff6a653d9d41dc7/pulse-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 71238
+        },
+        {
+          "src": "assets/optimized/eff6a653d9d41dc7/pulse-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 213672
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/eff6a653d9d41dc7/pulse-w1400.webp"
+    },
+    "f00a24d8cfca76ff": {
+      "hash": "f00a24d8cfca76ffb995cc3efd9644dc3429bc7ecfc3ba90741dc3bf254a8b8a",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/f00a24d8cfca76ff/yoyo-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 45174
+        },
+        {
+          "src": "assets/optimized/f00a24d8cfca76ff/yoyo-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 135754
+        },
+        {
+          "src": "assets/optimized/f00a24d8cfca76ff/yoyo-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 613330
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/f00a24d8cfca76ff/yoyo-w1400.webp"
+    },
     "f2300f6238a9222e": {
       "hash": "f2300f6238a9222ef87bef66d59e43b3101e0399937def5759a790ed5ddd3429",
       "width": 2048,
@@ -14685,6 +15951,36 @@
       ],
       "skippedWidths": [],
       "default": "assets/optimized/f57af44cf51c3109/gyeongju-ambassador-w1200.webp"
+    },
+    "f5dc7d4178e1a7dc": {
+      "hash": "f5dc7d4178e1a7dc76fd01b0676bc4f788463cf9d39f0943b03b1b17c2c79c72",
+      "width": 1400,
+      "height": 1400,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/f5dc7d4178e1a7dc/dearest-w480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 64284
+        },
+        {
+          "src": "assets/optimized/f5dc7d4178e1a7dc/dearest-w768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 140936
+        },
+        {
+          "src": "assets/optimized/f5dc7d4178e1a7dc/dearest-w1400.webp",
+          "width": 1400,
+          "height": 1400,
+          "bytes": 496716
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/f5dc7d4178e1a7dc/dearest-w1400.webp"
     },
     "f9180a3838a485e1": {
       "hash": "f9180a3838a485e139b4ce2edb77f8e0baa015f8acfd9ac576cc11629b45158d",
