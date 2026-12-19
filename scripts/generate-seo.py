@@ -302,9 +302,14 @@ def font_path(bold: bool = False) -> str:
     choices = [
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc" if bold else "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
         "/usr/share/fonts/truetype/noto/NotoSansCJK-Bold.ttc" if bold else "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
     ]
-    return next((p for p in choices if Path(p).exists()), choices[-1])
+    for path in choices:
+        if Path(path).exists():
+            return path
+    raise SystemExit(
+        "Japanese font (Noto Sans CJK) not found; install fonts-noto-cjk "
+        "or set SEO_FONT_BOLD/SEO_FONT_REGULAR. Refusing to generate OGP images with tofu glyphs."
+    )
 
 
 def fit_crop(image: Image.Image, size=(1200, 630)) -> Image.Image:
