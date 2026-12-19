@@ -1,51 +1,66 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-19T05:41:04.462Z",
+  "generatedAt": "2026-12-19T06:22:40.084Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 31,
-      "totalSelections": 89,
-      "firstResponseAt": "2026-12-19T02:13:08.000Z",
-      "lastResponseAt": "2026-12-19T05:39:26.000Z",
+      "responseCount": 39,
+      "totalSelections": 111,
+      "firstResponseAt": "2026-12-19T02:13:00.000Z",
+      "lastResponseAt": "2026-12-19T06:17:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 17,
-          "respondentRate": 54.8,
-          "selectionShare": 19.1
+          "votes": 21,
+          "respondentRate": 53.8,
+          "selectionShare": 18.9
         },
         {
           "name": "WITH",
           "votes": 14,
-          "respondentRate": 45.2,
-          "selectionShare": 15.7
+          "respondentRate": 35.9,
+          "selectionShare": 12.6
+        },
+        {
+          "name": "Runaway",
+          "votes": 9,
+          "respondentRate": 23.1,
+          "selectionShare": 8.1
         },
         {
           "name": "LOVE ATTACK",
           "votes": 8,
-          "respondentRate": 25.8,
-          "selectionShare": 9
+          "respondentRate": 20.5,
+          "selectionShare": 7.2
         },
         {
           "name": "Bloom",
           "votes": 7,
-          "respondentRate": 22.6,
-          "selectionShare": 7.9
-        },
-        {
-          "name": "Runaway",
-          "votes": 7,
-          "respondentRate": 22.6,
-          "selectionShare": 7.9
+          "respondentRate": 17.9,
+          "selectionShare": 6.3
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "New submission",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "New submission",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "平成感が良い！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "もはや私の人生曲",
           "author": "匿名REMINE",
