@@ -1,8 +1,32 @@
 window.RESCENE_NEWS_EXTRAS = {
-  "generatedAt": "2026-12-07T15:01:59.596Z",
-  "sourceNewsGeneratedAt": "2026-12-08T13:05:46.527Z",
+  "generatedAt": "2026-12-19T01:51:40.659Z",
+  "sourceNewsGeneratedAt": "2026-12-19T00:34:31.000Z",
   "related": {
     "fanbase-site": [
+      {
+        "slug": "2-rescene-5531ce2708",
+        "title": "第2回 RESCENE好きな曲アンケートを実施！",
+        "date": "2026.12.19",
+        "label": "Survey",
+        "image": "assets/news/notion/notion-3ba229d219da80ae92dce17234a5e06b-89da53b66c86.jpg",
+        "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
+        "score": 5,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
+      {
+        "slug": "mbc-entertainment-awards-2026-minami-woni",
+        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+        "date": "2026.12.08",
+        "label": "MBC ENTERTAINMENT AWARDS",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+        "score": 5,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
       {
         "slug": "aaa2026-2-964a837265",
         "title": "AAA2026にて2つの賞を受賞！",
@@ -14,17 +38,21 @@ window.RESCENE_NEWS_EXTRAS = {
         "reasons": [
           "同じカテゴリー"
         ]
-      },
+      }
+    ],
+    "2-rescene-5531ce2708": [
       {
-        "slug": "41-golden-disc-awards-41c33f0aa5",
-        "title": "第41回 Golden disc awardsに出演決定！",
-        "date": "2026.11.26",
-        "label": "An award ceremony",
-        "image": "assets/news/notion/notion-424229d219da80cdbccbcc41c33f0aa5-1db4b7d7f12e.jpg",
-        "text": "2027年1月9日,10日に開催される第41回 Golden disc awardsにRESCENEが出演決定しました！",
-        "score": 5,
+        "slug": "rescene-4th-mini-album-pulse-a7a231ff6f",
+        "title": "RESCENE 4th Mini Album『PULSE』の日本共同購入がスタート！",
+        "date": "2026.10.13",
+        "label": "Joint purchase",
+        "image": "assets/news/notion/notion-3f8229d219da80d18fb0d3a7a231ff6f-ce7aa3fcf98e.jpg",
+        "text": "RESCENE 4th Mini Album\n『PULSE』の日本共同購入がスタート！💿💗",
+        "score": 15,
         "reasons": [
-          "同じカテゴリー"
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
         ]
       },
       {
@@ -34,7 +62,100 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "11th WIN",
         "image": "assets/news/notion/notion-420229d219da80848552d120030fbec6-81e2815fe097.jpg",
         "text": "2026年11月22日放送のSBS「人気歌謡」で、「With」で5度目の1位を獲得しました。",
-        "score": 5,
+        "score": 14,
+        "reasons": [
+          "同じカテゴリー",
+          "同じ作品"
+        ]
+      },
+      {
+        "slug": "with-4-1-10fc9578be",
+        "title": "「With」で4度目の1位を獲得！",
+        "date": "2026.11.15",
+        "label": "10th WIN",
+        "image": "assets/news/notion/notion-419229d219da803ab26bca10fc9578be-c9901004ba52.jpg",
+        "text": "2026年11月15日放送のSBS「人気歌謡」で、「With」で4度目の1位を獲得しました。",
+        "score": 14,
+        "reasons": [
+          "同じカテゴリー",
+          "同じ作品"
+        ]
+      }
+    ],
+    "mbc-entertainment-awards-2026-minami-woni": [
+      {
+        "slug": "notion-news-61587e9e36",
+        "title": "ミナミが日本地上波ドラマで挿入歌に参加が決定！",
+        "date": "2026.11.16",
+        "label": "OST",
+        "image": "assets/news/notion/notion-41a229d219da8071969af161587e9e36-26a9337c4eae.jpg",
+        "text": "ミナミが日本地上波ドラマで挿入歌に参加が決定しました！",
+        "score": 13,
+        "reasons": [
+          "同じカテゴリー",
+          "同じメンバー"
+        ]
+      },
+      {
+        "slug": "melon-music-awards-2026-mma-a5ddba3cc6",
+        "title": "Melon Music Awards 2026(MMA)に出演が決定！",
+        "date": "2026.09.21",
+        "label": "An award ceremony",
+        "image": "assets/news/notion/notion-3e2229d219da803b9cb9f0a5ddba3cc6-8cc08e70975e.jpg",
+        "text": "2026年11月14日,15日に開催されるMelon Music Awards 2026(MMA)にRESCENEが出演決定しました！",
+        "score": 10,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      },
+      {
+        "slug": "2026-the-fact-music-awards-tma-2-48edbe72f9",
+        "title": "2026 THE FACT MUSIC AWARDS (TMA)にて2つの賞を受賞！",
+        "date": "2026.09.19",
+        "label": "Award",
+        "image": "assets/news/notion/notion-3e0229d219da809e90ccc748edbe72f9-e125d14d647c.jpg",
+        "text": "2026年9月19日に開催された2026 TMAにて2つの賞を受賞しました！",
+        "score": 10,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      }
+    ],
+    "loco-easy-thinking-tata-minami": [
+      {
+        "slug": "mbc-entertainment-awards-2026-minami-woni",
+        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+        "date": "2026.12.08",
+        "label": "MBC ENTERTAINMENT AWARDS",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+        "score": 8,
+        "reasons": [
+          "同じメンバー"
+        ]
+      },
+      {
+        "slug": "notion-news-61587e9e36",
+        "title": "ミナミが日本地上波ドラマで挿入歌に参加が決定！",
+        "date": "2026.11.16",
+        "label": "OST",
+        "image": "assets/news/notion/notion-41a229d219da8071969af161587e9e36-26a9337c4eae.jpg",
+        "text": "ミナミが日本地上波ドラマで挿入歌に参加が決定しました！",
+        "score": 8,
+        "reasons": [
+          "同じメンバー"
+        ]
+      },
+      {
+        "slug": "pretty-girl-release",
+        "title": "Special Single「Pretty Girl」配信開始",
+        "date": "2026.07.08",
+        "label": "SPECIAL SINGLE",
+        "image": "assets/mv/pretty-girl.jpg",
+        "text": "Special Single「Pretty Girl」の配信がスタートしました。リリース1時間後にMelon TOP100 22位へランクインし、最高4位を記録しました。",
+        "score": 6,
         "reasons": [
           "同じカテゴリー"
         ]
@@ -291,6 +412,19 @@ window.RESCENE_NEWS_EXTRAS = {
     ],
     "notion-news-61587e9e36": [
       {
+        "slug": "mbc-entertainment-awards-2026-minami-woni",
+        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+        "date": "2026.12.08",
+        "label": "MBC ENTERTAINMENT AWARDS",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+        "score": 13,
+        "reasons": [
+          "同じカテゴリー",
+          "同じメンバー"
+        ]
+      },
+      {
         "slug": "with-rak-1ff7016932",
         "title": "｢With｣で初のRAKを達成！",
         "date": "2026.11.05",
@@ -311,19 +445,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
         "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
         "score": 9,
-        "reasons": [
-          "同じカテゴリー",
-          "共通キーワード"
-        ]
-      },
-      {
-        "slug": "love-attack-melon-2026-1-cf541f6166",
-        "title": "LOVE ATTACKがMelon日間チャートで2026年単独最多1位記録を樹立",
-        "date": "2026.09.02",
-        "label": "New Record",
-        "image": "assets/news/notion/notion-3cf229d219da80028238cfcf541f6166-ed7071d3796d.webp",
-        "text": "2026年9月2日、LOVE ATTACKが日間チャート1位総獲得数を46回とし、2026年Melon日間チャート最多獲得記録を更新しました。",
-        "score": 8,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード"
@@ -675,6 +796,18 @@ window.RESCENE_NEWS_EXTRAS = {
     ],
     "rescene-official-light-stick-v2-8a21df0051": [
       {
+        "slug": "mbc-entertainment-awards-2026-minami-woni",
+        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+        "date": "2026.12.08",
+        "label": "MBC ENTERTAINMENT AWARDS",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+        "score": 7,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
+      {
         "slug": "aaa2026-2-964a837265",
         "title": "AAA2026にて2つの賞を受賞！",
         "date": "2026.12.06",
@@ -693,18 +826,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "An award ceremony",
         "image": "assets/news/notion/notion-424229d219da80cdbccbcc41c33f0aa5-1db4b7d7f12e.jpg",
         "text": "2027年1月9日,10日に開催される第41回 Golden disc awardsにRESCENEが出演決定しました！",
-        "score": 7,
-        "reasons": [
-          "同じカテゴリー"
-        ]
-      },
-      {
-        "slug": "with-5-1-20030fbec6",
-        "title": "「With」で5度目の1位を獲得！",
-        "date": "2026.11.22",
-        "label": "11th WIN",
-        "image": "assets/news/notion/notion-420229d219da80848552d120030fbec6-81e2815fe097.jpg",
-        "text": "2026年11月22日放送のSBS「人気歌謡」で、「With」で5度目の1位を獲得しました。",
         "score": 7,
         "reasons": [
           "同じカテゴリー"
@@ -795,6 +916,20 @@ window.RESCENE_NEWS_EXTRAS = {
     ],
     "rescene-4th-mini-album-pulse-a7a231ff6f": [
       {
+        "slug": "2-rescene-5531ce2708",
+        "title": "第2回 RESCENE好きな曲アンケートを実施！",
+        "date": "2026.12.19",
+        "label": "Survey",
+        "image": "assets/news/notion/notion-3ba229d219da80ae92dce17234a5e06b-89da53b66c86.jpg",
+        "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
+        "score": 15,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
+        ]
+      },
+      {
         "slug": "with-5-1-20030fbec6",
         "title": "「With」で5度目の1位を獲得！",
         "date": "2026.11.22",
@@ -814,19 +949,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "10th WIN",
         "image": "assets/news/notion/notion-419229d219da803ab26bca10fc9578be-c9901004ba52.jpg",
         "text": "2026年11月15日放送のSBS「人気歌謡」で、「With」で4度目の1位を獲得しました。",
-        "score": 14,
-        "reasons": [
-          "同じカテゴリー",
-          "同じ作品"
-        ]
-      },
-      {
-        "slug": "with-3-1-7638c26f44",
-        "title": "「With」で3度目の1位を獲得！",
-        "date": "2026.11.14",
-        "label": "9th WIN",
-        "image": "assets/news/notion/notion-418229d219da80abb26dc57638c26f44-402c9f0634cc.jpg",
-        "text": "2026年11月14日放送のMBC「SHOW!音楽中心」で、「With」で3度目の1位を獲得しました。",
         "score": 14,
         "reasons": [
           "同じカテゴリー",
@@ -1217,6 +1339,19 @@ window.RESCENE_NEWS_EXTRAS = {
     ],
     "rescene-7234a5e06b": [
       {
+        "slug": "2-rescene-5531ce2708",
+        "title": "第2回 RESCENE好きな曲アンケートを実施！",
+        "date": "2026.12.19",
+        "label": "Survey",
+        "image": "assets/news/notion/notion-3ba229d219da80ae92dce17234a5e06b-89da53b66c86.jpg",
+        "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
+        "score": 14,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      },
+      {
         "slug": "melon-music-awards-2026-mma-a5ddba3cc6",
         "title": "Melon Music Awards 2026(MMA)に出演が決定！",
         "date": "2026.09.21",
@@ -1235,18 +1370,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "Award",
         "image": "assets/news/notion/notion-3e0229d219da809e90ccc748edbe72f9-e125d14d647c.jpg",
         "text": "2026年9月19日に開催された2026 TMAにて2つの賞を受賞しました！",
-        "score": 7,
-        "reasons": [
-          "同じカテゴリー"
-        ]
-      },
-      {
-        "slug": "spotv-k-pop-awards-ska-2-ddb316c572",
-        "title": "SPOTV K-POP AWARDS(SKA)にて2つの賞を受賞！",
-        "date": "2026.09.06",
-        "label": "Award",
-        "image": "assets/news/notion/notion-3d3229d219da80ada593c1ddb316c572-3af870050127.jpg",
-        "text": "2026年9月6日に開催されたSKAで2つの賞を受賞しました！",
         "score": 7,
         "reasons": [
           "同じカテゴリー"
@@ -2466,6 +2589,36 @@ window.RESCENE_NEWS_EXTRAS = {
       "xText": "【NEWS】 RESCENE JAPAN FANBASE ウェブサイト\n\nhttps://rescene-fb.jp/articles/fanbase-site.html\n\n#RESCENE #리센느 #リセンヌ",
       "lineText": "RESCENE JAPAN FANBASE ウェブサイト\nRESCENE JAPAN FANBASEのウェブサイトが出来ました！",
       "charCount": 106
+    },
+    {
+      "slug": "2-rescene-5531ce2708",
+      "date": "2026.12.19",
+      "title": "第2回 RESCENE好きな曲アンケートを実施！",
+      "url": "https://rescene-fb.jp/articles/2-rescene-5531ce2708.html",
+      "hashtags": "#RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.19】 第2回 RESCENE好きな曲アンケートを実施！\n\nhttps://rescene-fb.jp/articles/2-rescene-5531ce2708.html\n\n#RESCENE #리센느 #リセンヌ",
+      "lineText": "第2回 RESCENE好きな曲アンケートを実施！\nPULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
+      "charCount": 116
+    },
+    {
+      "slug": "mbc-entertainment-awards-2026-minami-woni",
+      "date": "2026.12.08",
+      "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+      "url": "https://rescene-fb.jp/articles/mbc-entertainment-awards-2026-minami-woni.html",
+      "hashtags": "#RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.08】 ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演\n\nhttps://rescene-fb.jp/articles/mbc-entertainment-awards-2026-minami-woni.html\n\n#RESCENE #리센느 #リセンヌ",
+      "lineText": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演\n2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+      "charCount": 153
+    },
+    {
+      "slug": "loco-easy-thinking-tata-minami",
+      "date": "2026.12.08",
+      "title": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売",
+      "url": "https://rescene-fb.jp/articles/loco-easy-thinking-tata-minami.html",
+      "hashtags": "#RESCENE_RELEASE #RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.08】 ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売\n\nhttps://rescene-fb.jp/articles/loco-easy-thinking-tata-minami.html\n\n#RESCENE_RELEASE #RESCENE #리센느 #リセンヌ",
+      "lineText": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売\n2026年12月8日、ラッパーLocoの5枚目のミニアルバム『쉬운생각』が発売されました。先行公開曲「タタ (Feat. 미나미 of RESCENE)」を含む全8曲が収録されています。",
+      "charCount": 162
     },
     {
       "slug": "aaa2026-2-964a837265",

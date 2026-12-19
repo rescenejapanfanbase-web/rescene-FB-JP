@@ -1,152 +1,162 @@
 {
-  "generatedAt": "2026-12-09T06:37:24.102265+00:00",
+  "generatedAt": "2026-12-19T01:51:40.709418+00:00",
   "items": [
     {
-      "date": "2026-12-09",
-      "title": "feat: publish Notion-synced RESCENE awards page",
+      "date": "2026-12-19",
+      "title": "第2回好きな曲アンケート告知を追加し第1回記事を終了表示に更新（手動即時反映）",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "db9820b",
+      "commit": "0811161",
       "files": [
-        "articles/2026-0c5361a8a6.html",
-        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/2026-kwda-2-7f1dbcd366.html",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mama-awards-caaa5f7b37.html",
-        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html",
-        "articles/2026-sbs-f6b8857108.html"
+        "articles/2-rescene-5531ce2708.html",
+        "articles/rescene-7234a5e06b.html",
+        "data/news-data.js",
+        "data/news.json"
       ]
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-19",
+      "title": "第1回アンケート告知を元の文言に戻し終了ページ経由に変更・第2回告知コンパクト化・「新規送信」コメントを掲載除外",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "4443343",
+      "files": [
+        "articles/2-rescene-5531ce2708.html",
+        "articles/rescene-7234a5e06b.html",
+        "data/news-data.js",
+        "data/news.json",
+        "data/survey-results-data.js",
+        "scripts/sync-notion-survey.mjs",
+        "survey-ended.html"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "好きな曲アンケート第2回を結果データに即時反映",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "fbd956a",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "好きな曲アンケート第2回の集計分離（回答日時で振り分け・初期表示・フォームURL）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "f8b85e3",
+      "files": [
+        "data/survey-config.json",
+        "scripts/sync-notion-survey.mjs"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "アンケート集計で回答0件の第2回が消えて初期表示が第1回へ戻る問題を修正",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "ae84d1b",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json",
+        "scripts/sync-notion-survey.mjs"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "アンケートページ文言の汎用化と企画名に回数を付与",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "d625425",
+      "files": [
+        "data/survey-config.json",
+        "data/survey-results-data.js",
+        "data/survey-results.json",
+        "js/survey.js",
+        "survey.html"
+      ]
+    },
+    {
+      "date": "2026-12-19",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "c9b66a3",
+      "commit": "a9031fa",
       "files": [
         "data/external-link-report.json"
       ]
     },
     {
-      "date": "2026-12-08",
-      "title": "feat: publish Notion-synced RESCENE awards page",
+      "date": "2026-12-19",
+      "title": "OGP生成時に日本語フォントが無ければNoto Sans JPを取得して豆腐を防ぐ",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "40f006a",
+      "commit": "6a2daf6",
       "files": [
-        "articles/2026-0c5361a8a6.html",
-        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/2026-kwda-2-7f1dbcd366.html",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mama-awards-caaa5f7b37.html",
-        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html",
-        "articles/2026-sbs-f6b8857108.html"
+        "scripts/generate-seo.py"
       ]
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-19",
+      "title": "OGP生成で日本語フォント無し時はエラーにし、第2回告知のog:imageを専用画像へ差し替え",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "fb50bb3",
+      "files": [
+        "articles/2-rescene-5531ce2708.html",
+        "articles/rescene-7234a5e06b.html",
+        "scripts/generate-seo.py"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "schedule: add Hangout with Yoo Seoul Gayoje part 2 (Dec 19, Minami)",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "b02a65e",
+      "files": [
+        "data/rescene-schedule.ics",
+        "data/schedule-data.js",
+        "data/schedule-manual.json",
+        "data/schedule.json"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "data: reflect U-NEXT streaming info in generated schedule",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "6c81cef",
+      "files": [
+        "data/schedule-data.js",
+        "data/schedule.json"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "data: add U-NEXT streaming info to MBC year-end events",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "892319a",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-18",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "5192d25",
+      "commit": "31ac015",
       "files": [
         "data/external-link-report.json"
       ]
     },
     {
-      "date": "2026-12-08",
-      "title": "chore: critical schedule sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6304d4f",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "articles/2026-0c5361a8a6.html",
-        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/2026-kwda-2-7f1dbcd366.html",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mama-awards-caaa5f7b37.html",
-        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "391ea2a",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/mv-data.js",
-        "data/mv.json",
-        "data/seo-status.json"
-      ]
-    },
-    {
-      "date": "2026-12-08",
+      "date": "2026-12-18",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6f7348a",
+      "commit": "b11a314",
       "files": [
         "data/youtube-channels.json"
       ]
     },
     {
-      "date": "2026-12-07",
-      "title": "feat: publish Notion-synced RESCENE awards page",
+      "date": "2026-12-17",
+      "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "25c6fea",
+      "commit": "d00aed6",
       "files": [
-        "articles/2026-0c5361a8a6.html",
-        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/2026-kwda-2-7f1dbcd366.html",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mama-awards-caaa5f7b37.html",
-        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html",
-        "articles/2026-sbs-f6b8857108.html"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "title": "chore: critical schedule sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "48d99f0",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "articles/2026-0c5361a8a6.html",
-        "articles/2026-k-world-dream-awards-kwda-fec5375c61.html",
-        "articles/2026-kgma-4-76cbf9c655.html",
-        "articles/2026-kwda-2-7f1dbcd366.html",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mama-awards-caaa5f7b37.html",
-        "articles/2026-music-bank-global-festival-in-japan-ff397035fa.html"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "0979685",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "assets/mv/youtube/638f3ttCR20.jpg",
-        "assets/mv/youtube/Gu_4J16N2fY.jpg",
-        "assets/mv/youtube/WNl67k6StWY.jpg",
-        "assets/mv/youtube/WQuoPINWLU8.jpg",
-        "assets/mv/youtube/_zzAi5x0cXc.jpg",
-        "assets/mv/youtube/bnhoSYv7ehY.jpg",
-        "assets/mv/youtube/d64dH8mnw9Q.jpg"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "8d728b4",
-      "files": [
-        "data/youtube-channels.json"
+        "data/external-link-report.json"
       ]
     },
     {
