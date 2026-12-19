@@ -988,17 +988,23 @@
       "checkedAt": "2026-12-18T18:32:32+09:00",
       "rank": 22,
       "sourceRank": 22
+    },
+    {
+      "chartAt": "2026-12-18T00:00:00+09:00",
+      "checkedAt": "2026-12-19T18:10:18+09:00",
+      "rank": 22,
+      "sourceRank": 22
     }
   ],
   "outOfChartHistory": [],
   "summary": {
     "peakRank": 8,
     "firstChartedAt": "2026-07-05T00:00:00+09:00",
-    "lastChartedAt": "2026-12-17T00:00:00+09:00",
-    "chartDays": 153,
+    "lastChartedAt": "2026-12-18T00:00:00+09:00",
+    "chartDays": 154,
     "currentRank": 22,
     "status": "in",
-    "pointCount": 153
+    "pointCount": 154
   },
   "sources": [
     {
@@ -1008,7 +1014,7 @@
       "role": "historical-backfill"
     }
   ],
-  "generatedAt": "2026-12-18T18:32:32+09:00",
+  "generatedAt": "2026-12-19T18:10:18+09:00",
   "backfill": {
     "source": "가이섬",
     "sourceUrl": "https://xn--o39an51b2re.com/chart/genie/daily/trend/ranking/110778923",
