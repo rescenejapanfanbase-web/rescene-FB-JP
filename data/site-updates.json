@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:54:52.413205+00:00",
+  "generatedAt": "2026-12-19T15:27:47.378063+00:00",
   "items": [
     {
       "date": "2026-12-19",
@@ -44,21 +44,6 @@
     },
     {
       "date": "2026-12-19",
-      "title": "第1回アンケート告知を元の文言に戻し終了ページ経由に変更・第2回告知コンパクト化・「新規送信」コメントを掲載除外",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "4443343",
-      "files": [
-        "articles/2-rescene-5531ce2708.html",
-        "articles/rescene-7234a5e06b.html",
-        "data/news-data.js",
-        "data/news.json",
-        "data/survey-results-data.js",
-        "scripts/sync-notion-survey.mjs",
-        "survey-ended.html"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "title": "ディスコグラフィ: ジャケット全体表示＋作品カード2列",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "e14995b",
@@ -95,18 +80,6 @@
     },
     {
       "date": "2026-12-19",
-      "title": "クラウドファンディング告知記事に3周年ビジュアル画像を設定",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "58d8538",
-      "files": [
-        "articles/rescene-3-ff6ccf6554.html",
-        "assets/news/notion/rescene-3-ff6ccf6554-visual.svg",
-        "data/news-data.js",
-        "data/news.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "title": "アンケート集計を手動反映（第2回 137件）",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "594c16d",
@@ -123,6 +96,15 @@
       "files": [
         "data/survey-results-data.js",
         "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "fix: 全体同期にアンケート集計ステップを追加",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "dc09d45",
+      "files": [
+        "scripts/sync-all-content.sh"
       ]
     },
     {
@@ -155,6 +137,15 @@
       "commit": "bc38da6",
       "files": [
         "index.html"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "feat: aggregate survey hourly via Korean chart sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "7f0f517",
+      "files": [
+        "scripts/stamp-korean-chart-run.py"
       ]
     },
     {
@@ -206,7 +197,7 @@
       "date": "2026-12-19",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "c2b2369",
+      "commit": "2982ac0",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -238,42 +229,9 @@
       "date": "2026-12-19",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "07217f4",
+      "commit": "5528b91",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "RESCENE 3周年記念プロジェクトのクラウドファンディング告知を追加し、第2回アンケート集計を手動反映",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "4f93a99",
-      "files": [
-        "articles/rescene-3-ff6ccf6554.html",
-        "data/news-data.js",
-        "data/news.json",
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "OGP生成時に日本語フォントが無ければNoto Sans JPを取得して豆腐を防ぐ",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6a2daf6",
-      "files": [
-        "scripts/generate-seo.py"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "OGP生成で日本語フォント無し時はエラーにし、第2回告知のog:imageを専用画像へ差し替え",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "fb50bb3",
-      "files": [
-        "articles/2-rescene-5531ce2708.html",
-        "articles/rescene-7234a5e06b.html",
-        "scripts/generate-seo.py"
       ]
     },
     {

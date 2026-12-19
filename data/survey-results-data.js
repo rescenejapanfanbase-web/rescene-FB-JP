@@ -1,51 +1,56 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-19T14:24:00.490Z",
+  "generatedAt": "2026-12-19T15:27:46.284Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 172,
-      "totalSelections": 487,
+      "responseCount": 180,
+      "totalSelections": 511,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T14:19:00.000Z",
+      "lastResponseAt": "2026-12-19T15:27:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 71,
-          "respondentRate": 41.3,
-          "selectionShare": 14.6
+          "respondentRate": 39.4,
+          "selectionShare": 13.9
         },
         {
           "name": "WITH",
-          "votes": 48,
-          "respondentRate": 27.9,
-          "selectionShare": 9.9
+          "votes": 52,
+          "respondentRate": 28.9,
+          "selectionShare": 10.2
         },
         {
           "name": "Runaway",
-          "votes": 44,
-          "respondentRate": 25.6,
-          "selectionShare": 9
-        },
-        {
-          "name": "LOVE ATTACK",
-          "votes": 38,
-          "respondentRate": 22.1,
-          "selectionShare": 7.8
+          "votes": 45,
+          "respondentRate": 25,
+          "selectionShare": 8.8
         },
         {
           "name": "Bloom",
-          "votes": 35,
-          "respondentRate": 20.3,
-          "selectionShare": 7.2
+          "votes": 39,
+          "respondentRate": 21.7,
+          "selectionShare": 7.6
+        },
+        {
+          "name": "LOVE ATTACK",
+          "votes": 39,
+          "respondentRate": 21.7,
+          "selectionShare": 7.6
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "どれも好きですけど、あえて選ぶならで",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "Runawayの疾走感と透明感がめちゃくちゃ好き",
           "author": "匿名REMINE",
@@ -138,11 +143,6 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "text": "New submission",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "With.loveattackで沢山売れたから！( ; ; )Pretty girlでカバーして沢山の人に聞いて貰えたから！！RESCENEが頑張ってた！！",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
