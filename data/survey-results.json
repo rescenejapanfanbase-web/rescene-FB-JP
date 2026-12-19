@@ -1,51 +1,56 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T21:12:12.140Z",
+  "generatedAt": "2026-12-19T21:26:01.626Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 220,
-      "totalSelections": 626,
+      "responseCount": 222,
+      "totalSelections": 632,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T20:48:00.000Z",
+      "lastResponseAt": "2026-12-19T21:15:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 84,
-          "respondentRate": 38.2,
-          "selectionShare": 13.4
+          "votes": 86,
+          "respondentRate": 38.7,
+          "selectionShare": 13.6
         },
         {
           "name": "WITH",
           "votes": 67,
-          "respondentRate": 30.5,
-          "selectionShare": 10.7
+          "respondentRate": 30.2,
+          "selectionShare": 10.6
         },
         {
           "name": "Runaway",
           "votes": 58,
-          "respondentRate": 26.4,
-          "selectionShare": 9.3
+          "respondentRate": 26.1,
+          "selectionShare": 9.2
         },
         {
           "name": "LOVE ATTACK",
           "votes": 53,
-          "respondentRate": 24.1,
-          "selectionShare": 8.5
+          "respondentRate": 23.9,
+          "selectionShare": 8.4
         },
         {
           "name": "Bloom",
-          "votes": 45,
-          "respondentRate": 20.5,
-          "selectionShare": 7.2
+          "votes": 46,
+          "respondentRate": 20.7,
+          "selectionShare": 7.3
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "Deja Vuを聴いてRESCENEのファンになったから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "儚い系の曲が大好物だから",
           "author": "匿名REMINE",
@@ -138,11 +143,6 @@
         },
         {
           "text": "RESCENE大好き‼️‼️‼️‼️‼️",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "透明感がありながら程よい浮遊感もあって、綺麗でさわやかな清涼感ある楽曲だなと思ったからです。（Glow Up）クセになる軽めな中毒性と、どこまでも続いていきそうな重厚感あるベースと女の子の感情のようなものが入り混じったような楽曲だと感じるからです。（LOVE ATTACK）繰り返されるDeja Vuという言葉の中毒性と、心地よい水に浮かんでいるような感覚、暗すぎない空間で灯る薄めの炎のように儚い感じが大好きだからです。（Deja Vu））",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
