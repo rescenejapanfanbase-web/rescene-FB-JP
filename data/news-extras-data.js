@@ -1,8 +1,20 @@
 window.RESCENE_NEWS_EXTRAS = {
-  "generatedAt": "2026-12-19T01:51:40.659Z",
-  "sourceNewsGeneratedAt": "2026-12-19T00:34:31.000Z",
+  "generatedAt": "2026-12-19T08:26:42.125Z",
+  "sourceNewsGeneratedAt": "2026-12-19T05:11:38.000Z",
   "related": {
     "fanbase-site": [
+      {
+        "slug": "rescene-3-ff6ccf6554",
+        "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
+        "date": "2026.12.19",
+        "label": "Crowdfunding",
+        "image": "assets/news/notion/rescene-3-ff6ccf6554-visual.svg",
+        "text": "第1目標65,000円で東京・新大久保での広告掲出を目指します🌸 ご支援・拡散での応援をよろしくお願いいたします！",
+        "score": 5,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
       {
         "slug": "2-rescene-5531ce2708",
         "title": "第2回 RESCENE好きな曲アンケートを実施！",
@@ -26,6 +38,32 @@ window.RESCENE_NEWS_EXTRAS = {
         "reasons": [
           "同じカテゴリー"
         ]
+      }
+    ],
+    "rescene-3-ff6ccf6554": [
+      {
+        "slug": "2-rescene-5531ce2708",
+        "title": "第2回 RESCENE好きな曲アンケートを実施！",
+        "date": "2026.12.19",
+        "label": "Survey",
+        "image": "assets/news/notion/notion-3ba229d219da80ae92dce17234a5e06b-89da53b66c86.jpg",
+        "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
+        "score": 7,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
+      {
+        "slug": "mbc-entertainment-awards-2026-minami-woni",
+        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+        "date": "2026.12.08",
+        "label": "MBC ENTERTAINMENT AWARDS",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+        "score": 7,
+        "reasons": [
+          "同じカテゴリー"
+        ]
       },
       {
         "slug": "aaa2026-2-964a837265",
@@ -34,7 +72,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "Award",
         "image": "assets/news/notion/notion-42f229d219da80279e5be1964a837265-7e4e6b589f6f.jpg",
         "text": "2026年12月5,6日に開催されたAAA2026で2つの賞を受賞しました！",
-        "score": 5,
+        "score": 7,
         "reasons": [
           "同じカテゴリー"
         ]
@@ -2589,6 +2627,16 @@ window.RESCENE_NEWS_EXTRAS = {
       "xText": "【NEWS】 RESCENE JAPAN FANBASE ウェブサイト\n\nhttps://rescene-fb.jp/articles/fanbase-site.html\n\n#RESCENE #리센느 #リセンヌ",
       "lineText": "RESCENE JAPAN FANBASE ウェブサイト\nRESCENE JAPAN FANBASEのウェブサイトが出来ました！",
       "charCount": 106
+    },
+    {
+      "slug": "rescene-3-ff6ccf6554",
+      "date": "2026.12.19",
+      "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
+      "url": "https://rescene-fb.jp/articles/rescene-3-ff6ccf6554.html",
+      "hashtags": "#RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.19】 RESCENE 3周年記念プロジェクト クラウドファンディング開始！\n\nhttps://rescene-fb.jp/articles/rescene-3-ff6ccf6554.html\n\n#RESCENE #리센느 #リセンヌ",
+      "lineText": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！\n第1目標65,000円で東京・新大久保での広告掲出を目指します🌸 ご支援・拡散での応援をよろしくお願いいたします！",
+      "charCount": 126
     },
     {
       "slug": "2-rescene-5531ce2708",

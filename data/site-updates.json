@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:51:40.709418+00:00",
+  "generatedAt": "2026-12-19T08:26:42.166287+00:00",
   "items": [
     {
       "date": "2026-12-19",
@@ -9,6 +9,47 @@
       "files": [
         "articles/2-rescene-5531ce2708.html",
         "articles/rescene-7234a5e06b.html",
+        "data/news-data.js",
+        "data/news.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "第2回アンケート集計を手動反映（55件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "1cc86f0",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "第2回アンケート集計を手動反映（45件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "0f1f96c",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "第2回アンケート集計を手動反映（31件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "77f8c93",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "第2回アンケート告知のリンク先をアンケートページへ変更",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "0b97175",
+      "files": [
+        "articles/2-rescene-5531ce2708.html",
         "data/news-data.js",
         "data/news.json"
       ]
@@ -40,12 +81,50 @@
     },
     {
       "date": "2026-12-19",
-      "title": "好きな曲アンケート第2回の集計分離（回答日時で振り分け・初期表示・フォームURL）",
+      "title": "ディスコグラフィ: ジャケット全体表示＋作品カード2列",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "f8b85e3",
+      "commit": "e14995b",
       "files": [
-        "data/survey-config.json",
-        "scripts/sync-notion-survey.mjs"
+        "css/discography.css"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "ディスコグラフィ3作品のApple Music / Spotifyリンクを追加（品質検査エラー解消）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "008bd1d",
+      "files": [
+        "data/discography-data.js",
+        "data/discography-manual.json",
+        "data/discography.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "ディスコグラフィ11作品にジャケット画像を追加（Notion設定済み、即時表示用SVG）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "a8d6a14",
+      "files": [
+        "assets/discography/notion/busy-boy-galantis-remix.svg",
+        "assets/discography/notion/busy-boy.svg",
+        "assets/discography/notion/glow-up-english.svg",
+        "assets/discography/notion/magic-from-hexed-korean-single-version.svg",
+        "assets/discography/notion/pierrot-laughs-at-us.svg",
+        "assets/discography/notion/pinball-japanese.svg",
+        "assets/discography/notion/pretty-girl.svg",
+        "assets/discography/notion/rescene.svg"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "クラウドファンディング告知記事に3周年ビジュアル画像を設定",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "58d8538",
+      "files": [
+        "articles/rescene-3-ff6ccf6554.html",
+        "assets/news/notion/rescene-3-ff6ccf6554-visual.svg",
+        "data/news-data.js",
+        "data/news.json"
       ]
     },
     {
@@ -74,11 +153,49 @@
     },
     {
       "date": "2026-12-19",
+      "title": "fix: ディスコグラフィを1列に戻しジャケット全体表示を維持",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "6810256",
+      "files": [
+        "css/discography.css"
+      ]
+    },
+    {
+      "date": "2026-12-19",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "a9031fa",
+      "commit": "ef8c5f3",
       "files": [
         "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "chore: generate SEO and OGP",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "e37d5ab",
+      "files": [
+        "articles/2-rescene-5531ce2708.html",
+        "articles/fanbase-site.html",
+        "articles/loco-easy-thinking-tata-minami.html",
+        "articles/mbc-entertainment-awards-2026-minami-woni.html",
+        "articles/notion-news-61587e9e36.html",
+        "articles/rescene-4th-mini-album-pulse-a7a231ff6f.html",
+        "articles/rescene-7234a5e06b.html",
+        "articles/rescene-official-light-stick-v2-8a21df0051.html"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "RESCENE 3周年記念プロジェクトのクラウドファンディング告知を追加し、第2回アンケート集計を手動反映",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "4f93a99",
+      "files": [
+        "articles/rescene-3-ff6ccf6554.html",
+        "data/news-data.js",
+        "data/news.json",
+        "data/survey-results-data.js",
+        "data/survey-results.json"
       ]
     },
     {
@@ -103,37 +220,6 @@
     },
     {
       "date": "2026-12-18",
-      "title": "schedule: add Hangout with Yoo Seoul Gayoje part 2 (Dec 19, Minami)",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b02a65e",
-      "files": [
-        "data/rescene-schedule.ics",
-        "data/schedule-data.js",
-        "data/schedule-manual.json",
-        "data/schedule.json"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "title": "data: reflect U-NEXT streaming info in generated schedule",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6c81cef",
-      "files": [
-        "data/schedule-data.js",
-        "data/schedule.json"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "title": "data: add U-NEXT streaming info to MBC year-end events",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "892319a",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-18",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "31ac015",
@@ -148,15 +234,6 @@
       "commit": "b11a314",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "d00aed6",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
