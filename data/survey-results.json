@@ -1,51 +1,66 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T06:39:39.380Z",
+  "generatedAt": "2026-12-19T07:37:42.695Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 45,
-      "totalSelections": 129,
+      "responseCount": 55,
+      "totalSelections": 157,
       "firstResponseAt": "2026-12-19T02:13:08.000Z",
-      "lastResponseAt": "2026-12-19T06:36:42.000Z",
+      "lastResponseAt": "2026-12-19T07:36:41.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 23,
-          "respondentRate": 51.1,
-          "selectionShare": 17.8
+          "votes": 24,
+          "respondentRate": 43.6,
+          "selectionShare": 15.3
         },
         {
           "name": "WITH",
-          "votes": 16,
-          "respondentRate": 35.6,
-          "selectionShare": 12.4
+          "votes": 18,
+          "respondentRate": 32.7,
+          "selectionShare": 11.5
         },
         {
           "name": "Bloom",
-          "votes": 10,
-          "respondentRate": 22.2,
-          "selectionShare": 7.8
+          "votes": 13,
+          "respondentRate": 23.6,
+          "selectionShare": 8.3
         },
         {
-          "name": "Runaway",
-          "votes": 9,
+          "name": "LOVE ATTACK",
+          "votes": 11,
           "respondentRate": 20,
           "selectionShare": 7
         },
         {
-          "name": "LOVE ATTACK",
-          "votes": 8,
-          "respondentRate": 17.8,
-          "selectionShare": 6.2
+          "name": "Runaway",
+          "votes": 11,
+          "respondentRate": 20,
+          "selectionShare": 7
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "全部好きで選べなかったけど、音と歌詞が好きなんです",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "YoYoという伝説の始まりの曲を知らないのは勿体無い！！あまりにも神秘的なサウンド、透き通るようなビジュアル、コンセプトまでどこを取っても良いし、他になかなか無いコンセプトなので最高です。もっと注目されてほしい…",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "リセンヌもともと気になってたんですけど、TMAのrunawayのパフォーマンスが美しすぎて完全に落ちました",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "平成感が良い！",
           "author": "匿名REMINE",
