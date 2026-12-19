@@ -586,8 +586,8 @@ window.RESCENE_DISCOGRAPHY = {
           "video": "https://www.youtube.com/watch?v=ByX8EZq8500"
         }
       ],
-      "appleMusic": "",
-      "spotify": "",
+      "appleMusic": "https://music.apple.com/jp/album/heart-drop-single/1849051299",
+      "spotify": "https://open.spotify.com/intl-ja/album/2y8ewgXeGj2UIO4WBvcimQ",
       "cover": "assets/discography/notion/heart-drop.jpg",
       "order": 9999,
       "published": true,
@@ -619,8 +619,8 @@ window.RESCENE_DISCOGRAPHY = {
           "video": ""
         }
       ],
-      "appleMusic": "",
-      "spotify": "",
+      "appleMusic": "https://music.apple.com/jp/album/dearest-sped-up-version-single/1824603238",
+      "spotify": "https://open.spotify.com/intl-ja/track/45UpeyIguILf23NLNwIEUT",
       "cover": "assets/discography/notion/dearest-sped-up.jpg",
       "order": 9999,
       "published": true
@@ -725,8 +725,8 @@ window.RESCENE_DISCOGRAPHY = {
           "video": "https://www.youtube.com/watch?v=uDYy2UyO1X4"
         }
       ],
-      "appleMusic": "",
-      "spotify": "",
+      "appleMusic": "https://music.apple.com/jp/album/yoyo-single/1732962089",
+      "spotify": "https://open.spotify.com/intl-ja/track/53phXoN9I3xf60c3h2DhIl",
       "cover": "assets/discography/notion/yoyo.jpg",
       "order": 9999,
       "published": true,
