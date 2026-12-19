@@ -156,7 +156,8 @@ for (const page of pages) {
   const permissionField = firstExistingProperty(properties, config.permissionFieldCandidates || ["サイト掲載許可"]);
   if (permissionField && propCheckbox(properties[permissionField])) {
     const comment = firstText(properties, config.commentFieldCandidates || ["テキスト", "自由コメント", "コメント", "感想"]);
-    if (comment) {
+    // コメント未入力で掲載許可だけONの場合に付く「新規送信」はコメントとして掲載しない
+    if (comment && comment.trim() !== "新規送信") {
       const author = firstText(properties, config.authorFieldCandidates || ["ニックネーム", "回答者名"]) || "匿名REMINE";
       campaign.publicComments.push({ text: comment, author, date: responseIso ? responseIso.slice(0, 10) : "", createdAt: responseIso });
     }

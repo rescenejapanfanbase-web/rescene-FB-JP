@@ -1,4 +1,4 @@
-window.RESCENE_SURVEY_RESULTS = {
+window.RESCENE_SURVEY_RESULTS ={
   "version": 1,
   "generatedAt": "2026-12-19T00:36:14.638Z",
   "source": "survey",
