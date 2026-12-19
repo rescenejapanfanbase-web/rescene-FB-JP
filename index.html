@@ -45,6 +45,26 @@
 <meta name="application-name" content="RESCENE FB">
 <script>(()=>{try{const saved=localStorage.getItem('rescene-theme-mode')||localStorage.getItem('rescene-theme')||'system';const mode=['system','light','dark'].includes(saved)?saved:'system';const light=mode==='light'||(mode==='system'&&matchMedia('(prefers-color-scheme: light)').matches);document.documentElement.classList.toggle('light-mode',light);document.documentElement.dataset.theme=light?'light':'dark';document.documentElement.dataset.themePreference=mode;}catch(e){}})();</script>
 <!-- APP-HEAD-END -->
+<style>
+.home-survey-card{position:relative;overflow:hidden}
+.home-survey-card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--member-woni) 0 20%,var(--member-liv) 20% 40%,var(--member-minami) 40% 60%,var(--member-may) 60% 80%,var(--member-zena) 80% 100%)}
+.home-survey-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.home-survey-title{margin:8px 0 4px;font-size:1.25rem}
+.home-survey-sub{margin:0;font-size:.9rem}
+.home-survey-count{text-align:right;flex:none}
+.home-survey-count strong{font-size:1.7rem;line-height:1;display:block}
+.home-survey-count span{color:var(--muted);font-size:.72rem;font-weight:800;letter-spacing:.08em}
+.home-survey-top{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px}
+.home-survey-top li{display:flex;align-items:center;gap:12px;background:var(--soft-bg);border:1px solid var(--border);border-radius:16px;padding:10px 14px}
+.home-survey-rank{font-weight:900;font-size:1.05rem;width:1.4em;text-align:center}
+.home-survey-top li:nth-child(1) .home-survey-rank{color:var(--member-may)}
+.home-survey-top li:nth-child(2) .home-survey-rank{color:#dfe3ea}
+.home-survey-top li:nth-child(3) .home-survey-rank{color:#e0a37e}
+.home-survey-song{font-weight:900;flex:1}
+.home-survey-actions{display:flex;gap:10px;flex-wrap:wrap}
+.home-survey-actions .btn{flex:1;text-align:center}
+.home-survey-note{color:var(--muted);font-size:.82rem;margin:12px 0 0}
+</style>
 </head>
 <body class="page-home">
 <!-- SITE-HEADER-START -->
@@ -103,6 +123,24 @@
   </div>
 </section>
 
+
+<section class="section" aria-labelledby="homeSurveyTitle">
+  <div class="section-head"><div><span class="section-kicker">SURVEY</span><h2 class="section-title" id="homeSurveyTitle">アンケート実施中</h2></div></div>
+  <article class="card home-survey-card">
+    <div class="home-survey-head">
+      <div><span class="badge" id="homeSurveyBadge">第2回</span><h3 class="home-survey-title" id="homeSurveyName">RESCENE好きな曲アンケート</h3><p class="subtle home-survey-sub">全31曲から好きな曲を3曲選んでね🗳️</p></div>
+      <div class="home-survey-count"><strong id="homeSurveyCount">82</strong><span>現在の回答数</span></div>
+    </div>
+    <ol class="home-survey-top" id="homeSurveyTop">
+      <li><span class="home-survey-rank">1</span><span class="home-survey-song">Deja Vu</span></li>
+      <li><span class="home-survey-rank">2</span><span class="home-survey-song">With</span></li>
+      <li><span class="home-survey-rank">3</span><span class="home-survey-song">Runaway</span></li>
+    </ol>
+    <div class="home-survey-actions"><a class="btn btn-primary" href="https://dot-beat-fed.notion.site/3b9229d219da804d9f1ff3577f2c37a5?pvs=105">回答する</a><a class="btn btn-secondary" href="survey.html">結果を見る</a></div>
+    <p class="home-survey-note">期間なし・常時受付中。結果は1時間ごとに更新されます。</p>
+  </article>
+</section>
+
 <section class="section">
   <div class="section-head" data-home-section-heading="quick-heading"><div><span class="section-kicker">QUICK ACCESS</span><h2 class="section-title">まず見るページ</h2></div><a class="section-link" href="news.html">ニュース一覧へ →</a></div>
   <div class="grid-4 quick-grid" data-home-quick>
@@ -110,6 +148,7 @@
     <a class="card card-link quick-card" href="schedule.html"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V2zm12 8H5v10h14V10zM5 6v2h14V6H5z"/></svg></span><h3>スケジュール</h3><p>出演・イベント・誕生日</p></a>
     <a class="card card-link quick-card" href="streaming.html"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 6 7 4-7 4V8z"/></svg></span><h3>ストリーミング</h3><p>音源・MV再生ガイド</p></a>
     <a class="card card-link quick-card" href="voting.html"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.2 15.4-3.6-3.6 1.4-1.4 2.2 2.2 5.8-5.8 1.4 1.4-7.2 7.2zM4 20a2 2 0 0 1-2-2V6h4V2h12v4h4v12a2 2 0 0 1-2 2H4zm4-14h8V4H8v2zm-4 2v10h16V8h-2v2H6V8H4z"/></svg></span><h3>投票ガイド</h3><p>音楽番組を応援する方法</p></a>
+    <a class="card card-link quick-card" href="survey.html"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h3v10H4zm6.5 0V4h3v16h-3zM17 20v-7h3v7h-3z"/></svg></span><h3>アンケート</h3><p>好きな曲を投票・結果を見る</p></a>
   </div>
 </section>
 
@@ -154,4 +193,22 @@
 <script src="data/members-data.js"></script>
 <script src="js/members.js"></script>
 <script src="js/image-optimizer.js"></script>
+<script>
+(()=>{const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fixName=n=>String(n||'')==='WITH'?'With':String(n||'');
+// クイックアクセスはNotion由来データで再描画されるため、アンケートタイルが無ければ足す
+const quick=document.querySelector('[data-home-quick]');
+if(quick&&!quick.querySelector('a[href="survey.html"]')){const a=document.createElement('a');a.className='card card-link quick-card';a.href='survey.html';a.innerHTML='<span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h3v10H4zm6.5 0V4h3v16h-3zM17 20v-7h3v7h-3z"/></svg></span><h3>アンケート</h3><p>好きな曲を投票・結果を見る</p>';quick.appendChild(a);}
+fetch('data/survey-results.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(data=>{
+const campaigns=Array.isArray(data.campaigns)?data.campaigns:[];
+const campaign=campaigns.find(c=>c.name===data.activeCampaign)||campaigns[0];
+if(!campaign)return;
+const m=String(campaign.name||'').match(/^(第\d+回)\s*(.*)$/);
+if(m){document.getElementById('homeSurveyBadge').textContent=m[1];document.getElementById('homeSurveyName').textContent=m[2];}
+else if(campaign.name){document.getElementById('homeSurveyName').textContent=campaign.name;}
+if(Number.isFinite(campaign.responseCount))document.getElementById('homeSurveyCount').textContent=campaign.responseCount;
+const top=(Array.isArray(campaign.ranking)?campaign.ranking:[]).slice(0,3);
+if(top.length)document.getElementById('homeSurveyTop').innerHTML=top.map((item,i)=>'<li><span class="home-survey-rank">'+(i+1)+'</span><span class="home-survey-song">'+esc(fixName(item.name))+'</span></li>').join('');
+}).catch(()=>{});})();
+</script>
 </body></html>
