@@ -1,51 +1,61 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-19T14:03:02.107Z",
+  "generatedAt": "2026-12-19T14:24:00.490Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 166,
-      "totalSelections": 469,
+      "responseCount": 172,
+      "totalSelections": 487,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T13:58:00.000Z",
+      "lastResponseAt": "2026-12-19T14:19:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 70,
-          "respondentRate": 42.2,
-          "selectionShare": 14.9
+          "votes": 71,
+          "respondentRate": 41.3,
+          "selectionShare": 14.6
         },
         {
           "name": "WITH",
-          "votes": 47,
-          "respondentRate": 28.3,
-          "selectionShare": 10
+          "votes": 48,
+          "respondentRate": 27.9,
+          "selectionShare": 9.9
         },
         {
           "name": "Runaway",
-          "votes": 43,
-          "respondentRate": 25.9,
-          "selectionShare": 9.2
+          "votes": 44,
+          "respondentRate": 25.6,
+          "selectionShare": 9
         },
         {
           "name": "LOVE ATTACK",
           "votes": 38,
-          "respondentRate": 22.9,
-          "selectionShare": 8.1
+          "respondentRate": 22.1,
+          "selectionShare": 7.8
         },
         {
-          "name": "Pinball",
-          "votes": 34,
-          "respondentRate": 20.5,
+          "name": "Bloom",
+          "votes": 35,
+          "respondentRate": 20.3,
           "selectionShare": 7.2
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "Runawayの疾走感と透明感がめちゃくちゃ好き",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "Higherは本当にかっこよすぎて大好き<3",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "コンセプトが好き",
           "author": "匿名REMINE",
@@ -133,16 +143,6 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "text": "With.loveattackで沢山売れたから！( ; ; )Pretty girlでカバーして沢山の人に聞いて貰えたから！！RESCENEが頑張ってた！！",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "ミューバンでリセンヌ推しになりました！メジャー曲しかまだ知らないけど、グローバルファンサイトも加入したから単コンも行きたい！",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "RESCENEって感じがするから",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
