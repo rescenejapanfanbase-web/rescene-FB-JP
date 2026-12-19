@@ -1,51 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T16:57:24.802Z",
+  "generatedAt": "2026-12-19T17:42:54.188Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 194,
-      "totalSelections": 550,
+      "responseCount": 208,
+      "totalSelections": 590,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T16:55:00.000Z",
+      "lastResponseAt": "2026-12-19T17:30:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 74,
-          "respondentRate": 38.1,
-          "selectionShare": 13.5
+          "votes": 78,
+          "respondentRate": 37.5,
+          "selectionShare": 13.2
         },
         {
           "name": "WITH",
-          "votes": 53,
-          "respondentRate": 27.3,
-          "selectionShare": 9.6
+          "votes": 58,
+          "respondentRate": 27.9,
+          "selectionShare": 9.8
         },
         {
           "name": "Runaway",
-          "votes": 49,
-          "respondentRate": 25.3,
-          "selectionShare": 8.9
+          "votes": 54,
+          "respondentRate": 26,
+          "selectionShare": 9.2
+        },
+        {
+          "name": "LOVE ATTACK",
+          "votes": 48,
+          "respondentRate": 23.1,
+          "selectionShare": 8.1
         },
         {
           "name": "Bloom",
           "votes": 45,
-          "respondentRate": 23.2,
-          "selectionShare": 8.2
-        },
-        {
-          "name": "LOVE ATTACK",
-          "votes": 41,
-          "respondentRate": 21.1,
-          "selectionShare": 7.5
+          "respondentRate": 21.6,
+          "selectionShare": 7.6
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "withは今まで歩いてきた道をリマインと一緒に通ってるみたいで大好きな曲",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "神曲",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "いつものRESCENEとはひと味違うlucky youが大好きです💕",
           "author": "匿名REMINE",
@@ -133,16 +143,6 @@
         },
         {
           "text": "南美のビジュがﾉﾑﾁｮｱ",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "ミナミペンです！Deja vuの学生ぽい雰囲気が今の自分にピッタリだなって",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "MVPは神",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
