@@ -1,51 +1,81 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T10:38:38.122Z",
+  "generatedAt": "2026-12-19T11:48:31.586Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 108,
-      "totalSelections": 306,
+      "responseCount": 137,
+      "totalSelections": 384,
       "firstResponseAt": "2026-12-19T02:13:08.000Z",
-      "lastResponseAt": "2026-12-19T10:36:12.000Z",
+      "lastResponseAt": "2026-12-19T11:38:23.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 46,
-          "respondentRate": 42.6,
-          "selectionShare": 15
+          "votes": 58,
+          "respondentRate": 42.3,
+          "selectionShare": 15.1
         },
         {
           "name": "WITH",
-          "votes": 35,
-          "respondentRate": 32.4,
-          "selectionShare": 11.4
+          "votes": 38,
+          "respondentRate": 27.7,
+          "selectionShare": 9.9
         },
         {
           "name": "Runaway",
-          "votes": 26,
-          "respondentRate": 24.1,
-          "selectionShare": 8.5
+          "votes": 34,
+          "respondentRate": 24.8,
+          "selectionShare": 8.9
         },
         {
           "name": "Pinball",
-          "votes": 21,
-          "respondentRate": 19.4,
-          "selectionShare": 6.9
+          "votes": 30,
+          "respondentRate": 21.9,
+          "selectionShare": 7.8
         },
         {
-          "name": "Bloom",
-          "votes": 18,
-          "respondentRate": 16.7,
-          "selectionShare": 5.9
+          "name": "LOVE ATTACK",
+          "votes": 26,
+          "respondentRate": 19,
+          "selectionShare": 6.8
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "透明感がありながら程よい浮遊感もあって、綺麗でさわやかな清涼感ある楽曲だなと思ったからです。（Glow Up）クセになる軽めな中毒性と、どこまでも続いていきそうな重厚感あるベースと女の子の感情のようなものが入り混じったような楽曲だと感じるからです。（LOVE ATTACK）繰り返されるDeja Vuという言葉の中毒性と、心地よい水に浮かんでいるような感覚、暗すぎない空間で灯る薄めの炎のように儚い感じが大好きだからです。（Deja Vu））",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENEと言えばこの曲だから！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "in my lotionは“温度が変わった季節の合間鼻先に触れた懐かしさ”とか詩的な歌詞が良い。冷たい無機質だけど懐かしさみたいなものを感じるから好きです。bloomは最後の方のメイパート｢他の誰かと比べないで大丈夫｣みたいな歌詞がメイの声と相まって良すぎるしmvが、衣装がとにかく好みだから。runawayは個人的なイメージだけどresceneメンバーは寄宿学校の生徒っぽいなと思っていたのでmvが凄く好みでした。デジタルシングルなのが惜しいほど！withとのリミックスもめちゃくちゃ良かったです。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "南美のビジュがﾉﾑﾁｮｱ",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "ミナミペンです！Deja vuの学生ぽい雰囲気が今の自分にピッタリだなって",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "MVPは神",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "bloomが1番好き！派手な曲では無いけど、心が落ち着く個人的にk-pop史上一番の名曲！",
           "author": "匿名REMINE",
@@ -113,36 +143,6 @@
         },
         {
           "text": "MVP大好きです",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "全部好きで選べなかったけど、音と歌詞が好きなんです",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "YoYoという伝説の始まりの曲を知らないのは勿体無い！！あまりにも神秘的なサウンド、透き通るようなビジュアル、コンセプトまでどこを取っても良いし、他になかなか無いコンセプトなので最高です。もっと注目されてほしい…",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "リセンヌもともと気になってたんですけど、TMAのrunawayのパフォーマンスが美しすぎて完全に落ちました",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "平成感が良い！",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "もはや私の人生曲",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "UhUhは曲はもちろんコレオも最高な至高の作品です",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
