@@ -1,46 +1,46 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T21:26:01.626Z",
+  "generatedAt": "2026-12-19T22:00:22.727Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 222,
-      "totalSelections": 632,
+      "responseCount": 223,
+      "totalSelections": 635,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T21:15:00.000Z",
+      "lastResponseAt": "2026-12-19T21:46:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 86,
-          "respondentRate": 38.7,
-          "selectionShare": 13.6
+          "votes": 87,
+          "respondentRate": 39,
+          "selectionShare": 13.7
         },
         {
           "name": "WITH",
           "votes": 67,
-          "respondentRate": 30.2,
+          "respondentRate": 30,
           "selectionShare": 10.6
         },
         {
           "name": "Runaway",
           "votes": 58,
-          "respondentRate": 26.1,
-          "selectionShare": 9.2
+          "respondentRate": 26,
+          "selectionShare": 9.1
         },
         {
           "name": "LOVE ATTACK",
           "votes": 53,
-          "respondentRate": 23.9,
-          "selectionShare": 8.4
+          "respondentRate": 23.8,
+          "selectionShare": 8.3
         },
         {
           "name": "Bloom",
           "votes": 46,
-          "respondentRate": 20.7,
-          "selectionShare": 7.3
+          "respondentRate": 20.6,
+          "selectionShare": 7.2
         }
       ],
       "ratings": [],
