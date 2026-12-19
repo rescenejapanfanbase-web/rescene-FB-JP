@@ -19,12 +19,12 @@ window.RESCENE_NEWS = [
     "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
     "text": "第1目標65,000円で東京・新大久保での広告掲出を目指します🌸 ご支援・拡散での応援をよろしくお願いいたします！",
     "body": "🌸 RESCENE 3周年記念プロジェクト 🌸\nクラウドファンディングがスタートしました！\n今回のプロジェクトでは、皆さんからの応援に合わせて、段階的に目標を設定していきます！💐\n🥇 第1目標：65,000円\n📍 東京・新大久保での広告掲出を目指します！\nまずは東京での広告実現に向けて、一歩ずつ進んでいきましょう✨\n第1目標を達成すると、次のステージが解放されます！\n皆さんと一緒に、RESCENEへの「おめでとう」と「ありがとう」を形にしていけたら嬉しいです🌸\nご支援・拡散での応援をよろしくお願いいたします！",
-    "image": "assets/news/notion/rescene-3-ff6ccf6554-visual.svg",
+    "image": "assets/news/notion/notion-43b229d219da812d9d21e8ff6ccf6554-4750eedde109.jpg",
     "sourceLink": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
     "sourceLabel": "クラウドファンディングはこちら",
     "translations": {},
     "notionPageId": "43b229d2-19da-812d-9d21-e8ff6ccf6554",
-    "notionUrl": "https://app.notion.com/p/43b229d219da812d9d21e8ff6ccf6554"
+    "notionUrl": "https://app.notion.com/p/RESCENE-3-43b229d219da812d9d21e8ff6ccf6554"
   },
   {
     "slug": "2-rescene-5531ce2708",
@@ -35,11 +35,12 @@ window.RESCENE_NEWS = [
     "title": "第2回 RESCENE好きな曲アンケートを実施！",
     "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
     "body": "REMINEの皆さん！RESCENEの楽曲の中で好きな曲を教えてください🙌\n今回は『PULSE』の5曲とOST「Magic」を追加し、全31曲から3曲選べます🗳️\n結果は右上の三本線を押して「リンク」から「アンケート」で閲覧できます。",
-    "image": "assets/news/notion/notion-3ba229d219da80ae92dce17234a5e06b-89da53b66c86.jpg",
-    "sourceLink": "https://rescene-fb.jp/survey.html", "sourceLabel": "アンケートページを見る",
+    "image": "assets/news/notion/notion-43a229d219da81aca136c65531ce2708-89da53b66c86.jpg",
+    "sourceLink": "https://rescene-fb.jp/survey.html",
+    "sourceLabel": "アンケートページを見る",
     "translations": {},
     "notionPageId": "43a229d2-19da-81ac-a136-c65531ce2708",
-    "notionUrl": "https://app.notion.com/p/43a229d219da81aca136c65531ce2708"
+    "notionUrl": "https://app.notion.com/p/2-RESCENE-43a229d219da81aca136c65531ce2708"
   },
   {
     "slug": "mbc-entertainment-awards-2026-minami-woni",
@@ -695,22 +696,6 @@ window.RESCENE_NEWS = [
     "translations": {},
     "notionPageId": "3ae229d2-19da-8052-83b1-d5fec5375c61",
     "notionUrl": "https://app.notion.com/p/2026-K-WORLD-DREAM-AWARDS-KWDA-3ae229d219da805283b1d5fec5375c61"
-  },
-  {
-    "slug": "pretty-girl-1-bc9d88fde7",
-    "date": "2026.07.14",
-    "category": "notice",
-    "categoryName": "記録",
-    "label": "1st WIN",
-    "title": "「Pretty Girl」で音楽番組初の1位を獲得！",
-    "text": "2026年7月14日放送のSBS Life「THE SHOW」で、\nグループ初の音楽番組1位を獲得しました。",
-    "body": "2026年7月14日放送のSBS Life「THE SHOW」で、\n「Pretty Girl」でグループ初となる\n音楽番組1位を獲得しました。\n最終スコアは10,000点のフルスコアとなりました。",
-    "image": "news/the-show-first-win.jpeg",
-    "sourceLink": "https://www.youtube.com/watch?v=lzYGfa9XTYI",
-    "sourceLabel": "THE K-POP公式動画を見る",
-    "translations": {},
-    "notionPageId": "3a2229d2-19da-806e-a09b-c4bc9d88fde7",
-    "notionUrl": "https://app.notion.com/p/Pretty-Girl-1-3a2229d219da806ea09bc4bc9d88fde7"
   },
   {
     "slug": "pretty-girl-first-music-show-win",

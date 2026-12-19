@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:07:45.271Z",
+  "generatedAt": "2026-12-19T09:58:49.207Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -581,6 +581,19 @@
       "notionUrl": "https://app.notion.com/p/AAA-2026-AAA-ICONIC-ARTIST-42d229d219da80d681eeede2d7c4d71c"
     },
     {
+      "title": "2026 MAMA AWARDS — Fans' Choice Top 10（女性部門）",
+      "date": "2026-11-20",
+      "year": 2026,
+      "ceremony": "2026 MAMA AWARDS",
+      "category": "Fans' Choice Top 10（女性部門）",
+      "recipient": "RESCENE",
+      "status": "nominated",
+      "description": "Fans' Choice女性部門のTop 10候補にノミネート。",
+      "officialUrl": "",
+      "image": "",
+      "order": 9999
+    },
+    {
       "title": "2026 MAMA AWARDS — BEST OF NEXT",
       "date": "2026-11-20",
       "year": 2026,
@@ -594,19 +607,6 @@
       "order": 9999,
       "notionPageId": "423229d2-19da-800b-8a70-f3776a619c65",
       "notionUrl": "https://app.notion.com/p/2026-MAMA-AWARDS-BEST-OF-NEXT-423229d219da800b8a70f3776a619c65"
-    },
-    {
-      "title": "2026 MAMA AWARDS — Fans' Choice Top 10（女性部門）",
-      "date": "2026-11-20",
-      "year": 2026,
-      "ceremony": "2026 MAMA AWARDS",
-      "category": "Fans' Choice Top 10（女性部門）",
-      "recipient": "RESCENE",
-      "status": "nominated",
-      "description": "Fans' Choice女性部門のTop 10候補にノミネート。",
-      "officialUrl": "",
-      "image": "",
-      "order": 9999
     },
     {
       "title": "2026 Melon Music Awards — Global TOP10",

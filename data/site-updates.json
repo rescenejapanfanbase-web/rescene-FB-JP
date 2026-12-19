@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:26:42.166287+00:00",
+  "generatedAt": "2026-12-19T09:59:06.318393+00:00",
   "items": [
     {
       "date": "2026-12-19",
@@ -71,16 +71,6 @@
     },
     {
       "date": "2026-12-19",
-      "title": "好きな曲アンケート第2回を結果データに即時反映",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "fbd956a",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "title": "ディスコグラフィ: ジャケット全体表示＋作品カード2列",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "e14995b",
@@ -140,24 +130,45 @@
     },
     {
       "date": "2026-12-19",
-      "title": "アンケートページ文言の汎用化と企画名に回数を付与",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "d625425",
-      "files": [
-        "data/survey-config.json",
-        "data/survey-results-data.js",
-        "data/survey-results.json",
-        "js/survey.js",
-        "survey.html"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "title": "fix: ディスコグラフィを1列に戻しジャケット全体表示を維持",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "6810256",
       "files": [
         "css/discography.css"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "feat: ミナミ「날 위한 이별」をディスコグラフィへ追加（Spotify未掲載のためApple Musicのみ）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "b58b3d3",
+      "files": [
+        "assets/discography/notion/farewall-for-myself.svg",
+        "data/discography-data.js",
+        "data/discography-manual.json",
+        "data/discography.json",
+        "scripts/sync-notion-discography.mjs",
+        "scripts/validate-site.py"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "chore: アンケート集計を手動反映（第2回82件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "d717f6a",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "chore: アンケート集計を手動反映（第2回72件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "e35db75",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
       ]
     },
     {
@@ -173,16 +184,16 @@
       "date": "2026-12-19",
       "title": "chore: generate SEO and OGP",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "e37d5ab",
+      "commit": "fc51839",
       "files": [
-        "articles/2-rescene-5531ce2708.html",
         "articles/fanbase-site.html",
-        "articles/loco-easy-thinking-tata-minami.html",
-        "articles/mbc-entertainment-awards-2026-minami-woni.html",
-        "articles/notion-news-61587e9e36.html",
-        "articles/rescene-4th-mini-album-pulse-a7a231ff6f.html",
-        "articles/rescene-7234a5e06b.html",
-        "articles/rescene-official-light-stick-v2-8a21df0051.html"
+        "articles/rescene-3-ff6ccf6554.html",
+        "assets/ogp/404.jpg",
+        "assets/ogp/about.jpg",
+        "assets/ogp/analytics.jpg",
+        "assets/ogp/article.jpg",
+        "assets/ogp/awards.jpg",
+        "assets/ogp/chants.jpg"
       ]
     },
     {
@@ -225,15 +236,6 @@
       "commit": "31ac015",
       "files": [
         "data/external-link-report.json"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b11a314",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {

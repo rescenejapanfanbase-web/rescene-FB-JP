@@ -1,10 +1,32 @@
 {
-  "generatedAt": "2026-12-08T13:05:46.527Z",
+  "generatedAt": "2026-12-19T09:58:18.011Z",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
-  "queriedPages": 40,
-  "notionNews": 40,
-  "notionImages": 39,
+  "queriedPages": 41,
+  "notionNews": 41,
+  "notionImages": 41,
   "rows": [
+    {
+      "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
+      "pageId": "43b229d2-19da-812d-9d21-e8ff6ccf6554",
+      "lastEditedTime": "2026-12-19T05:11:00.000Z",
+      "imageStatus": "notion-file",
+      "imageProperty": "画像",
+      "imageFilename": "rescene-3rd-anniversary-project.jpg",
+      "imagePath": "assets/news/notion/notion-43b229d219da812d9d21e8ff6ccf6554-4750eedde109.jpg",
+      "imageBytes": 270201,
+      "imageContentType": "image/jpeg"
+    },
+    {
+      "title": "第2回 RESCENE好きな曲アンケートを実施！",
+      "pageId": "43a229d2-19da-81ac-a136-c65531ce2708",
+      "lastEditedTime": "2026-12-19T08:16:00.000Z",
+      "imageStatus": "notion-file",
+      "imageProperty": "画像",
+      "imageFilename": "IMG_9775.jpeg",
+      "imagePath": "assets/news/notion/notion-43a229d219da81aca136c65531ce2708-89da53b66c86.jpg",
+      "imageBytes": 839550,
+      "imageContentType": "image/jpeg"
+    },
     {
       "title": "AAA2026にて2つの賞を受賞！",
       "pageId": "42f229d2-19da-8027-9e5b-e1964a837265",
@@ -305,7 +327,7 @@
     {
       "title": "RESCENE好きな曲アンケートを実施！",
       "pageId": "3ba229d2-19da-80ae-92dc-e17234a5e06b",
-      "lastEditedTime": "2026-08-15T12:46:00.000Z",
+      "lastEditedTime": "2026-12-19T00:42:00.000Z",
       "imageStatus": "notion-file",
       "imageProperty": "画像",
       "imageFilename": "IMG_9775.jpeg",
@@ -433,17 +455,6 @@
       "imagePath": "assets/news/notion/notion-3ae229d219da805283b1d5fec5375c61-e3dc347adb43.jpg",
       "imageBytes": 247972,
       "imageContentType": "image/jpeg"
-    },
-    {
-      "title": "「Pretty Girl」で音楽番組初の1位を獲得！",
-      "pageId": "3a2229d2-19da-806e-a09b-c4bc9d88fde7",
-      "lastEditedTime": "2026-11-10T10:42:00.000Z",
-      "imageStatus": "local-path",
-      "imageProperty": "",
-      "imageFilename": "",
-      "imagePath": "news/the-show-first-win.jpeg",
-      "imageBytes": 0,
-      "imageContentType": ""
     }
   ]
 }
