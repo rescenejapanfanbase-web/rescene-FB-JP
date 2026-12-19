@@ -1,51 +1,81 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T07:37:42.695Z",
+  "generatedAt": "2026-12-19T09:14:19.755Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 55,
-      "totalSelections": 157,
+      "responseCount": 72,
+      "totalSelections": 206,
       "firstResponseAt": "2026-12-19T02:13:08.000Z",
-      "lastResponseAt": "2026-12-19T07:36:41.000Z",
+      "lastResponseAt": "2026-12-19T09:10:36.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 24,
-          "respondentRate": 43.6,
-          "selectionShare": 15.3
+          "votes": 31,
+          "respondentRate": 43.1,
+          "selectionShare": 15
         },
         {
           "name": "WITH",
-          "votes": 18,
-          "respondentRate": 32.7,
-          "selectionShare": 11.5
+          "votes": 23,
+          "respondentRate": 31.9,
+          "selectionShare": 11.2
         },
         {
-          "name": "Bloom",
-          "votes": 13,
+          "name": "Runaway",
+          "votes": 17,
           "respondentRate": 23.6,
           "selectionShare": 8.3
         },
         {
-          "name": "LOVE ATTACK",
-          "votes": 11,
-          "respondentRate": 20,
-          "selectionShare": 7
+          "name": "Bloom",
+          "votes": 14,
+          "respondentRate": 19.4,
+          "selectionShare": 6.8
         },
         {
-          "name": "Runaway",
-          "votes": 11,
-          "respondentRate": 20,
-          "selectionShare": 7
+          "name": "Pinball",
+          "votes": 13,
+          "respondentRate": 18.1,
+          "selectionShare": 6.3
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "UhUhのクールな感じ、それとは反対に可愛らしさのあるDeja Vu、LIVちゃん推しになったGlow Upの3曲を選びました",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "やっぱりDeja Vu",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "この三曲でリセンヌを知ったから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "儚さがあってリズムに乗れる曲(聞いてていい匂いがする)",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "チャート逆走し始めた頃、ラジオで流れたGoing onでハマったから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "MVP大好きです",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "全部好きで選べなかったけど、音と歌詞が好きなんです",
           "author": "匿名REMINE",
@@ -58,6 +88,16 @@
         },
         {
           "text": "リセンヌもともと気になってたんですけど、TMAのrunawayのパフォーマンスが美しすぎて完全に落ちました",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "New submission",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "New submission",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
@@ -103,16 +143,6 @@
         },
         {
           "text": "RESCENE の世界観を体現する代表曲TOP3だから。",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "RESCENEを好きになった曲なので！デビュー前の苦労を載せたYouTube観てからこの曲を聴くと泣けてきます!もっともっと大物アティーストになる予感がします！応援しています！2月のソウルコン行ってきます😆🎵",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "yoyoとuhuhは特に素晴らしい",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
