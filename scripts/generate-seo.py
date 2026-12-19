@@ -11,6 +11,7 @@ import textwrap
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import quote, urlparse
+from urllib.request import urlretrieve
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
@@ -306,10 +307,27 @@ def font_path(bold: bool = False) -> str:
     for path in choices:
         if Path(path).exists():
             return path
-    raise SystemExit(
-        "Japanese font (Noto Sans CJK) not found; install fonts-noto-cjk "
-        "or set SEO_FONT_BOLD/SEO_FONT_REGULAR. Refusing to generate OGP images with tofu glyphs."
-    )
+    # Some workflows run this script without fonts-noto-cjk installed, which
+    # used to fall back to DejaVu and render Japanese as tofu (□). Download
+    # Noto Sans JP (OFL) instead so OGP text always renders correctly.
+    cache = Path(os.environ.get("SEO_FONT_CACHE", "/tmp/rescene-ogp-fonts"))
+    cache.mkdir(parents=True, exist_ok=True)
+    font_file = cache / "NotoSansJP-wght.ttf"
+    if not font_file.exists():
+        urlretrieve(
+            "https://github.com/google/fonts/raw/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf",
+            font_file,
+        )
+    return str(font_file)
+
+
+def load_font(bold: bool, size: int) -> ImageFont.FreeTypeFont:
+    font = ImageFont.truetype(font_path(bold), size)
+    try:
+        font.set_variation_by_axes([700 if bold else 400])
+    except Exception:
+        pass
+    return font
 
 
 def fit_crop(image: Image.Image, size=(1200, 630)) -> Image.Image:
@@ -363,11 +381,11 @@ def create_ogp(source: Path, output: Path, title: str, label: str, base_image: I
     image = Image.alpha_composite(base.convert("RGBA"), overlay)
     draw = ImageDraw.Draw(image)
 
-    label_font = ImageFont.truetype(font_path(True), 24)
-    site_font = ImageFont.truetype(font_path(True), 30)
+    label_font = load_font(True, 24)
+    site_font = load_font(True, 30)
     title_size = 68 if len(title) <= 30 else 58 if len(title) <= 48 else 50
-    title_font = ImageFont.truetype(font_path(True), title_size)
-    small_font = ImageFont.truetype(font_path(False), 24)
+    title_font = load_font(True, title_size)
+    small_font = load_font(False, 24)
 
     draw.text((235, 86), label[:22], font=label_font, fill="white", anchor="mm")
     draw.text((70, 150), SITE_NAME, font=site_font, fill=(255, 226, 240, 255))
