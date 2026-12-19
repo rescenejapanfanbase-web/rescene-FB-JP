@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T05:12:44Z",
-  "startedAt": "2026-12-19T05:12:39Z",
-  "elapsedSeconds": 5.74,
+  "generatedAt": "2026-12-19T08:17:39Z",
+  "startedAt": "2026-12-19T08:17:33Z",
+  "elapsedSeconds": 5.75,
   "summary": {
     "checked": 118,
-    "ok": 111,
-    "warning": 7,
+    "ok": 110,
+    "warning": 8,
     "broken": 0,
     "hosts": 29
   },
@@ -30,6 +30,14 @@
     {
       "key": "facebook",
       "label": "Facebook",
+      "checked": 1,
+      "ok": 0,
+      "warning": 1,
+      "broken": 0
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
       "checked": 1,
       "ok": 0,
       "warning": 1,
@@ -64,14 +72,6 @@
       "label": "Google Play",
       "checked": 8,
       "ok": 8,
-      "warning": 0,
-      "broken": 0
-    },
-    {
-      "key": "instagram",
-      "label": "Instagram",
-      "checked": 1,
-      "ok": 1,
       "warning": 0,
       "broken": 0
     },
@@ -138,7 +138,7 @@
       "sources": [
         {
           "file": "articles/rescene-3-ff6ccf6554.html",
-          "line": 61,
+          "line": 63,
           "label": "クラウドファンディングはこちら ↗"
         },
         {
@@ -163,6 +163,29 @@
           "file": "data/official-links.json",
           "line": 96,
           "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "url": "https://www.instagram.com/rescene_official/",
+      "normalizedUrl": "https://www.instagram.com/rescene_official",
+      "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frescene_official&is_from_rle",
+      "service": "Instagram",
+      "serviceKey": "instagram",
+      "status": "warning",
+      "httpStatus": 429,
+      "message": "HTTP 429（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 54,
+          "label": "Instagram"
+        },
+        {
+          "file": "index.html",
+          "line": 142,
+          "label": "Instagram"
         }
       ]
     },
@@ -664,16 +687,6 @@
       "method": "http-get",
       "sources": [
         {
-          "file": "articles/2-rescene-5531ce2708.html",
-          "line": 63,
-          "label": "アンケートに回答する ↗"
-        },
-        {
-          "file": "data/news.json",
-          "line": 44,
-          "label": "第2回 RESCENE好きな曲アンケートを実施！"
-        },
-        {
           "file": "survey-ended.html",
           "line": 59,
           "label": "第2回アンケートに回答する ↗"
@@ -1041,29 +1054,6 @@
           "file": "voting.html",
           "line": 166,
           "label": "Google Play ↗"
-        }
-      ]
-    },
-    {
-      "url": "https://www.instagram.com/rescene_official/",
-      "normalizedUrl": "https://www.instagram.com/rescene_official",
-      "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frescene_official&is_from_rle",
-      "service": "Instagram",
-      "serviceKey": "instagram",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 54,
-          "label": "Instagram"
-        },
-        {
-          "file": "index.html",
-          "line": 142,
-          "label": "Instagram"
         }
       ]
     },
@@ -1479,7 +1469,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797657163495&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797668258519&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
