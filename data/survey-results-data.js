@@ -1,51 +1,56 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-19T17:42:54.188Z",
+  "generatedAt": "2026-12-19T18:16:27.288Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 208,
-      "totalSelections": 590,
+      "responseCount": 210,
+      "totalSelections": 596,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T17:30:00.000Z",
+      "lastResponseAt": "2026-12-19T18:06:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 78,
-          "respondentRate": 37.5,
-          "selectionShare": 13.2
+          "votes": 79,
+          "respondentRate": 37.6,
+          "selectionShare": 13.3
         },
         {
           "name": "WITH",
-          "votes": 58,
-          "respondentRate": 27.9,
-          "selectionShare": 9.8
+          "votes": 60,
+          "respondentRate": 28.6,
+          "selectionShare": 10.1
         },
         {
           "name": "Runaway",
-          "votes": 54,
-          "respondentRate": 26,
+          "votes": 55,
+          "respondentRate": 26.2,
           "selectionShare": 9.2
         },
         {
           "name": "LOVE ATTACK",
           "votes": 48,
-          "respondentRate": 23.1,
+          "respondentRate": 22.9,
           "selectionShare": 8.1
         },
         {
           "name": "Bloom",
           "votes": 45,
-          "respondentRate": 21.6,
+          "respondentRate": 21.4,
           "selectionShare": 7.6
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "withのラスサビリブが素晴らしい。pretty girlも曲調がアップテンポでノリやすく、runawayはまた違った独特さがあって良い。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "withは今まで歩いてきた道をリマインと一緒に通ってるみたいで大好きな曲",
           "author": "匿名REMINE",
@@ -138,11 +143,6 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "text": "in my lotionは“温度が変わった季節の合間鼻先に触れた懐かしさ”とか詩的な歌詞が良い。冷たい無機質だけど懐かしさみたいなものを感じるから好きです。bloomは最後の方のメイパート｢他の誰かと比べないで大丈夫｣みたいな歌詞がメイの声と相まって良すぎるしmvが、衣装がとにかく好みだから。runawayは個人的なイメージだけどresceneメンバーは寄宿学校の生徒っぽいなと思っていたのでmvが凄く好みでした。デジタルシングルなのが惜しいほど！withとのリミックスもめちゃくちゃ良かったです。",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "南美のビジュがﾉﾑﾁｮｱ",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
