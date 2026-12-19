@@ -1,51 +1,76 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-19T09:35:46.175Z",
+  "generatedAt": "2026-12-19T10:38:38.122Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 82,
-      "totalSelections": 236,
+      "responseCount": 108,
+      "totalSelections": 306,
       "firstResponseAt": "2026-12-19T02:13:08.000Z",
-      "lastResponseAt": "2026-12-19T09:34:34.000Z",
+      "lastResponseAt": "2026-12-19T10:36:12.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 38,
-          "respondentRate": 46.3,
-          "selectionShare": 16.1
+          "votes": 46,
+          "respondentRate": 42.6,
+          "selectionShare": 15
         },
         {
           "name": "WITH",
-          "votes": 28,
-          "respondentRate": 34.1,
-          "selectionShare": 11.9
+          "votes": 35,
+          "respondentRate": 32.4,
+          "selectionShare": 11.4
         },
         {
           "name": "Runaway",
-          "votes": 20,
-          "respondentRate": 24.4,
+          "votes": 26,
+          "respondentRate": 24.1,
           "selectionShare": 8.5
         },
         {
-          "name": "Bloom",
-          "votes": 15,
-          "respondentRate": 18.3,
-          "selectionShare": 6.4
+          "name": "Pinball",
+          "votes": 21,
+          "respondentRate": 19.4,
+          "selectionShare": 6.9
         },
         {
-          "name": "Pinball",
-          "votes": 15,
-          "respondentRate": 18.3,
-          "selectionShare": 6.4
+          "name": "Bloom",
+          "votes": 18,
+          "respondentRate": 16.7,
+          "selectionShare": 5.9
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "bloomが1番好き！派手な曲では無いけど、心が落ち着く個人的にk-pop史上一番の名曲！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "メイちゃんの声の良さが全面に出された1曲｡メイちゃんの優しい歌声が春の季節にピッタリ!もっと人気になって欲しい1曲です！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "With.loveattackで沢山売れたから！( ; ; )Pretty girlでカバーして沢山の人に聞いて貰えたから！！RESCENEが頑張ってた！！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "ミューバンでリセンヌ推しになりました！メジャー曲しかまだ知らないけど、グローバルファンサイトも加入したから単コンも行きたい！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENEって感じがするから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "受験生からしたらResceneの努力は尊敬できます。そんな中でもDeja vuは青春感があって最近の事が懐かしく感じる曲です。いい曲ばかりだし、メンバーも努力家なのでもっと国民的アイドルになっていって欲しいです！Resceneのおかげで日々頑張れています！Resceneファイティン！！",
           "author": "匿名REMINE",
@@ -118,31 +143,6 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "text": "UhUhは曲はもちろんコレオも最高な至高の作品です",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "直球の頑張れ！じゃなく自分の価値は自分で認めてペースで進んでいこうみたいなメッセージが刺さります！",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "バンバン本当に大好き、どうしてOSTどまりの曲なのか、OSTだとしてもどうしてもっとバズらなかったのか、、リマインになった人に是非聴いて欲しい曲",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "裏メロが大好きなので選びました！",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "韓流全く興味無かったのに沼っちゃいました",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "声が活きてて、他のアイドルにはあまりない曲調",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
