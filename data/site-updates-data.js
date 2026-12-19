@@ -1,36 +1,6 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-19T16:57:27.882497+00:00",
+  "generatedAt": "2026-12-19T21:12:14.058988+00:00",
   "items": [
-    {
-      "date": "2026-12-19",
-      "title": "第2回アンケート集計を手動反映（55件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "1cc86f0",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "第2回アンケート集計を手動反映（45件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "0f1f96c",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "第2回アンケート集計を手動反映（31件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "77f8c93",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
     {
       "date": "2026-12-19",
       "title": "第2回アンケート告知のリンク先をアンケートページへ変更",
@@ -40,15 +10,6 @@ window.RESCENE_SITE_UPDATES = {
         "articles/2-rescene-5531ce2708.html",
         "data/news-data.js",
         "data/news.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "ディスコグラフィ: ジャケット全体表示＋作品カード2列",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "e14995b",
-      "files": [
-        "css/discography.css"
       ]
     },
     {
@@ -78,15 +39,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "dc09d45",
       "files": [
         "scripts/sync-all-content.sh"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "fix: ディスコグラフィを1列に戻しジャケット全体表示を維持",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6810256",
-      "files": [
-        "css/discography.css"
       ]
     },
     {
@@ -202,7 +154,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-19",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "cb441f8",
+      "commit": "b7f0f3d",
       "files": [
         "data/youtube-channels.json"
       ]
