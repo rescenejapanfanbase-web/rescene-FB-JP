@@ -108,6 +108,15 @@ function makeCampaign(name) {
 
 const pages = await queryAllPages();
 const campaigns = new Map();
+// 設定済みの企画は回答0件でも保持する（開始直後の新企画が自動集計で消え、
+// 初期表示が前回企画へ戻らないようにするため）。
+for (const name of [
+  String(config.defaultCampaign || "").trim(),
+  ...(Array.isArray(config.campaignPeriods) ? config.campaignPeriods.map((period) => String(period?.name || "").trim()) : []),
+  String(config.activeCampaign || "").trim(),
+]) {
+  if (name && !campaigns.has(name)) campaigns.set(name, makeCampaign(name));
+}
 const discoveredFields = new Set();
 for (const page of pages) {
   if (containsExcludedMarker(page)) continue;
@@ -117,7 +126,9 @@ for (const page of pages) {
   const periodCampaign = (Array.isArray(config.campaignPeriods) ? config.campaignPeriods : [])
     .filter((period) => period?.name && period?.from && responseIsoEarly && responseIsoEarly >= normalizedIso(period.from))
     .sort((a, b) => String(b.from).localeCompare(String(a.from)))[0]?.name;
-  const campaignName = firstText(properties, config.campaignFieldCandidates || []) || periodCampaign || String(config.defaultCampaign || config.surveyTitle || "アンケート");
+  // 期間設定がある場合は回答日時による振り分けを優先する（フォーム側の企画名が
+  // 前回名のままでも、新期間の回答が前回企画へ入らないようにするため）。
+  const campaignName = periodCampaign || firstText(properties, config.campaignFieldCandidates || []) || String(config.defaultCampaign || config.surveyTitle || "アンケート");
   if (!campaigns.has(campaignName)) campaigns.set(campaignName, makeCampaign(campaignName));
   const campaign = campaigns.get(campaignName);
   const responseIso = normalizedIso(propText(properties["回答日時"]) || page.created_time || "");
