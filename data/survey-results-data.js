@@ -1,6 +1,6 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-20T02:35:41.057Z",
+  "generatedAt": "2026-12-20T02:39:34.808Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
@@ -229,11 +229,6 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "text": "儚い系の曲が大好物だから",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "新的提交内容",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
