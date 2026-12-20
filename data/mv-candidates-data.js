@@ -1,5 +1,5 @@
 window.RESCENE_MV_CANDIDATES = {
-  "generatedAt": "2026-12-20T17:14:12.104Z",
+  "generatedAt": "2026-12-20T21:30:09.679Z",
   "dataSourceId": "e85d399d-5506-4ab3-8355-e94325fbf5b1",
   "notionDatabaseUrl": "https://app.notion.com/p/5f26ec69338a46f1ad9a82e070e92ad9",
   "count": 18,
@@ -305,7 +305,7 @@ window.RESCENE_MV_CANDIDATES = {
       "url": "https://www.youtube.com/watch?v=0ifssWwxVhc",
       "remoteThumbnail": "https://i.ytimg.com/vi_webp/0ifssWwxVhc/maxresdefault.webp",
       "date": "2024-04-25",
-      "publishedAt": "2024-04-25T00:00:00.000Z",
+      "publishedAt": "2024-04-25T10:00:01.000Z",
       "kind": "PERFORMANCE VIDEO",
       "type": "special",
       "note": "",

@@ -1,17 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:14:12.242340+00:00",
+  "generatedAt": "2026-12-20T21:30:09.800778+00:00",
   "items": [
-    {
-      "date": "2026-12-20",
-      "title": "fix: コメントプレースホルダー「新的提交内容」も除外",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "8a5f6c1",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json",
-        "scripts/sync-notion-survey.mjs"
-      ]
-    },
     {
       "date": "2026-12-20",
       "title": "fix: アンケートJS/CSS参照にバージョンを付けてキャッシュを更新",
@@ -30,22 +19,6 @@
       "files": [
         "js/common.js",
         "js/i18n.js"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "title": "feat: アンケート全曲ランキングページとコメントのもっと見るを追加",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "2caa638",
-      "files": [
-        "css/survey.css",
-        "data/survey-config.json",
-        "data/survey-results-data.js",
-        "data/survey-results.json",
-        "js/survey-ranking.js",
-        "js/survey.js",
-        "scripts/generate-seo.py",
-        "scripts/sync-notion-survey.mjs"
       ]
     },
     {
