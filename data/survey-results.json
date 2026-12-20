@@ -1,83 +1,83 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T15:40:11.180Z",
+  "generatedAt": "2026-12-20T17:12:03.086Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 320,
-      "totalSelections": 910,
+      "responseCount": 323,
+      "totalSelections": 917,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T14:36:00.000Z",
+      "lastResponseAt": "2026-12-20T16:14:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 124,
-          "respondentRate": 38.8,
+          "votes": 125,
+          "respondentRate": 38.7,
           "selectionShare": 13.6
         },
         {
           "name": "WITH",
-          "votes": 102,
-          "respondentRate": 31.9,
-          "selectionShare": 11.2
+          "votes": 104,
+          "respondentRate": 32.2,
+          "selectionShare": 11.3
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 82,
-          "respondentRate": 25.6,
-          "selectionShare": 9
+          "votes": 83,
+          "respondentRate": 25.7,
+          "selectionShare": 9.1
         },
         {
           "name": "Pinball",
           "votes": 72,
-          "respondentRate": 22.5,
+          "respondentRate": 22.3,
           "selectionShare": 7.9
         },
         {
           "name": "Runaway",
           "votes": 71,
-          "respondentRate": 22.2,
-          "selectionShare": 7.8
+          "respondentRate": 22,
+          "selectionShare": 7.7
         }
       ],
       "fullRanking": [
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 124,
-          "respondentRate": 38.8,
+          "votes": 125,
+          "respondentRate": 38.7,
           "selectionShare": 13.6
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 102,
-          "respondentRate": 31.9,
-          "selectionShare": 11.2
+          "votes": 104,
+          "respondentRate": 32.2,
+          "selectionShare": 11.3
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 82,
-          "respondentRate": 25.6,
-          "selectionShare": 9
+          "votes": 83,
+          "respondentRate": 25.7,
+          "selectionShare": 9.1
         },
         {
           "rank": 4,
           "name": "Pinball",
           "votes": 72,
-          "respondentRate": 22.5,
+          "respondentRate": 22.3,
           "selectionShare": 7.9
         },
         {
           "rank": 5,
           "name": "Runaway",
           "votes": 71,
-          "respondentRate": 22.2,
-          "selectionShare": 7.8
+          "respondentRate": 22,
+          "selectionShare": 7.7
         },
         {
           "rank": 6,
@@ -187,6 +187,11 @@
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "Deja Vuは最もリセンヌらしい曲だと思う。WITHは傑作だと思うし、INSIDE OUTは違った魅力が半端ない。",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
         {
           "text": "雰囲気が最高",
           "author": "匿名REMINE",
