@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/common.css">
-<link rel="stylesheet" href="css/survey.css?v=20261220b">
+<link rel="stylesheet" href="css/survey.css?v=20261220c">
 <title>全曲ランキング | RESCENE JAPAN FANBASE</title>
 <meta name="description" content="RESCENE JAPAN FANBASEの好きな曲アンケート全曲ランキングです。票数・選択率は5位まで表示します。">
 <!-- SEO-AUTO-START -->
@@ -60,25 +60,25 @@
 <!-- SITE-HEADER-END -->
 
 <main class="container">
-<nav class="article-breadcrumb" aria-label="パンくず"><a href="index.html">ホーム</a><span>›</span><a href="survey.html">アンケート</a><span>›</span><span>全曲ランキング</span></nav>
+<nav class="article-breadcrumb" aria-label="パンくず" data-i18n-ko="탐색 경로" data-i18n-en="Breadcrumb"><a href="index.html">ホーム</a><span>›</span><a href="survey.html" data-i18n-ko="설문조사" data-i18n-en="Survey">アンケート</a><span>›</span><span data-i18n-ko="전체 곡 순위" data-i18n-en="Full Song Ranking">全曲ランキング</span></nav>
 <section class="page-header section" id="top">
   <span class="page-kicker">FULL RANKING</span>
-  <h1>全曲ランキング</h1>
-  <p id="surveyRankingPageIntro">好きな曲アンケートの全曲順位です。票数・選択率は5位まで表示し、6位以降は順位のみ掲載しています。</p>
-  <div class="survey-hero-grid" aria-label="アンケート集計概要">
-    <article class="card survey-stat-card"><small>RESPONSES</small><strong id="surveyResponseCount">—</strong><span>回答数</span></article>
-    <article class="card survey-stat-card"><small>LAST RESPONSE</small><strong id="surveyLastResponse">—</strong><span>最新回答</span></article>
-    <article class="card survey-stat-card"><small>LAST SYNC</small><strong id="surveyLastSync">—</strong><span>最終集計</span></article>
+  <h1 data-i18n-ko="전체 곡 순위" data-i18n-en="Full Song Ranking">全曲ランキング</h1>
+  <p id="surveyRankingPageIntro" data-i18n-ko="좋아하는 곡 설문의 전체 곡 순위입니다. 득표 수와 선택률은 5위까지만 표시하고, 6위부터는 순위만 공개합니다." data-i18n-en="Full song ranking from the favorite song survey. Vote counts and selection rates are shown for the top 5 only; from 6th place, only the rank is shown.">好きな曲アンケートの全曲順位です。票数・選択率は5位まで表示し、6位以降は順位のみ掲載しています。</p>
+  <div class="survey-hero-grid" aria-label="アンケート集計概要" data-i18n-ko="설문 집계 개요" data-i18n-en="Survey summary">
+    <article class="card survey-stat-card"><small>RESPONSES</small><strong id="surveyResponseCount">—</strong><span data-i18n-ko="응답 수" data-i18n-en="Responses">回答数</span></article>
+    <article class="card survey-stat-card"><small>LAST RESPONSE</small><strong id="surveyLastResponse">—</strong><span data-i18n-ko="최근 응답" data-i18n-en="Latest Response">最新回答</span></article>
+    <article class="card survey-stat-card"><small>LAST SYNC</small><strong id="surveyLastSync">—</strong><span data-i18n-ko="마지막 집계" data-i18n-en="Last Sync">最終集計</span></article>
   </div>
 </section>
 <section class="section" aria-labelledby="surveyFullRankingTitle">
   <div class="section-head"><div><span class="section-kicker">ALL SONGS</span><h2 class="section-title" id="surveyFullRankingTitle">全曲ランキング</h2></div><p class="section-note" id="surveyAutoUpdate">60分ごとに自動集計</p></div>
-  <div class="card survey-toolbar"><label class="survey-select-label" id="surveyCampaignWrap" hidden><span>アンケート・企画</span><select id="surveyCampaign" aria-label="アンケート企画を選択"></select></label><span class="survey-auto-update">票数・選択率は5位までの表示です。</span></div>
-  <div class="survey-data-message card" id="surveyLoading">集計結果を読み込んでいます…</div>
+  <div class="card survey-toolbar"><label class="survey-select-label" id="surveyCampaignWrap" hidden><span data-i18n-ko="설문조사·기획" data-i18n-en="Survey">アンケート・企画</span><select id="surveyCampaign" aria-label="アンケート企画を選択" data-i18n-ko="설문 선택" data-i18n-en="Select survey"></select></label><span class="survey-auto-update" data-i18n-ko="득표 수와 선택률은 5위까지만 표시됩니다." data-i18n-en="Vote counts and selection rates are shown for the top 5 only.">票数・選択率は5位までの表示です。</span></div>
+  <div class="survey-data-message card" id="surveyLoading" data-i18n-ko="집계 결과를 불러오는 중…" data-i18n-en="Loading results…">集計結果を読み込んでいます…</div>
   <div class="survey-data-message card" id="surveyDataError" hidden></div>
   <div class="survey-ranking survey-full-ranking" id="surveyFullRanking" aria-live="polite"></div>
-  <div class="survey-data-message card" id="surveyRankingEmpty" hidden>まだランキングを表示できる回答がありません。</div>
-  <div class="survey-more-wrap"><a class="btn survey-more-button" id="surveyBackButton" href="survey.html">アンケート結果へ戻る</a></div>
+  <div class="survey-data-message card" id="surveyRankingEmpty" hidden data-i18n-ko="아직 순위를 표시할 수 있는 응답이 없습니다." data-i18n-en="There are no responses to rank yet.">まだランキングを表示できる回答がありません。</div>
+  <div class="survey-more-wrap"><a class="btn survey-more-button" id="surveyBackButton" href="survey.html" data-i18n-ko="설문 결과로 돌아가기" data-i18n-en="Back to Survey Results">アンケート結果へ戻る</a></div>
 </section>
 </main>
 
@@ -88,7 +88,8 @@
 <script src="data/homepage-data.js"></script>
 <script src="js/common.js"></script>
 <script src="js/site-content.js"></script>
-<script src="data/survey-results-data.js?v=20261220b"></script>
-<script src="js/survey-ranking.js?v=20261220b"></script>
+<script src="data/survey-results-data.js?v=20261220c"></script>
+<script src="js/survey-i18n.js?v=20261220c"></script>
+<script src="js/survey-ranking.js?v=20261220c"></script>
 </body>
 </html>

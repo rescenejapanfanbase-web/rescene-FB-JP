@@ -6,7 +6,7 @@
     const loadI18n=()=>{
       if(document.querySelector('script[data-rescene-i18n]'))return;
       const languageScript=document.createElement('script');
-      languageScript.src=new URL('./i18n.js',commonScript.src).href;
+      languageScript.src=new URL('./i18n.js?v=20261220c',commonScript.src).href;
       languageScript.dataset.resceneI18n='true';
       document.head.appendChild(languageScript);
     };

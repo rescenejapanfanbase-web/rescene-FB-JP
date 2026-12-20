@@ -30,6 +30,37 @@
       '公式情報を見る':'View Official Information','すべて見る →':'View All →','初めて来た方へ':'New Here?','まず見るページ':'Start Here','RESCENEを知る':'About RESCENE','5人を知る':'Meet the Members','音楽を聴く':'Listen to the Music','一緒に応援する':'Support Together','グループのコンセプトと歩み':'Group concept and journey','アルバム・シングル・MV':'Albums, singles, and MVs','ストリーミングと投票の基本':'Streaming and voting basics','最近追加・更新したガイド':'Recently Added & Updated Guides','最新情報まとめ':'Latest Updates','最新情報を見る':'View Latest Updates','公式情報':'Official Information',
       '曜日':'Day','土':'Sat','日':'Sun','月':'Mon','火':'Tue','水':'Wed','木':'Thu','金':'Fri','誕生日':'Birthday','記念日':'Anniversary','イベント':'Event','放送・その他':'Broadcast & Other','お知らせ':'Notice','リリース':'Release',
       '記録':'Records','ファンサービスガイド':'Fan Service Guide','音楽番組1位獲得記録':'Music Show Wins','Melonチャート記録':'Melon Chart Records','楽曲別チャート記録':'Chart Records by Song','今月のスケジュール':'This Month’s Schedule','今日のスケジュール':'Today’s Schedule','月全体を表示':'Show Full Month','今日を表示':'Show Today','この日のスケジュールはありません。':'There are no events scheduled for this day.','この月に公開されている予定はありません。':'There are no published events for this month.','最終更新':'Last Updated','映像を見る ↗':'Watch Video ↗','関連リンクあり':'Related Link Available','詳細を見る':'View Details','Googleカレンダー':'Google Calendar','Apple・ICS':'Apple / ICS','この予定を共有':'Share This Event','共有':'Share','URLコピー':'Copy URL','音楽番組スケジュール':'Music Show Schedule','1週間の出演・投票タイミングをまとめた画像です。最新の予定は公式案内もあわせてご確認ください。':'A weekly overview of appearances and voting times. Please also check official announcements for the latest details.','掲載楽曲数':'Listed Tracks','通算1位回数':'Total Wins','日間最高順位':'Daily Peak','TOP100最高順位':'TOP100 Peak','獲得日':'Date Achieved','発売順':'Release Order','記録トップ':'Records Home','総獲得数と映像を見る →':'View Total Wins and Videos →','記録のカテゴリーへ戻る →':'Back to Record Categories →','公式映像をまとめて見る →':'View Official Videos →','公開作品':'Published releases','件':'items','人':'members','曲':'tracks','最終更新':'Last updated','読み込みエラー':'Load Error','再読み込み':'Reload','時間をおいて再読み込みしてください。':'Please try reloading later.'
+      '受賞歴・ノミネート':'Awards & Nominations','メインナビゲーション':'Main navigation','パンくず':'Breadcrumb','アンケート':'Survey',
+      '回答数':'Responses','最新回答':'Latest Response','最終集計':'Last Sync','結果ランキング':'Results Ranking',
+      '全曲ランキング':'Full Song Ranking','全曲ランキングを見る':'View Full Song Ranking','みんなのコメント':'Fan Comments','集計について':'About the Results',
+      '平均評価':'Average Ratings','推しメンバー':'Favorite Member','もっと見る':'Show More','閉じる':'Close',
+      'アンケート実施中':'Survey Open','現在の回答数':'Current Responses','回答する':'Answer','結果を見る':'View Results',
+      'アンケート結果を見る':'View Survey Results','アンケートに回答する':'Answer the Survey','アンケート結果へ戻る':'Back to Survey Results','現在受付中':'Now Open',
+      '受賞':'Won','ノミネート':'Nominated','集計中':'Counting','授賞式の記録':'Award Ceremony Records',
+      '音楽番組の1位を確認 →':'Check Music Show Wins →','Melon記録を見る →':'View Melon Records →','受賞歴を読み込んでいます。':'Loading awards…','公開作品数':'Releases',
+      '最新リリース':'Latest Release','総収録曲数':'Total Tracks','カテゴリ別':'By Category','時系列':'Timeline',
+      'カテゴリ':'Category','並び順':'Sort','新しい順':'Newest First','古い順':'Oldest First',
+      '表示方法':'View','楽曲':'Songs','順位':'Rank','次の予定':'Next Event',
+      '最新YouTube':'Latest YouTube','おすすめ':'Recommended','主な記録':'Key Records','記録を見る':'View Records',
+      '受賞歴を見る →':'View Awards →','動画一覧 →':'All Videos →','一覧へ →':'View List →','ホームへ':'Back to Home',
+      '掛け声を楽しむために':'Enjoying Fan Chants','掛け声データを読み込んでいます。':'Loading fan chant data…','公式Xを開く':'Open Official X','メンバーシップ・bubble案内':'Membership & bubble Guide',
+      '公式SNS・音楽配信サービスを見る →':'View Official SNS & Music Services →','ファンベースへの連絡はこちら →':'Contact the Fanbase →','お気に入りを読み込んでいます。':'Loading favorites…','保存内容':'Saved Items',
+      '韓国チャート':'Korean Charts','チャート':'Charts','最新順位':'Latest Rank','順位推移':'Rank History',
+      '表示期間':'Period','全期間':'All Time','楽曲別':'By Song','圏外':'Out of Chart',
+      '音源':'Digital','音盤':'Album Sales','現在チャートイン中':'Currently Charting','最新順位を見る →':'View Latest Ranks →',
+      '1位獲得一覧':'List of Wins','1位獲得記録を見る →':'View Win Records →','音楽番組1位の概要':'Music Show Wins Overview','RESCENEの音楽番組1位獲得記録':'RESCENE Music Show Wins',
+      'RESCENEの韓国チャート最新順位':'Latest Korean Chart Ranks for RESCENE','RESCENEのMelonチャート記録':'RESCENE Melon Chart Records','サイト更新履歴':'Site Updates','更新履歴を読み込んでいます。':'Loading updates…',
+      'ニュースタイトルを検索':'Search news titles','公開ニュースを読み込んでいます。':'Loading news…','MV一覧を読み込んでいます。':'Loading MV list…','動画データを読み込んでいます。':'Loading video data…',
+      'メンバーデータを読み込んでいます。':'Loading member data…','投票ガイドを読み込んでいます。':'Loading voting guide…','ストリーミングガイドを読み込んでいます。':'Loading streaming guide…','最新データを読み込んでいます。':'Loading latest data…',
+      '検索データを準備しています':'Preparing search data','現在オフラインです':'You are offline','アプリをインストール':'Install App','Appleで購読':'Subscribe with Apple',
+      'Googleで購読':'Subscribe with Google','ICSを保存':'Save ICS','購読用ICS':'Subscription ICS','韓国時間＝日本時間':'Korea time = Japan time',
+      '事前投票':'Pre-voting','リアルタイム':'Live','投票券不要':'No ticket needed','アカウントを作成':'Create an Account',
+      '投票通貨を集める':'Collect Voting Currency','音楽番組一覧':'Music Shows','韓国音楽番組の曜日一覧':'Korean Music Show Schedule by Day','投票するときの注意':'Voting Notes',
+      '公式告知を優先':'Official announcements first','公式画面を優先':'Check the official screen first','作品情報・配信リンクを見る ↗':'View Release Info & Streaming Links ↗','1位獲得時の映像を見る ↗':'Watch the Winning Stage ↗',
+      'メンバーのリアクションを見る ↗':'Watch Member Reactions ↗','公式情報はRESCENEおよび所属事務所・各主催者の案内もあわせてご確認ください。 ©':'Please also check announcements from RESCENE, the agency, and event organizers for official information. ©','アンケート結果は定期的に集計・更新しています。 ©':'Survey results are counted and updated regularly. ©','URLが変更されたか、ページが削除された可能性があります。':'The URL may have changed or the page may have been deleted.',
+      '香りと記憶を結ぶ、RESCENEのコンセプトと歩み。':'The concept and journey of RESCENE, connecting scent and memory.','5人組ガールズグループ':'Five-member girl group','RESCENEと場面を共有するファンダム':'The fandom sharing every scene with RESCENE','掲載内容の訂正、情報提供、企画・広告に関するご連絡。':'Corrections, information, and project/advertising inquiries.',
+      '内容によっては返信まで時間をいただく場合があります。':'Replies may take some time depending on the inquiry.','好きなメンバー、よく見る掛け声、投票ガイドをこの端末に保存します。アカウント登録や外部送信はありません。':'Save favorite members, fan chants, and voting guides on this device. No account or external sending.','RESCENEの作品をカテゴリー別・新しい順にまとめています。ニュースページのように、カテゴリーごとに絞り込みできます。':'RESCENE releases by category, newest first. Filter by category like the news page.','RESCENEのステージを一緒に楽しむための掛け声ページです。現場に持っていきやすいよう、楽曲ごとの画像をまとめています。':'Fan chant guide to enjoy RESCENE stages together, with images for each song.',
+      'RESCENEのデビューからの授賞式での受賞・ノミネートをまとめています。音楽番組1位の記録は別ページでご覧いただけます。':'RESCENE award wins and nominations since debut. Music show wins are on a separate page.','楽曲とチャートを選択すると推移を表示します。':'Select a song and chart to see its history.','公式MV・スペシャル映像を作品別に確認できます。':'Official MVs and special videos by release.',
     },
     ko:{
       'ホーム':'홈','サイト内検索':'사이트 검색','RESCENEについて':'RESCENE 소개','メンバー':'멤버','スケジュール':'스케줄','ニュース':'뉴스','音楽':'음악','ディスコグラフィ':'디스코그래피','MV一覧':'MV 목록','応援ガイド':'응원 가이드','ストリーミング':'스트리밍','投票ガイド':'투표 가이드','掛け声ガイド':'응원법 가이드','リンク':'링크','公式リンク':'공식 링크','テーマ切り替え':'테마 전환','メニューを開く':'메뉴 열기','モバイルナビゲーション':'모바일 내비게이션',
@@ -48,6 +79,37 @@
       '公式情報を見る':'공식 정보 보기','すべて見る →':'전체 보기 →','初めて来た方へ':'처음 방문하셨나요?','まず見るページ':'먼저 볼 페이지','RESCENEを知る':'RESCENE 알아보기','5人を知る':'다섯 멤버 알아보기','音楽を聴く':'음악 듣기','一緒に応援する':'함께 응원하기','グループのコンセプトと歩み':'그룹 콘셉트와 여정','アルバム・シングル・MV':'앨범·싱글·MV','ストリーミングと投票の基本':'스트리밍과 투표 기본','最近追加・更新したガイド':'최근 추가·업데이트된 가이드','最新情報まとめ':'최신 정보 모음','最新情報を見る':'최신 정보 보기','公式情報':'공식 정보',
       '曜日':'요일','土':'토','日':'일','月':'월','火':'화','水':'수','木':'목','金':'금','誕生日':'생일','記念日':'기념일','イベント':'이벤트','放送・その他':'방송·기타','お知らせ':'공지','リリース':'발매',
       '記録':'기록','ファンサービスガイド':'팬 서비스 가이드','音楽番組1位獲得記録':'음악방송 1위 기록','Melonチャート記録':'Melon 차트 기록','楽曲別チャート記録':'곡별 차트 기록','今月のスケジュール':'이번 달 스케줄','今日のスケジュール':'오늘의 스케줄','月全体を表示':'월 전체 보기','今日を表示':'오늘 보기','この日のスケジュールはありません。':'이 날짜의 스케줄은 없습니다.','この月に公開されている予定はありません。':'이 달에 공개된 스케줄은 없습니다.','最終更新':'마지막 업데이트','映像を見る ↗':'영상 보기 ↗','関連リンクあり':'관련 링크 있음','詳細を見る':'자세히 보기','Googleカレンダー':'Google 캘린더','Apple・ICS':'Apple·ICS','この予定を共有':'이 스케줄 공유','共有':'공유','URLコピー':'URL 복사','音楽番組スケジュール':'음악방송 스케줄','1週間の出演・投票タイミングをまとめた画像です。最新の予定は公式案内もあわせてご確認ください。':'일주일간의 출연·투표 시간을 정리한 이미지입니다. 최신 일정은 공식 안내도 함께 확인해 주세요.','掲載楽曲数':'수록 곡 수','通算1位回数':'통산 1위 횟수','日間最高順位':'일간 최고 순위','TOP100最高順位':'TOP100 최고 순위','獲得日':'달성일','発売順':'발매 순서','記録トップ':'기록 메인','総獲得数と映像を見る →':'총 1위 횟수와 영상 보기 →','記録のカテゴリーへ戻る →':'기록 카테고리로 돌아가기 →','公式映像をまとめて見る →':'공식 영상 모아보기 →','公開作品':'공개 작품','件':'건','人':'명','曲':'곡','最終更新':'마지막 업데이트','読み込みエラー':'불러오기 오류','再読み込み':'새로고침','時間をおいて再読み込みしてください。':'잠시 후 다시 불러와 주세요.'
+      '受賞歴・ノミネート':'수상 이력·노미네이트','メインナビゲーション':'메인 내비게이션','パンくず':'탐색 경로','アンケート':'설문조사',
+      '回答数':'응답 수','最新回答':'최근 응답','最終集計':'마지막 집계','結果ランキング':'결과 순위',
+      '全曲ランキング':'전체 곡 순위','全曲ランキングを見る':'전체 곡 순위 보기','みんなのコメント':'모두의 댓글','集計について':'집계 안내',
+      '平均評価':'평균 평가','推しメンバー':'최애 멤버','もっと見る':'더 보기','閉じる':'닫기',
+      'アンケート実施中':'설문조사 진행 중','現在の回答数':'현재 응답 수','回答する':'응답하기','結果を見る':'결과 보기',
+      'アンケート結果を見る':'설문 결과 보기','アンケートに回答する':'설문조사에 응답하기','アンケート結果へ戻る':'설문 결과로 돌아가기','現在受付中':'현재 접수 중',
+      '受賞':'수상','ノミネート':'노미네이트','集計中':'집계 중','授賞式の記録':'시상식 기록',
+      '音楽番組の1位を確認 →':'음악방송 1위 확인 →','Melon記録を見る →':'Melon 기록 보기 →','受賞歴を読み込んでいます。':'수상 이력을 불러오는 중입니다.','公開作品数':'공개 작품 수',
+      '最新リリース':'최신 발매','総収録曲数':'총 수록곡 수','カテゴリ別':'카테고리별','時系列':'연대순',
+      'カテゴリ':'카테고리','並び順':'정렬','新しい順':'최신순','古い順':'오래된 순',
+      '表示方法':'표시 방법','楽曲':'곡','順位':'순위','次の予定':'다음 일정',
+      '最新YouTube':'최신 YouTube','おすすめ':'추천','主な記録':'주요 기록','記録を見る':'기록 보기',
+      '受賞歴を見る →':'수상 이력 보기 →','動画一覧 →':'동영상 목록 →','一覧へ →':'목록으로 →','ホームへ':'홈으로',
+      '掛け声を楽しむために':'응원법을 즐기기 위해','掛け声データを読み込んでいます。':'응원법 데이터를 불러오는 중입니다.','公式Xを開く':'공식 X 열기','メンバーシップ・bubble案内':'멤버십·bubble 안내',
+      '公式SNS・音楽配信サービスを見る →':'공식 SNS·음원 서비스 보기 →','ファンベースへの連絡はこちら →':'팬베이스 문의는 여기로 →','お気に入りを読み込んでいます。':'즐겨찾기를 불러오는 중입니다.','保存内容':'저장 내용',
+      '韓国チャート':'한국 차트','チャート':'차트','最新順位':'최신 순위','順位推移':'순위 추이',
+      '表示期間':'표시 기간','全期間':'전체 기간','楽曲別':'곡별','圏外':'순위권 밖',
+      '音源':'음원','音盤':'음반','現在チャートイン中':'현재 차트인 중','最新順位を見る →':'최신 순위 보기 →',
+      '1位獲得一覧':'1위 획득 목록','1位獲得記録を見る →':'1위 기록 보기 →','音楽番組1位の概要':'음악방송 1위 개요','RESCENEの音楽番組1位獲得記録':'RESCENE의 음악방송 1위 기록',
+      'RESCENEの韓国チャート最新順位':'RESCENE의 한국 차트 최신 순위','RESCENEのMelonチャート記録':'RESCENE의 Melon 차트 기록','サイト更新履歴':'사이트 업데이트 이력','更新履歴を読み込んでいます。':'업데이트 이력을 불러오는 중입니다.',
+      'ニュースタイトルを検索':'뉴스 제목 검색','公開ニュースを読み込んでいます。':'공개 뉴스를 불러오는 중입니다.','MV一覧を読み込んでいます。':'MV 목록을 불러오는 중입니다.','動画データを読み込んでいます。':'동영상 데이터를 불러오는 중입니다.',
+      'メンバーデータを読み込んでいます。':'멤버 데이터를 불러오는 중입니다.','投票ガイドを読み込んでいます。':'투표 가이드를 불러오는 중입니다.','ストリーミングガイドを読み込んでいます。':'스트리밍 가이드를 불러오는 중입니다.','最新データを読み込んでいます。':'최신 데이터를 불러오는 중입니다.',
+      '検索データを準備しています':'검색 데이터를 준비 중입니다','現在オフラインです':'현재 오프라인입니다','アプリをインストール':'앱 설치','Appleで購読':'Apple에서 구독',
+      'Googleで購読':'Google에서 구독','ICSを保存':'ICS 저장','購読用ICS':'구독용 ICS','韓国時間＝日本時間':'한국 시간 = 일본 시간',
+      '事前投票':'사전 투표','リアルタイム':'실시간','投票券不要':'투표권 불필요','アカウントを作成':'계정 만들기',
+      '投票通貨を集める':'투표 재화 모으기','音楽番組一覧':'음악방송 목록','韓国音楽番組の曜日一覧':'한국 음악방송 요일 목록','投票するときの注意':'투표할 때 주의사항',
+      '公式告知を優先':'공식 공지 우선','公式画面を優先':'공식 화면 우선','作品情報・配信リンクを見る ↗':'작품 정보·음원 링크 보기 ↗','1位獲得時の映像を見る ↗':'1위 획득 영상 보기 ↗',
+      'メンバーのリアクションを見る ↗':'멤버 리액션 보기 ↗','公式情報はRESCENEおよび所属事務所・各主催者の案内もあわせてご確認ください。 ©':'공식 정보는 RESCENE 및 소속사·각 주최 측 안내도 함께 확인해 주세요. ©','アンケート結果は定期的に集計・更新しています。 ©':'설문 결과는 정기적으로 집계·업데이트하고 있습니다. ©','URLが変更されたか、ページが削除された可能性があります。':'URL이 변경되었거나 페이지가 삭제되었을 수 있습니다.',
+      '香りと記憶を結ぶ、RESCENEのコンセプトと歩み。':'향기와 기억을 잇는 RESCENE의 콘셉트와 발자취.','5人組ガールズグループ':'5인조 걸그룹','RESCENEと場面を共有するファンダム':'RESCENE과 장면을 공유하는 팬덤','掲載内容の訂正、情報提供、企画・広告に関するご連絡。':'게재 내용 정정, 정보 제공, 기획·광고 관련 문의.',
+      '内容によっては返信まで時間をいただく場合があります。':'내용에 따라 답변이 늦어질 수 있습니다.','好きなメンバー、よく見る掛け声、投票ガイドをこの端末に保存します。アカウント登録や外部送信はありません。':'좋아하는 멤버, 자주 보는 응원법, 투표 가이드를 이 기기에 저장합니다. 계정 등록이나 외부 전송은 없습니다.','RESCENEの作品をカテゴリー別・新しい順にまとめています。ニュースページのように、カテゴリーごとに絞り込みできます。':'RESCENE의 작품을 카테고리별·최신순으로 정리했습니다. 뉴스 페이지처럼 카테고리별로 필터링할 수 있습니다.','RESCENEのステージを一緒に楽しむための掛け声ページです。現場に持っていきやすいよう、楽曲ごとの画像をまとめています。':'RESCENE의 무대를 함께 즐기기 위한 응원법 페이지입니다. 현장에서 보기 쉽도록 곡별 이미지를 모았습니다.',
+      'RESCENEのデビューからの授賞式での受賞・ノミネートをまとめています。音楽番組1位の記録は別ページでご覧いただけます。':'RESCENE의 데뷔 이후 시상식 수상·노미네이트를 정리했습니다. 음악방송 1위 기록은 별도 페이지에서 볼 수 있습니다.','楽曲とチャートを選択すると推移を表示します。':'곡과 차트를 선택하면 추이를 표시합니다.','公式MV・スペシャル映像を作品別に確認できます。':'공식 MV·스페셜 영상을 작품별로 확인할 수 있습니다.',
     }
   };
 
@@ -113,6 +175,26 @@
     if(match)return target==='ko'?`${match[1]}월 ${match[2]}일 스케줄`:`Schedule for ${match[1]}/${match[2]}`;
     match=text.match(/^(\d{4})年(\d{1,2})月のスケジュール$/);
     if(match)return target==='ko'?`${match[1]}년 ${match[2]}월 스케줄`:`Schedule for ${match[1]}/${match[2]}`;
+    match=text.match(/^([\d,]+)票\s*·\s*選択率\s*([\d.]+%)$/);
+    if(match)return target==='ko'?`${match[1]}표 · 선택률 ${match[2]}`:`${match[1]} votes · ${match[2]} selected`;
+    match=text.match(/^([\d,]+)票(?:\s*·\s*([\d.]+%))?$/);
+    if(match)return target==='ko'?`${match[1]}표${match[2]?` · ${match[2]}`:''}`:`${match[1]} votes${match[2]?` · ${match[2]}`:''}`;
+    match=text.match(/^もっと見る（あと([\d,]+)件）$/);
+    if(match)return target==='ko'?`더 보기 (남은 ${match[1]}개)`:`Show More (${match[1]} left)`;
+    match=text.match(/^さらに([\d,]+)件表示$/);
+    if(match)return target==='ko'?`${match[1]}개 더 보기`:`Show ${match[1]} more`;
+    match=text.match(/^([\d,]+)分ごとに自動集計$/);
+    if(match)return target==='ko'?`${match[1]}분마다 자동 집계`:`Auto-counted every ${match[1]} min`;
+    match=text.match(/^([\d,]+)件の回答$/);
+    if(match)return target==='ko'?`응답 ${match[1]}개`:`${match[1]} responses`;
+    match=text.match(/^第(\d+)回\s*RESCENE好きな曲アンケート$/);
+    if(match)return target==='ko'?`제${match[1]}회 RESCENE 좋아하는 곡 설문조사`:`RESCENE Favorite Song Survey #${match[1]}`;
+    match=text.match(/^(\d{4})年(\d{1,2})月(\d{1,2})日$/);
+    if(match)return target==='ko'?`${match[1]}년 ${match[2]}월 ${match[3]}일`:`${match[1]}/${match[2]}/${match[3]}`;
+    match=text.match(/^直近([\d,]+)件$/);
+    if(match)return target==='ko'?`최근 ${match[1]}개`:`Latest ${match[1]}`;
+    match=text.match(/^([\d,]+)時間ごと(?:（([\d:]+)）)?$/);
+    if(match)return target==='ko'?`${match[1]}시간마다${match[2]?` (${match[2]})`:''}`:`Every ${match[1]} hours${match[2]?` (${match[2]})`:''}`;
     match=text.match(/^最終更新[：:]\s*(.+)$/);
     if(match)return target==='ko'?`마지막 업데이트: ${match[1]}`:`Last Updated: ${match[1]}`;
     return '';

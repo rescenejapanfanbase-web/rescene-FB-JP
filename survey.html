@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/common.css">
-<link rel="stylesheet" href="css/survey.css?v=20261220b">
+<link rel="stylesheet" href="css/survey.css?v=20261220c">
 <title>アンケート | RESCENE JAPAN FANBASE</title>
 <meta name="description" content="RESCENE JAPAN FANBASEのアンケート結果から、好きな曲ランキング上位5曲や掲載許可済みのコメントを紹介します。">
 <!-- SEO-AUTO-START -->
@@ -60,39 +60,39 @@
 <!-- SITE-HEADER-END -->
 
 <main class="container">
-<nav class="article-breadcrumb" aria-label="パンくず"><a href="index.html">ホーム</a><span>›</span><span>アンケート</span></nav>
+<nav class="article-breadcrumb" aria-label="パンくず" data-i18n-ko="탐색 경로" data-i18n-en="Breadcrumb"><a href="index.html">ホーム</a><span>›</span><span data-i18n-ko="설문조사" data-i18n-en="Survey">アンケート</span></nav>
 <section class="page-header section" id="top">
   <span class="page-kicker">FAN SURVEY</span>
   <h1 id="surveyTitle">アンケート</h1>
-  <p>RESCENE JAPAN FANBASEで実施しているアンケートの結果を公開しています。企画を選んで、過去の結果も見られます。</p>
-  <div class="survey-hero-grid" aria-label="アンケート集計概要">
-    <article class="card survey-stat-card"><small>RESPONSES</small><strong id="surveyResponseCount">—</strong><span>回答数</span></article>
-    <article class="card survey-stat-card"><small>LAST RESPONSE</small><strong id="surveyLastResponse">—</strong><span>最新回答</span></article>
-    <article class="card survey-stat-card"><small>LAST SYNC</small><strong id="surveyLastSync">—</strong><span>最終集計</span></article>
+  <p data-i18n-ko="RESCENE JAPAN FANBASE에서 진행하는 설문조사 결과를 공개하고 있습니다. 설문을 선택해 지난 결과도 볼 수 있습니다." data-i18n-en="Results from surveys run by RESCENE JAPAN FANBASE. Choose a survey to see past results too.">RESCENE JAPAN FANBASEで実施しているアンケートの結果を公開しています。企画を選んで、過去の結果も見られます。</p>
+  <div class="survey-hero-grid" aria-label="アンケート集計概要" data-i18n-ko="설문 집계 개요" data-i18n-en="Survey summary">
+    <article class="card survey-stat-card"><small>RESPONSES</small><strong id="surveyResponseCount">—</strong><span data-i18n-ko="응답 수" data-i18n-en="Responses">回答数</span></article>
+    <article class="card survey-stat-card"><small>LAST RESPONSE</small><strong id="surveyLastResponse">—</strong><span data-i18n-ko="최근 응답" data-i18n-en="Latest Response">最新回答</span></article>
+    <article class="card survey-stat-card"><small>LAST SYNC</small><strong id="surveyLastSync">—</strong><span data-i18n-ko="마지막 집계" data-i18n-en="Last Sync">最終集計</span></article>
   </div>
 </section>
 
 <section class="section" id="surveyFormCta" hidden>
   <div class="card survey-form-cta">
-    <div class="survey-form-copy"><span class="survey-form-status" id="surveyFormStatus">現在受付中</span><strong>あなたの回答もぜひ教えてください！</strong><p>回答フォームから送信できます。</p></div>
+    <div class="survey-form-copy"><span class="survey-form-status" id="surveyFormStatus">現在受付中</span><strong data-i18n-ko="여러분의 응답도 꼭 알려주세요!" data-i18n-en="We'd love to hear your answer too!">あなたの回答もぜひ教えてください！</strong><p data-i18n-ko="응답 폼에서 제출할 수 있습니다." data-i18n-en="You can submit via the response form.">回答フォームから送信できます。</p></div>
     <a class="btn btn-primary" id="surveyFormButton" href="#" target="_blank" rel="noopener noreferrer">アンケートに回答する</a>
   </div>
 </section>
 
 <section class="section" aria-labelledby="surveyRankingTitle">
   <div class="section-head"><div><span class="section-kicker">LIVE RESULTS</span><h2 class="section-title" id="surveyRankingTitle">結果ランキング</h2></div><p class="section-note" id="surveyAutoUpdate">60分ごとに自動集計</p></div>
-  <div class="card survey-toolbar"><label class="survey-select-label" id="surveyCampaignWrap" hidden><span>アンケート・企画</span><select id="surveyCampaign" aria-label="アンケート企画を選択"></select></label><span class="survey-auto-update" id="surveyRankingDescription">回答者が選択した項目を集計します。</span></div>
-  <div class="survey-data-message card" id="surveyLoading">集計結果を読み込んでいます…</div>
+  <div class="card survey-toolbar"><label class="survey-select-label" id="surveyCampaignWrap" hidden><span data-i18n-ko="설문조사·기획" data-i18n-en="Survey">アンケート・企画</span><select id="surveyCampaign" aria-label="アンケート企画を選択" data-i18n-ko="설문 선택" data-i18n-en="Select survey"></select></label><span class="survey-auto-update" id="surveyRankingDescription">回答者が選択した項目を集計します。</span></div>
+  <div class="survey-data-message card" id="surveyLoading" data-i18n-ko="집계 결과를 불러오는 중…" data-i18n-en="Loading results…">集計結果を読み込んでいます…</div>
   <div class="survey-data-message card" id="surveyDataError" hidden></div>
   <div class="survey-ranking" id="surveyRanking" aria-live="polite"></div>
-  <div class="survey-data-message card" id="surveyRankingEmpty" hidden>まだランキングを表示できる回答がありません。</div>
-  <div class="survey-more-wrap"><a class="btn btn-primary survey-full-ranking-button" id="surveyFullRankingButton" href="survey-ranking.html">全曲ランキングを見る</a></div>
+  <div class="survey-data-message card" id="surveyRankingEmpty" hidden data-i18n-ko="아직 순위를 표시할 수 있는 응답이 없습니다." data-i18n-en="There are no responses to rank yet.">まだランキングを表示できる回答がありません。</div>
+  <div class="survey-more-wrap"><a class="btn btn-primary survey-full-ranking-button" id="surveyFullRankingButton" href="survey-ranking.html" data-i18n-ko="전체 곡 순위 보기" data-i18n-en="View Full Song Ranking">全曲ランキングを見る</a></div>
 </section>
 
-<section class="section" id="surveyRatingsSection" hidden aria-labelledby="surveyRatingsTitle"><div class="section-head"><div><span class="section-kicker">RATINGS</span><h2 class="section-title" id="surveyRatingsTitle">平均評価</h2></div></div><div class="survey-rating-grid" id="surveyRatings"></div></section>
-<section class="section" id="surveyMembersSection" hidden aria-labelledby="surveyMembersTitle"><div class="section-head"><div><span class="section-kicker">MEMBER PICK</span><h2 class="section-title" id="surveyMembersTitle">推しメンバー</h2></div></div><div class="survey-member-list" id="surveyMembers"></div></section>
-<section class="section" id="surveyCommentsSection" hidden aria-labelledby="surveyCommentsTitle"><div class="section-head"><div><span class="section-kicker">REMINE VOICE</span><h2 class="section-title" id="surveyCommentsTitle">みんなのコメント</h2></div><p class="section-note">「サイト掲載許可」がONの回答のみ掲載します。</p></div><div class="survey-comments" id="surveyComments"></div><div class="survey-more-wrap" id="surveyCommentsMoreWrap" hidden><button class="btn survey-more-button" id="surveyCommentsMore" type="button">もっと見る</button></div></section>
-<section class="section" aria-labelledby="surveyMethodTitle"><div class="section-head"><div><span class="section-kicker">ABOUT RESULTS</span><h2 class="section-title" id="surveyMethodTitle">集計について</h2></div></div><div class="card survey-method-card"><p><strong>ランキング：</strong>アンケートで選ばれた項目を1件につき1票として集計し、得票数上位5件を掲載しています。「選択率」は回答者のうち何%がその項目を選んだかを表します。全曲の順位は「全曲ランキングを見る」から確認できます（票数・選択率は5位までの表示です）。</p><p><strong>コメント：</strong>自由コメントは「サイト掲載許可」がある回答のみ掲載しています。</p><p><strong>更新：</strong>結果は定期的に集計・更新しています。回答後、反映まで時間がかかる場合があります。</p></div></section>
+<section class="section" id="surveyRatingsSection" hidden aria-labelledby="surveyRatingsTitle"><div class="section-head"><div><span class="section-kicker">RATINGS</span><h2 class="section-title" id="surveyRatingsTitle" data-i18n-ko="평균 평가" data-i18n-en="Average Ratings">平均評価</h2></div></div><div class="survey-rating-grid" id="surveyRatings"></div></section>
+<section class="section" id="surveyMembersSection" hidden aria-labelledby="surveyMembersTitle"><div class="section-head"><div><span class="section-kicker">MEMBER PICK</span><h2 class="section-title" id="surveyMembersTitle" data-i18n-ko="최애 멤버" data-i18n-en="Favorite Member">推しメンバー</h2></div></div><div class="survey-member-list" id="surveyMembers"></div></section>
+<section class="section" id="surveyCommentsSection" hidden aria-labelledby="surveyCommentsTitle"><div class="section-head"><div><span class="section-kicker">REMINE VOICE</span><h2 class="section-title" id="surveyCommentsTitle" data-i18n-ko="모두의 댓글" data-i18n-en="Fan Comments">みんなのコメント</h2></div><p class="section-note" data-i18n-ko="「사이트 게재 허가」가 ON인 응답만 게재합니다." data-i18n-en="Only responses with site publication permission turned on are shown.">「サイト掲載許可」がONの回答のみ掲載します。</p></div><div class="survey-comments" id="surveyComments"></div><div class="survey-more-wrap" id="surveyCommentsMoreWrap" hidden><button class="btn survey-more-button" id="surveyCommentsMore" type="button">もっと見る</button></div></section>
+<section class="section" aria-labelledby="surveyMethodTitle"><div class="section-head"><div><span class="section-kicker">ABOUT RESULTS</span><h2 class="section-title" id="surveyMethodTitle" data-i18n-ko="집계 안내" data-i18n-en="About the Results">集計について</h2></div></div><div class="card survey-method-card"><p data-i18n-ko="순위: 설문에서 선택된 항목을 1개당 1표로 집계해 득표 수 상위 5개를 공개하고 있습니다. 「선택률」은 응답자 중 몇 %가 해당 항목을 선택했는지를 나타냅니다. 전체 곡 순위는 「전체 곡 순위 보기」에서 확인할 수 있습니다(득표 수와 선택률은 5위까지만 표시)." data-i18n-en="Ranking: Each selected item counts as one vote, and the top 5 are shown. The selection rate shows what percentage of respondents chose that item. See the full ranking via “View Full Song Ranking” (vote counts and rates are shown for the top 5 only)."><strong>ランキング：</strong>アンケートで選ばれた項目を1件につき1票として集計し、得票数上位5件を掲載しています。「選択率」は回答者のうち何%がその項目を選んだかを表します。全曲の順位は「全曲ランキングを見る」から確認できます（票数・選択率は5位までの表示です）。</p><p data-i18n-ko="댓글: 자유 댓글은 「사이트 게재 허가」가 있는 응답만 게재하고 있습니다." data-i18n-en="Comments: Only free comments from responses with site publication permission are shown."><strong>コメント：</strong>自由コメントは「サイト掲載許可」がある回答のみ掲載しています。</p><p data-i18n-ko="업데이트: 결과는 정기적으로 집계·업데이트하고 있습니다. 응답 후 반영까지 시간이 걸릴 수 있습니다." data-i18n-en="Updates: Results are counted and updated regularly. It may take some time for your response to appear."><strong>更新：</strong>結果は定期的に集計・更新しています。回答後、反映まで時間がかかる場合があります。</p></div></section>
 </main>
 
 <!-- SITE-FOOTER-START -->
@@ -101,7 +101,8 @@
 <script src="data/homepage-data.js"></script>
 <script src="js/common.js"></script>
 <script src="js/site-content.js"></script>
-<script src="data/survey-results-data.js?v=20261220b"></script>
-<script src="js/survey.js?v=20261220b"></script>
+<script src="data/survey-results-data.js?v=20261220c"></script>
+<script src="js/survey-i18n.js?v=20261220c"></script>
+<script src="js/survey.js?v=20261220c"></script>
 </body>
 </html>

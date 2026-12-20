@@ -2,6 +2,9 @@
   "use strict";
   const $ = (selector, root = document) => root.querySelector(selector);
   const fallback = window.RESCENE_SURVEY_RESULTS || null;
+  const I18N = window.RESCENE_SURVEY_I18N;
+  const t = (key) => I18N ? I18N.t(key) : key;
+  let state = null;
   const number = (value) => Number(value || 0).toLocaleString("ja-JP");
   const percent = (value) => `${Number(value || 0).toFixed(1).replace(/\.0$/, "")}%`;
   const dateTime = (value) => {
@@ -27,7 +30,7 @@
     $("#surveyResponseCount").textContent = number(campaign?.responseCount);
     $("#surveyLastSync").textContent = dateTime(payload.generatedAt);
     $("#surveyLastResponse").textContent = campaign?.lastResponseAt ? dateTime(campaign.lastResponseAt) : "—";
-    $("#surveyFullRankingTitle").textContent = campaign?.name ? `${campaign.name} 全曲ランキング` : "全曲ランキング";
+    $("#surveyFullRankingTitle").textContent = campaign?.name ? `${I18N ? I18N.campaignName(campaign.name) : campaign.name} ${t("fullRanking")}` : t("fullRanking");
     const back = $("#surveyBackButton");
     if (back) back.href = `survey.html?campaign=${encodeURIComponent(campaign?.name || "")}`;
     const host = $("#surveyFullRanking"), empty = $("#surveyRankingEmpty");
@@ -46,7 +49,7 @@
       const top = document.createElement("div"); top.className = "survey-rank-top";
       top.append(node("strong", "survey-rank-song", item.name || "—"));
       if (rankValue <= 5 && item.votes != null) {
-        top.append(node("span", "survey-rank-votes", `${number(item.votes)}票 · 選択率 ${percent(item.respondentRate)}`));
+        top.append(node("span", "survey-rank-votes", I18N ? I18N.votesRate(item.votes, percent(item.respondentRate)) : `${number(item.votes)}票 · 選択率 ${percent(item.respondentRate)}`));
       }
       body.append(top);
       if (rankValue <= 5 && item.votes != null) {
@@ -59,11 +62,13 @@
     });
   }
   function render(payload, config) {
+    state = { payload, config };
     const campaigns = Array.isArray(payload?.campaigns) ? payload.campaigns : [];
-    $("#surveyAutoUpdate").textContent = `${Number(config.updateIntervalMinutes || payload?.meta?.updateIntervalMinutes || 60)}分ごとに自動集計`;
-    if (!campaigns.length) { hidden($("#surveyLoading"), true); hidden($("#surveyDataError"), false); $("#surveyDataError").textContent = "まだ集計対象の回答がありません。"; return; }
+    const minutes = Number(config.updateIntervalMinutes || payload?.meta?.updateIntervalMinutes || 60);
+    $("#surveyAutoUpdate").textContent = I18N ? I18N.autoUpdate(minutes) : `${minutes}分ごとに自動集計`;
+    if (!campaigns.length) { hidden($("#surveyLoading"), true); hidden($("#surveyDataError"), false); $("#surveyDataError").textContent = t("noData"); return; }
     const selectWrap = $("#surveyCampaignWrap"), select = $("#surveyCampaign"); select.replaceChildren();
-    campaigns.forEach((item) => { const option = document.createElement("option"); option.value = item.name; option.textContent = item.name; select.append(option); });
+    campaigns.forEach((item) => { const option = document.createElement("option"); option.value = item.name; option.textContent = I18N ? I18N.campaignName(item.name) : item.name; select.append(option); });
     const requested = new URLSearchParams(location.search).get("campaign");
     const active = campaigns.find((item) => item.name === requested) || campaigns.find((item) => item.name === payload.activeCampaign) || campaigns[0];
     select.value = active.name; hidden(selectWrap, campaigns.length <= 1); campaign(active, payload);
@@ -81,9 +86,10 @@
       config = freshConfig || {}; payload = freshPayload || fallback;
     } catch (error) {
       try { config = await getJson("data/survey-config.json"); } catch {}
-      if (!payload) { hidden($("#surveyLoading"), true); hidden($("#surveyDataError"), false); $("#surveyDataError").textContent = "アンケート集計データを読み込めませんでした。時間をおいて再度お試しください。"; console.error(error); return; }
+      if (!payload) { hidden($("#surveyLoading"), true); hidden($("#surveyDataError"), false); $("#surveyDataError").textContent = t("loadError"); console.error(error); return; }
     }
     render(payload, config);
   }
+  document.addEventListener("rescene:language-changed", () => { if (state) render(state.payload, state.config); });
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", main, { once: true }) : main();
 })();
