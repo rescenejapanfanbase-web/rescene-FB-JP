@@ -1,83 +1,83 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T06:06:50.605Z",
+  "generatedAt": "2026-12-20T06:29:36.610Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 294,
-      "totalSelections": 840,
+      "responseCount": 296,
+      "totalSelections": 846,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T06:04:00.000Z",
+      "lastResponseAt": "2026-12-20T06:26:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 115,
-          "respondentRate": 39.1,
-          "selectionShare": 13.7
+          "votes": 117,
+          "respondentRate": 39.5,
+          "selectionShare": 13.8
         },
         {
           "name": "WITH",
           "votes": 92,
-          "respondentRate": 31.3,
-          "selectionShare": 11
+          "respondentRate": 31.1,
+          "selectionShare": 10.9
         },
         {
           "name": "LOVE ATTACK",
           "votes": 72,
-          "respondentRate": 24.5,
-          "selectionShare": 8.6
+          "respondentRate": 24.3,
+          "selectionShare": 8.5
         },
         {
           "name": "Runaway",
           "votes": 71,
-          "respondentRate": 24.1,
-          "selectionShare": 8.5
+          "respondentRate": 24,
+          "selectionShare": 8.4
         },
         {
           "name": "Pinball",
-          "votes": 68,
-          "respondentRate": 23.1,
-          "selectionShare": 8.1
+          "votes": 70,
+          "respondentRate": 23.6,
+          "selectionShare": 8.3
         }
       ],
       "fullRanking": [
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 115,
-          "respondentRate": 39.1,
-          "selectionShare": 13.7
+          "votes": 117,
+          "respondentRate": 39.5,
+          "selectionShare": 13.8
         },
         {
           "rank": 2,
           "name": "WITH",
           "votes": 92,
-          "respondentRate": 31.3,
-          "selectionShare": 11
+          "respondentRate": 31.1,
+          "selectionShare": 10.9
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
           "votes": 72,
-          "respondentRate": 24.5,
-          "selectionShare": 8.6
+          "respondentRate": 24.3,
+          "selectionShare": 8.5
         },
         {
           "rank": 4,
           "name": "Runaway",
           "votes": 71,
-          "respondentRate": 24.1,
-          "selectionShare": 8.5
+          "respondentRate": 24,
+          "selectionShare": 8.4
         },
         {
           "rank": 5,
           "name": "Pinball",
-          "votes": 68,
-          "respondentRate": 23.1,
-          "selectionShare": 8.1
+          "votes": 70,
+          "respondentRate": 23.6,
+          "selectionShare": 8.3
         },
         {
           "rank": 6,
@@ -93,11 +93,11 @@
         },
         {
           "rank": 9,
-          "name": "Pretty Girl"
+          "name": "Busy Boy"
         },
         {
           "rank": 10,
-          "name": "Busy Boy"
+          "name": "Pretty Girl"
         },
         {
           "rank": 11,
@@ -109,11 +109,11 @@
         },
         {
           "rank": 13,
-          "name": "Love Echo"
+          "name": "YoYo"
         },
         {
           "rank": 14,
-          "name": "YoYo"
+          "name": "Love Echo"
         },
         {
           "rank": 15,
@@ -187,6 +187,11 @@
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "Yoyoはデビュー曲の衝撃が忘れられない、pinballはMVの夏の終わりを感じる雰囲気が好きDeja vuは気づけば1番聞いている曲",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
         {
           "text": "メロがいい",
           "author": "匿名REMINE",
