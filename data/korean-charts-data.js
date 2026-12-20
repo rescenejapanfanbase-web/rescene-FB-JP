@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:43:12+09:00",
+  "generatedAt": "2026-12-20T18:19:38+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -2347,13 +2347,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-18T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-          "observations": 131
+          "lastObservedAt": "2026-12-19T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+          "observations": 132
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--bugs-daily.json"
     },
     {
@@ -2375,13 +2375,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-18T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-          "observations": 131
+          "lastObservedAt": "2026-12-19T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+          "observations": 132
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--bugs-daily.json"
     },
     {
@@ -2389,19 +2389,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "LOVE ATTACK",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 10,
+      "currentRank": 12,
       "previousRank": 10,
-      "movement": 0,
-      "movementType": "same",
+      "movement": -2,
+      "movementType": "down",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2024-09-22T00:00:00+09:00",
-      "lastChartedAt": "2026-12-18T00:00:00+09:00",
-      "chartDays": 445,
+      "lastChartedAt": "2026-12-19T00:00:00+09:00",
+      "chartDays": 446,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--bugs-daily.json"
     },
     {
@@ -2409,15 +2409,15 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pinball",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 90,
-      "previousRank": 85,
-      "movement": -5,
-      "movementType": "down",
+      "currentRank": 79,
+      "previousRank": 90,
+      "movement": 11,
+      "movementType": "up",
       "status": "in",
       "peakRank": 25,
       "firstChartedAt": "2026-07-20T00:00:00+09:00",
-      "lastChartedAt": "2026-12-18T00:00:00+09:00",
-      "chartDays": 134,
+      "lastChartedAt": "2026-12-19T00:00:00+09:00",
+      "chartDays": 135,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
@@ -2428,8 +2428,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--bugs-daily.json"
     },
     {
@@ -2451,13 +2451,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-18T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-          "observations": 131
+          "lastObservedAt": "2026-12-19T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+          "observations": 132
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--bugs-daily.json"
     },
     {
@@ -2465,19 +2465,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 29,
-      "previousRank": 28,
-      "movement": -1,
-      "movementType": "down",
+      "currentRank": 28,
+      "previousRank": 29,
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 5,
       "firstChartedAt": "2026-06-09T00:00:00+09:00",
-      "lastChartedAt": "2026-12-18T00:00:00+09:00",
-      "chartDays": 183,
+      "lastChartedAt": "2026-12-19T00:00:00+09:00",
+      "chartDays": 184,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--bugs-daily.json"
     },
     {
@@ -2499,13 +2499,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-18T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-          "observations": 131
+          "lastObservedAt": "2026-12-19T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+          "observations": 132
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--bugs-daily.json"
     },
     {
@@ -2527,13 +2527,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-18T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-          "observations": 131
+          "lastObservedAt": "2026-12-19T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+          "observations": 132
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--bugs-daily.json"
     },
     {
@@ -2555,13 +2555,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-18T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-          "observations": 131
+          "lastObservedAt": "2026-12-19T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+          "observations": 132
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--bugs-daily.json"
     },
     {
@@ -2569,19 +2569,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Runaway",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 94,
-      "previousRank": 92,
-      "movement": -2,
-      "movementType": "down",
+      "currentRank": 90,
+      "previousRank": 94,
+      "movement": 4,
+      "movementType": "up",
       "status": "in",
       "peakRank": 26,
       "firstChartedAt": "2026-06-08T00:00:00+09:00",
-      "lastChartedAt": "2026-12-18T00:00:00+09:00",
-      "chartDays": 184,
+      "lastChartedAt": "2026-12-19T00:00:00+09:00",
+      "chartDays": 185,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--bugs-daily.json"
     },
     {
@@ -2589,19 +2589,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 57,
-      "previousRank": 49,
-      "movement": -8,
-      "movementType": "down",
+      "currentRank": 41,
+      "previousRank": 57,
+      "movement": 16,
+      "movementType": "up",
       "status": "in",
       "peakRank": 9,
       "firstChartedAt": "2026-07-31T00:00:00+09:00",
-      "lastChartedAt": "2026-12-18T00:00:00+09:00",
-      "chartDays": 131,
+      "lastChartedAt": "2026-12-19T00:00:00+09:00",
+      "chartDays": 132,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--bugs-daily.json"
     },
     {
@@ -2609,15 +2609,15 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "With",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 7,
+      "currentRank": 6,
       "previousRank": 7,
-      "movement": 0,
-      "movementType": "same",
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-18T00:00:00+09:00",
-      "chartDays": 37,
+      "lastChartedAt": "2026-12-19T00:00:00+09:00",
+      "chartDays": 38,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
@@ -2628,8 +2628,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 11
         }
       ],
-      "lastCheckedAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--bugs-daily.json"
     },
     {
@@ -4201,17 +4201,17 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "Bugs Daily",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-19T18:10:18+09:00",
-      "lastSuccessAt": "2026-12-19T18:10:18+09:00",
-      "chartAt": "2026-12-18T00:00:00+09:00",
+      "lastAttemptAt": "2026-12-20T18:19:38+09:00",
+      "lastSuccessAt": "2026-12-20T18:19:38+09:00",
+      "chartAt": "2026-12-19T00:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
         "period": "daily",
         "sourceMode": "official-html",
-        "sourceUrl": "https://music.bugs.co.kr/chart/track/day/total?chartdate=20261218",
-        "nativeDate": "2026-12-18",
+        "sourceUrl": "https://music.bugs.co.kr/chart/track/day/total?chartdate=20261219",
+        "nativeDate": "2026-12-19",
         "publishedAt": "12:00 KST",
         "chartDateRule": "source-verified-previous-day",
         "total": 100
@@ -4220,10 +4220,10 @@ window.RESCENE_KOREAN_CHARTS = {
     "genie-daily": {
       "chartId": "genie-daily",
       "chartName": "Genie Daily",
-      "ok": true,
-      "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-19T18:10:18+09:00",
-      "error": "",
+      "ok": false,
+      "retainedPrevious": true,
+      "lastAttemptAt": "2026-12-20T18:19:38+09:00",
+      "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)> / URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)> / URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
       "lastSuccessAt": "2026-12-19T18:10:18+09:00",
       "chartAt": "2026-12-18T00:00:00+09:00",
       "itemCount": 200,
@@ -4255,8 +4255,8 @@ window.RESCENE_KOREAN_CHARTS = {
     "publishedSongs": 12,
     "chartCount": 10,
     "inChartCount": 51,
-    "freshSourceCount": 10,
-    "staleSourceCount": 0
+    "freshSourceCount": 9,
+    "staleSourceCount": 1
   },
   "notice": "Notion設定と最初の正常同期後に順位データが表示されます。",
   "configuration": {
