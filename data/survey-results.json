@@ -1,46 +1,46 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T10:01:55.483Z",
+  "generatedAt": "2026-12-20T12:00:41.899Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 311,
-      "totalSelections": 887,
+      "responseCount": 316,
+      "totalSelections": 900,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T09:32:00.000Z",
+      "lastResponseAt": "2026-12-20T11:42:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 123,
-          "respondentRate": 39.5,
-          "selectionShare": 13.9
+          "respondentRate": 38.9,
+          "selectionShare": 13.7
         },
         {
           "name": "WITH",
-          "votes": 98,
-          "respondentRate": 31.5,
-          "selectionShare": 11
+          "votes": 101,
+          "respondentRate": 32,
+          "selectionShare": 11.2
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 77,
-          "respondentRate": 24.8,
-          "selectionShare": 8.7
+          "votes": 79,
+          "respondentRate": 25,
+          "selectionShare": 8.8
         },
         {
           "name": "Pinball",
           "votes": 72,
-          "respondentRate": 23.2,
-          "selectionShare": 8.1
+          "respondentRate": 22.8,
+          "selectionShare": 8
         },
         {
           "name": "Runaway",
           "votes": 71,
-          "respondentRate": 22.8,
-          "selectionShare": 8
+          "respondentRate": 22.5,
+          "selectionShare": 7.9
         }
       ],
       "fullRanking": [
@@ -48,36 +48,36 @@
           "rank": 1,
           "name": "Deja Vu",
           "votes": 123,
-          "respondentRate": 39.5,
-          "selectionShare": 13.9
+          "respondentRate": 38.9,
+          "selectionShare": 13.7
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 98,
-          "respondentRate": 31.5,
-          "selectionShare": 11
+          "votes": 101,
+          "respondentRate": 32,
+          "selectionShare": 11.2
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 77,
-          "respondentRate": 24.8,
-          "selectionShare": 8.7
+          "votes": 79,
+          "respondentRate": 25,
+          "selectionShare": 8.8
         },
         {
           "rank": 4,
           "name": "Pinball",
           "votes": 72,
-          "respondentRate": 23.2,
-          "selectionShare": 8.1
+          "respondentRate": 22.8,
+          "selectionShare": 8
         },
         {
           "rank": 5,
           "name": "Runaway",
           "votes": 71,
-          "respondentRate": 22.8,
-          "selectionShare": 8
+          "respondentRate": 22.5,
+          "selectionShare": 7.9
         },
         {
           "rank": 6,
@@ -129,11 +129,11 @@
         },
         {
           "rank": 18,
-          "name": "Mood"
+          "name": "밤밤밤(BamBamBam)"
         },
         {
           "rank": 19,
-          "name": "밤밤밤(BamBamBam)"
+          "name": "Mood"
         },
         {
           "rank": 20,
@@ -141,31 +141,31 @@
         },
         {
           "rank": 21,
-          "name": "Lucky you"
-        },
-        {
-          "rank": 22,
-          "name": "MEME"
-        },
-        {
-          "rank": 23,
-          "name": "DRAGON"
-        },
-        {
-          "rank": 24,
           "name": "Going on"
         },
         {
+          "rank": 22,
+          "name": "Lucky you"
+        },
+        {
+          "rank": 23,
+          "name": "MEME"
+        },
+        {
+          "rank": 24,
+          "name": "DRAGON"
+        },
+        {
           "rank": 25,
-          "name": "Cotton Candy"
+          "name": "Hello XO"
         },
         {
           "rank": 26,
-          "name": "CRASH"
+          "name": "Cotton Candy"
         },
         {
           "rank": 27,
-          "name": "Hello XO"
+          "name": "CRASH"
         },
         {
           "rank": 28,
@@ -187,6 +187,21 @@
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "楽曲が天才過ぎる🥰",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
+        {
+          "text": "Busy boy、밤밤밤、Hello XOは名曲です。聞いてない方いたらマジで聞いてください。",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
+        {
+          "text": "Pretty girlはミナミの망살일 것 없죠の表情がネ申。withも歌い出しのミナミの表情と最後のミナミパートでぶっささり。going onは単純に曲が乗れすぎて一生聞けます！",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
         {
           "text": "最初の出だしに心を掴まれた",
           "author": "匿名REMINE",
