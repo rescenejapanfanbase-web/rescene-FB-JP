@@ -1,51 +1,197 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T01:10:44.345Z",
+  "generatedAt": "2026-12-20T02:35:41.057Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 253,
-      "totalSelections": 721,
+      "responseCount": 257,
+      "totalSelections": 733,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T01:09:00.000Z",
+      "lastResponseAt": "2026-12-20T02:33:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 90,
-          "respondentRate": 35.6,
-          "selectionShare": 12.5
+          "votes": 92,
+          "respondentRate": 35.8,
+          "selectionShare": 12.6
         },
         {
           "name": "WITH",
-          "votes": 79,
-          "respondentRate": 31.2,
-          "selectionShare": 11
+          "votes": 82,
+          "respondentRate": 31.9,
+          "selectionShare": 11.2
         },
         {
           "name": "Runaway",
-          "votes": 62,
+          "votes": 63,
           "respondentRate": 24.5,
           "selectionShare": 8.6
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 61,
+          "votes": 62,
           "respondentRate": 24.1,
           "selectionShare": 8.5
         },
         {
           "name": "Pinball",
-          "votes": 60,
+          "votes": 61,
           "respondentRate": 23.7,
           "selectionShare": 8.3
+        }
+      ],
+      "fullRanking": [
+        {
+          "rank": 1,
+          "name": "Deja Vu",
+          "votes": 92,
+          "respondentRate": 35.8,
+          "selectionShare": 12.6
+        },
+        {
+          "rank": 2,
+          "name": "WITH",
+          "votes": 82,
+          "respondentRate": 31.9,
+          "selectionShare": 11.2
+        },
+        {
+          "rank": 3,
+          "name": "Runaway",
+          "votes": 63,
+          "respondentRate": 24.5,
+          "selectionShare": 8.6
+        },
+        {
+          "rank": 4,
+          "name": "LOVE ATTACK",
+          "votes": 62,
+          "respondentRate": 24.1,
+          "selectionShare": 8.5
+        },
+        {
+          "rank": 5,
+          "name": "Pinball",
+          "votes": 61,
+          "respondentRate": 23.7,
+          "selectionShare": 8.3
+        },
+        {
+          "rank": 6,
+          "name": "Bloom"
+        },
+        {
+          "rank": 7,
+          "name": "백화요란(INSIDE OUT)"
+        },
+        {
+          "rank": 8,
+          "name": "Glow Up"
+        },
+        {
+          "rank": 9,
+          "name": "Busy Boy"
+        },
+        {
+          "rank": 10,
+          "name": "Pretty Girl"
+        },
+        {
+          "rank": 11,
+          "name": "UhUh"
+        },
+        {
+          "rank": 12,
+          "name": "In my lotion"
+        },
+        {
+          "rank": 13,
+          "name": "YoYo"
+        },
+        {
+          "rank": 14,
+          "name": "Love Echo"
+        },
+        {
+          "rank": 15,
+          "name": "MVP"
+        },
+        {
+          "rank": 16,
+          "name": "New World"
+        },
+        {
+          "rank": 17,
+          "name": "FINEST THING"
+        },
+        {
+          "rank": 18,
+          "name": "밤밤밤(BamBamBam)"
+        },
+        {
+          "rank": 19,
+          "name": "Heart Drop"
+        },
+        {
+          "rank": 20,
+          "name": "Mood"
+        },
+        {
+          "rank": 21,
+          "name": "Lucky you"
+        },
+        {
+          "rank": 22,
+          "name": "DRAGON"
+        },
+        {
+          "rank": 23,
+          "name": "Hello XO"
+        },
+        {
+          "rank": 24,
+          "name": "CRASH"
+        },
+        {
+          "rank": 25,
+          "name": "Cotton Candy"
+        },
+        {
+          "rank": 26,
+          "name": "Going on"
+        },
+        {
+          "rank": 27,
+          "name": "Higher"
+        },
+        {
+          "rank": 28,
+          "name": "MEME"
+        },
+        {
+          "rank": 29,
+          "name": "Counting Star"
+        },
+        {
+          "rank": 30,
+          "name": "고백주파수(Love Frequency)"
+        },
+        {
+          "rank": 31,
+          "name": "Magic"
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "リセンヌのコンセプトをがよく表現されている曲だから",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
         {
           "text": "最高",
           "author": "匿名REMINE",
@@ -145,6 +291,206 @@
           "text": "コンセプトが好き",
           "author": "匿名REMINE",
           "date": "2026-12-19"
+        },
+        {
+          "text": "Love echoはヤバい",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "withはRESCENEのデビューまでの道のりから今までの集大成みたいになっていて、感動するから。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "雰囲気が大好きだしみんなが可愛すぎる❤︎",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "LOVE ATTACKは私が曲を作る人ならこんな曲をリセンヌにプレゼントしたいなと思う曲です。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "Runawayはイントロから神",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENE大好き‼️‼️‼️‼️‼️",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "透明感がありながら程よい浮遊感もあって、綺麗でさわやかな清涼感ある楽曲だなと思ったからです。（Glow Up）クセになる軽めな中毒性と、どこまでも続いていきそうな重厚感あるベースと女の子の感情のようなものが入り混じったような楽曲だと感じるからです。（LOVE ATTACK）繰り返されるDeja Vuという言葉の中毒性と、心地よい水に浮かんでいるような感覚、暗すぎない空間で灯る薄めの炎のように儚い感じが大好きだからです。（Deja Vu））",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENEと言えばこの曲だから！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "in my lotionは“温度が変わった季節の合間鼻先に触れた懐かしさ”とか詩的な歌詞が良い。冷たい無機質だけど懐かしさみたいなものを感じるから好きです。bloomは最後の方のメイパート｢他の誰かと比べないで大丈夫｣みたいな歌詞がメイの声と相まって良すぎるしmvが、衣装がとにかく好みだから。runawayは個人的なイメージだけどresceneメンバーは寄宿学校の生徒っぽいなと思っていたのでmvが凄く好みでした。デジタルシングルなのが惜しいほど！withとのリミックスもめちゃくちゃ良かったです。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "南美のビジュがﾉﾑﾁｮｱ",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "ミナミペンです！Deja vuの学生ぽい雰囲気が今の自分にピッタリだなって",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "MVPは神",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "bloomが1番好き！派手な曲では無いけど、心が落ち着く個人的にk-pop史上一番の名曲！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "メイちゃんの声の良さが全面に出された1曲｡メイちゃんの優しい歌声が春の季節にピッタリ!もっと人気になって欲しい1曲です！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "With.loveattackで沢山売れたから！( ; ; )Pretty girlでカバーして沢山の人に聞いて貰えたから！！RESCENEが頑張ってた！！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "ミューバンでリセンヌ推しになりました！メジャー曲しかまだ知らないけど、グローバルファンサイトも加入したから単コンも行きたい！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENEって感じがするから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "受験生からしたらResceneの努力は尊敬できます。そんな中でもDeja vuは青春感があって最近の事が懐かしく感じる曲です。いい曲ばかりだし、メンバーも努力家なのでもっと国民的アイドルになっていって欲しいです！Resceneのおかげで日々頑張れています！Resceneファイティン！！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "Runawayのイントロに勝つKpop存在しないと思うから(超個人的)",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "らぶ",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "UhUhのクールな感じ、それとは反対に可愛らしさのあるDeja Vu、LIVちゃん推しになったGlow Upの3曲を選びました",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "やっぱりDeja Vu",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "この三曲でリセンヌを知ったから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "儚さがあってリズムに乗れる曲(聞いてていい匂いがする)",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "チャート逆走し始めた頃、ラジオで流れたGoing onでハマったから",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "MVP大好きです",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "全部好きで選べなかったけど、音と歌詞が好きなんです",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "YoYoという伝説の始まりの曲を知らないのは勿体無い！！あまりにも神秘的なサウンド、透き通るようなビジュアル、コンセプトまでどこを取っても良いし、他になかなか無いコンセプトなので最高です。もっと注目されてほしい…",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "リセンヌもともと気になってたんですけど、TMAのrunawayのパフォーマンスが美しすぎて完全に落ちました",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "平成感が良い！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "もはや私の人生曲",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "UhUhは曲はもちろんコレオも最高な至高の作品です",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "直球の頑張れ！じゃなく自分の価値は自分で認めてペースで進んでいこうみたいなメッセージが刺さります！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "バンバン本当に大好き、どうしてOSTどまりの曲なのか、OSTだとしてもどうしてもっとバズらなかったのか、、リマインになった人に是非聴いて欲しい曲",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "裏メロが大好きなので選びました！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "韓流全く興味無かったのに沼っちゃいました",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "声が活きてて、他のアイドルにはあまりない曲調",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENE の世界観を体現する代表曲TOP3だから。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENEを好きになった曲なので！デビュー前の苦労を載せたYouTube観てからこの曲を聴くと泣けてきます!もっともっと大物アティーストになる予感がします！応援しています！2月のソウルコン行ってきます😆🎵",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "yoyoとuhuhは特に素晴らしい",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
         }
       ]
     },
@@ -183,7 +529,124 @@
           "name": "Bloom",
           "votes": 32,
           "respondentRate": 16.7,
-          "selectionShare": 6
+          "selectionShare": 6.0
+        }
+      ],
+      "fullRanking": [
+        {
+          "rank": 1,
+          "name": "Deja Vu",
+          "votes": 88,
+          "respondentRate": 45.8,
+          "selectionShare": 16.5
+        },
+        {
+          "rank": 2,
+          "name": "LOVE ATTACK",
+          "votes": 43,
+          "respondentRate": 22.4,
+          "selectionShare": 8.1
+        },
+        {
+          "rank": 3,
+          "name": "Runaway",
+          "votes": 40,
+          "respondentRate": 20.8,
+          "selectionShare": 7.5
+        },
+        {
+          "rank": 4,
+          "name": "Cotton Candy",
+          "votes": 39,
+          "respondentRate": 20.3,
+          "selectionShare": 7.3
+        },
+        {
+          "rank": 5,
+          "name": "Bloom",
+          "votes": 32,
+          "respondentRate": 16.7,
+          "selectionShare": 6.0
+        },
+        {
+          "rank": 6,
+          "name": "Pinball"
+        },
+        {
+          "rank": 7,
+          "name": "Busy Boy"
+        },
+        {
+          "rank": 8,
+          "name": "Glow Up"
+        },
+        {
+          "rank": 9,
+          "name": "In my lotion"
+        },
+        {
+          "rank": 10,
+          "name": "New World"
+        },
+        {
+          "rank": 11,
+          "name": "UhUh"
+        },
+        {
+          "rank": 12,
+          "name": "YoYo"
+        },
+        {
+          "rank": 13,
+          "name": "Love Echo"
+        },
+        {
+          "rank": 14,
+          "name": "MVP"
+        },
+        {
+          "rank": 15,
+          "name": "Pretty Girl"
+        },
+        {
+          "rank": 16,
+          "name": "Hello XO"
+        },
+        {
+          "rank": 17,
+          "name": "Lucky you"
+        },
+        {
+          "rank": 18,
+          "name": "CRASH"
+        },
+        {
+          "rank": 19,
+          "name": "Counting Star"
+        },
+        {
+          "rank": 20,
+          "name": "밤밤밤(BamBamBam)"
+        },
+        {
+          "rank": 21,
+          "name": "Mood"
+        },
+        {
+          "rank": 22,
+          "name": "Heart Drop"
+        },
+        {
+          "rank": 23,
+          "name": "고백주파수(Love Frequency)"
+        },
+        {
+          "rank": 24,
+          "name": "Higher"
+        },
+        {
+          "rank": 25,
+          "name": "Going on"
         }
       ],
       "ratings": [],
@@ -288,6 +751,166 @@
           "text": "曲、振付け、最高！本当はもっともっと好きな曲ある(笑)",
           "author": "匿名REMINE",
           "date": "2026-08-16"
+        },
+        {
+          "text": "Every time I hear and watch the 'Deja Vu' MV, the song really makes me feel a pleasant nostalgia even though I don't have those memories in real life. Then about 'Crash', when listening to this song it feels like floating, it always gives me goosebumps! And lastly 'UhUh', I love the melodies in this song, it's really perfect. From instruments, backing vocals, to ad-libs, it's so beautiful. Unfortunately I can only choose 3, it's so hard to choose. Hahahaha",
+          "author": "匿名REMINE",
+          "date": "2026-08-16"
+        },
+        {
+          "text": "全員の歌唱力の高さと歌声を味わえる名曲だと思います。",
+          "author": "匿名REMINE",
+          "date": "2026-08-16"
+        },
+        {
+          "text": "メロディと歌声がとてもいいです(^^♪",
+          "author": "匿名REMINE",
+          "date": "2026-08-16"
+        },
+        {
+          "text": "RESCENEを詳しく知るきっかけの曲がGlow Upでした",
+          "author": "匿名REMINE",
+          "date": "2026-08-16"
+        },
+        {
+          "text": "独特の、少女の秘密の様な、儚げな雰囲気が最高！",
+          "author": "匿名REMINE",
+          "date": "2026-08-16"
+        },
+        {
+          "text": "YoYoとUhUhが始まりであり至高だから。未だに初めて聞いたときの衝撃を超えてない。",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "リセンヌを知る曲だったから",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "なんだかんだこれに戻ってきてしまう。",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "３つでは足りない！が神曲ばかりでしょ！",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "透明感があって儚く雰囲気が好きだから",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "Deja Vuこそが至高だと思います！",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "全部好きでこの３曲が、というのは難しい。一番好きなのは　Deja vu　で耳に残るテンポや歌詞が良く、MVともピッタリ合って、グループのイメージを一番体現していると思って好きてす。",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "好き好き大好き！",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "Deja Ve、あるはずの無い記憶まで呼び起こすノスタルジーを感じて、毎日聴いてます！ New World、等身大なRESCENEを感じられる良曲です！Bloom、Bloom～ah～の溜めてからの解放感が聴いてて気持ち良い！",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "Kruppom",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "全曲好きなんで選べない　が、あえて選ぶとすれば　この3曲。どの曲も　これぞリセンヌって感じ",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "Deja Vuは、良すぎる",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "Heart Dropはもっと評価されても良い曲。Instが好きすぎる",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "RunawayはRESCENEの曲の中でも一番好きな曲です！裏メロが綺麗で何度も聴きたくなって毎日聴いています。Bloomは第三世代のKPOPの曲のような雰囲気と、曲の始まりの部分がすごく好きです。Deja Vuは曲ももちろんですが、聴くとつい掛け声がしたくなります。ライブで聴きたい曲の一つです。",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "Deja Vuの二段階サビが大大大大大好きです💚",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "一番好きな曲「Deja Vu」は、どこか懐かしさを感じさせてくれる曲。東京の多摩地域で撮影されたMVにも親近感！",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "YoYo-音楽センスの塊みたいな曲。メロディーももちろんいいけど、後ろで鳴ってるシンセの音が神。オシャレがすぎます。",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "聴いてて落ち着くのに、歌にどこか強さがあって心の中で盛り上がれる歌で大好きです🥹でも全部良曲すぎて選べません😭",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "初めてのサノクで発狂しまくりました",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "東京タワーで生で聴いた時感動やばかった！",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "syndromeのリリースと車の納車の時期が被って、初めてのドライブのお供曲たち",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "生で聴くMVPがMVPです☺️",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "UhUh   華やかなメロディー、きらびやかなMV、あどけなくて可愛らしいビジュアルはまさに憧れ　　Deja Vu   私が知らなかっただけで、実はもっとずっと前からresceneは存在していたのかも、と思わせてくれる不思議な空気感とこの曲でしか感じられない心地よい湿度がお気に入り　　MVP   もっと多くの人に知られるべき隠れた名曲  みんなの音色がとっても美しく溶け込んでいて、遅めのテンポの中に確かにあるresceneらしさがすごく良い",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "本当に綺麗なメロディーで聞き心地が良すぎる。新しい世界で主人公になったような明るい気持ちになれる。",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "甘くて美味しい",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "全てメロディーが美しい",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
+        },
+        {
+          "text": "3つに絞れというのは酷だと思います",
+          "author": "匿名REMINE",
+          "date": "2026-08-15"
         }
       ]
     }

@@ -58,7 +58,7 @@
       ]
     }
   ],
-  "maxPublicComments": 20,
+  "maxPublicComments": 100,
   "excludeMarkers": [
     "[TEST]",
     "【TEST】"
@@ -71,5 +71,67 @@
       "name": "第2回 RESCENE好きな曲アンケート",
       "from": "2026-12-19T00:00:00+09:00"
     }
-  ]
+  ],
+  "campaignChoices": {
+    "第1回 RESCENE好きな曲アンケート": [
+      "YoYo",
+      "UhUh",
+      "Counting Star",
+      "Lucky you",
+      "LOVE ATTACK",
+      "New World",
+      "Pinball",
+      "CRASH",
+      "Glow Up",
+      "Going on",
+      "In my lotion",
+      "Cotton Candy",
+      "밤밤밤(BamBamBam)",
+      "Deja Vu",
+      "Mood",
+      "고백주파수(Love Frequency)",
+      "Heart Drop",
+      "Bloom",
+      "Love Echo",
+      "Hello XO",
+      "MVP",
+      "Higher",
+      "Busy Boy",
+      "Runaway",
+      "Pretty Girl"
+    ],
+    "第2回 RESCENE好きな曲アンケート": [
+      "YoYo",
+      "UhUh",
+      "Counting Star",
+      "Lucky you",
+      "LOVE ATTACK",
+      "New World",
+      "Pinball",
+      "CRASH",
+      "Glow Up",
+      "Going on",
+      "In my lotion",
+      "Cotton Candy",
+      "밤밤밤(BamBamBam)",
+      "Deja Vu",
+      "Mood",
+      "고백주파수(Love Frequency)",
+      "Heart Drop",
+      "Bloom",
+      "Love Echo",
+      "Hello XO",
+      "MVP",
+      "Higher",
+      "Busy Boy",
+      "Runaway",
+      "Pretty Girl",
+      "FINEST THING",
+      "WITH",
+      "백화요란(INSIDE OUT)",
+      "MEME",
+      "DRAGON",
+      "Magic"
+    ]
+  }
 }

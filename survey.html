@@ -86,12 +86,13 @@
   <div class="survey-data-message card" id="surveyDataError" hidden></div>
   <div class="survey-ranking" id="surveyRanking" aria-live="polite"></div>
   <div class="survey-data-message card" id="surveyRankingEmpty" hidden>まだランキングを表示できる回答がありません。</div>
+  <div class="survey-more-wrap"><a class="btn btn-primary survey-full-ranking-button" id="surveyFullRankingButton" href="survey-ranking.html">全曲ランキングを見る</a></div>
 </section>
 
 <section class="section" id="surveyRatingsSection" hidden aria-labelledby="surveyRatingsTitle"><div class="section-head"><div><span class="section-kicker">RATINGS</span><h2 class="section-title" id="surveyRatingsTitle">平均評価</h2></div></div><div class="survey-rating-grid" id="surveyRatings"></div></section>
 <section class="section" id="surveyMembersSection" hidden aria-labelledby="surveyMembersTitle"><div class="section-head"><div><span class="section-kicker">MEMBER PICK</span><h2 class="section-title" id="surveyMembersTitle">推しメンバー</h2></div></div><div class="survey-member-list" id="surveyMembers"></div></section>
-<section class="section" id="surveyCommentsSection" hidden aria-labelledby="surveyCommentsTitle"><div class="section-head"><div><span class="section-kicker">REMINE VOICE</span><h2 class="section-title" id="surveyCommentsTitle">みんなのコメント</h2></div><p class="section-note">「サイト掲載許可」がONの回答のみ掲載します。</p></div><div class="survey-comments" id="surveyComments"></div></section>
-<section class="section" aria-labelledby="surveyMethodTitle"><div class="section-head"><div><span class="section-kicker">ABOUT RESULTS</span><h2 class="section-title" id="surveyMethodTitle">集計について</h2></div></div><div class="card survey-method-card"><p><strong>ランキング：</strong>アンケートで選ばれた項目を1件につき1票として集計し、得票数上位5件を掲載しています。「選択率」は回答者のうち何%がその項目を選んだかを表します。</p><p><strong>コメント：</strong>自由コメントは「サイト掲載許可」がある回答のみ掲載しています。</p><p><strong>更新：</strong>結果は定期的に集計・更新しています。回答後、反映まで時間がかかる場合があります。</p></div></section>
+<section class="section" id="surveyCommentsSection" hidden aria-labelledby="surveyCommentsTitle"><div class="section-head"><div><span class="section-kicker">REMINE VOICE</span><h2 class="section-title" id="surveyCommentsTitle">みんなのコメント</h2></div><p class="section-note">「サイト掲載許可」がONの回答のみ掲載します。</p></div><div class="survey-comments" id="surveyComments"></div><div class="survey-more-wrap" id="surveyCommentsMoreWrap" hidden><button class="btn survey-more-button" id="surveyCommentsMore" type="button">もっと見る</button></div></section>
+<section class="section" aria-labelledby="surveyMethodTitle"><div class="section-head"><div><span class="section-kicker">ABOUT RESULTS</span><h2 class="section-title" id="surveyMethodTitle">集計について</h2></div></div><div class="card survey-method-card"><p><strong>ランキング：</strong>アンケートで選ばれた項目を1件につき1票として集計し、得票数上位5件を掲載しています。「選択率」は回答者のうち何%がその項目を選んだかを表します。全曲の順位は「全曲ランキングを見る」から確認できます（票数・選択率は5位までの表示です）。</p><p><strong>コメント：</strong>自由コメントは「サイト掲載許可」がある回答のみ掲載しています。</p><p><strong>更新：</strong>結果は定期的に集計・更新しています。回答後、反映まで時間がかかる場合があります。</p></div></section>
 </main>
 
 <!-- SITE-FOOTER-START -->

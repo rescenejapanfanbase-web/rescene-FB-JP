@@ -157,7 +157,7 @@ for (const page of pages) {
   if (permissionField && propCheckbox(properties[permissionField])) {
     const comment = firstText(properties, config.commentFieldCandidates || ["テキスト", "自由コメント", "コメント", "感想"]);
     // コメント未入力で掲載許可だけONの場合に付く「新規送信」はコメントとして掲載しない
-    if (comment && comment.trim() !== "新規送信") {
+    if (comment && comment.trim() !== "新規送信" && comment.trim() !== "New submission") {
       const author = firstText(properties, config.authorFieldCandidates || ["ニックネーム", "回答者名"]) || "匿名REMINE";
       campaign.publicComments.push({ text: comment, author, date: responseIso ? responseIso.slice(0, 10) : "", createdAt: responseIso });
     }
@@ -169,11 +169,25 @@ if (campaigns.size === 0) {
 }
 
 const publicCampaigns = [...campaigns.values()].map((campaign) => {
-  const ranking = [...campaign.songVotes.entries()].map(([name, votes]) => ({
+  const sortedSongs = [...campaign.songVotes.entries()].map(([name, votes]) => ({
     name, votes,
     respondentRate: campaign.responseCount ? round((votes / campaign.responseCount) * 100, 1) : 0,
     selectionShare: campaign.totalSelections ? round((votes / campaign.totalSelections) * 100, 1) : 0,
-  })).sort((a, b) => b.votes - a.votes || a.name.localeCompare(b.name, "ja")).slice(0, 5);
+  })).sort((a, b) => b.votes - a.votes || a.name.localeCompare(b.name, "ja"));
+  const ranking = sortedSongs.slice(0, 5);
+  // 全曲ランキング: configの選択肢リスト（0票含む）と実際に票が入った曲を合わせる。
+  // 票数・選択率は5位までだけ公開し、6位以降は順位と曲名のみ（票数が分かる値を生成データに含めない）。
+  const choices = Array.isArray(config.campaignChoices?.[campaign.name]) ? config.campaignChoices[campaign.name] : [];
+  const votedNames = new Set(sortedSongs.map((item) => item.name));
+  const zeroVoteSongs = [...new Set(choices.map((name) => String(name || "").trim()).filter(Boolean))]
+    .filter((name) => !votedNames.has(name))
+    .sort((a, b) => a.localeCompare(b, "ja"))
+    .map((name) => ({ name, votes: 0, respondentRate: 0, selectionShare: 0 }));
+  const fullRanking = [...sortedSongs, ...zeroVoteSongs].map((item, index) => (
+    index < 5
+      ? { rank: index + 1, name: item.name, votes: item.votes, respondentRate: item.respondentRate, selectionShare: item.selectionShare }
+      : { rank: index + 1, name: item.name }
+  ));
   const ratings = [...campaign.ratingValues.values()].map((rating) => ({
     key: rating.key,
     label: rating.label,
@@ -187,7 +201,7 @@ const publicCampaigns = [...campaigns.values()].map((campaign) => {
     share: memberTotal ? round((votes / memberTotal) * 100, 1) : 0,
   })).sort((a, b) => b.votes - a.votes || a.name.localeCompare(b.name, "ja"));
   const publicComments = [...campaign.publicComments].sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt))).slice(0, Number(config.maxPublicComments || 20)).map(({ createdAt, ...comment }) => comment);
-  return { name: campaign.name, responseCount: campaign.responseCount, totalSelections: campaign.totalSelections, firstResponseAt: campaign.firstResponseAt, lastResponseAt: campaign.lastResponseAt, ranking, ratings, memberDistribution, publicComments };
+  return { name: campaign.name, responseCount: campaign.responseCount, totalSelections: campaign.totalSelections, firstResponseAt: campaign.firstResponseAt, lastResponseAt: campaign.lastResponseAt, ranking, fullRanking, ratings, memberDistribution, publicComments };
 }).sort((a, b) => String(b.lastResponseAt || "").localeCompare(String(a.lastResponseAt || "")) || a.name.localeCompare(b.name, "ja"));
 
 const configuredActive = String(config.activeCampaign || "").trim();

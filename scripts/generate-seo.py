@@ -142,6 +142,14 @@ PAGE_META = {
         "priority": "0.7",
         "changefreq": "hourly",
     },
+    "survey-ranking.html": {
+        "title": f"全曲ランキング | {SITE_NAME}",
+        "description": "RESCENE JAPAN FANBASEの好きな曲アンケート全曲ランキングです。票数・選択率は5位まで表示します。",
+        "image": "assets/group/rescene-group.jpg",
+        "label": "FULL RANKING",
+        "priority": "0.6",
+        "changefreq": "hourly",
+    },
     "streaming.html": {
         "title": f"ストリーミングガイド | {SITE_NAME}",
         "description": "YouTube、Spotify、Apple Music、Stationhead、TikTokなどでRESCENEを応援する方法を案内します。",

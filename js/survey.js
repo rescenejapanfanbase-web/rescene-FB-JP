@@ -68,15 +68,28 @@ body.append(top, track); row.append(rank, body); host.append(row);
       row.append(top, track); host.append(row);
     });
   }
+  const COMMENTS_INITIAL = 5, COMMENTS_STEP = 10;
+  let commentsShown = COMMENTS_INITIAL;
   function comments(campaign) {
     const section = $("#surveyCommentsSection"), host = $("#surveyComments"); host.replaceChildren();
     const rows = Array.isArray(campaign?.publicComments) ? campaign.publicComments : [];
     hidden(section, rows.length === 0);
-    rows.forEach((item) => {
+    rows.slice(0, commentsShown).forEach((item) => {
       const card = document.createElement("article"); card.className = "card survey-comment-card";
       const meta = document.createElement("div"); meta.className = "survey-comment-meta"; meta.append(node("strong", "", item.author || "匿名REMINE"), node("span", "", item.date || ""));
       card.append(node("p", "survey-comment-text", item.text || ""), meta); host.append(card);
     });
+    const wrap = $("#surveyCommentsMoreWrap"), button = $("#surveyCommentsMore");
+    if (!wrap || !button) return;
+    const remaining = rows.length - commentsShown;
+    hidden(wrap, rows.length <= COMMENTS_INITIAL);
+    if (remaining > 0) {
+      button.textContent = `もっと見る（あと${number(remaining)}件）`;
+      button.onclick = () => { commentsShown += COMMENTS_STEP; comments(campaign); window.dispatchEvent(new CustomEvent("rescene:content-rendered")); };
+    } else {
+      button.textContent = "閉じる";
+      button.onclick = () => { commentsShown = COMMENTS_INITIAL; comments(campaign); window.dispatchEvent(new CustomEvent("rescene:content-rendered")); };
+    }
   }
   function campaign(campaign, config, payload) {
     $("#surveyResponseCount").textContent = number(campaign?.responseCount);
@@ -84,6 +97,9 @@ $("#surveyLastSync").textContent = dateTime(payload.generatedAt);
     $("#surveyLastResponse").textContent = campaign?.lastResponseAt ? dateTime(campaign.lastResponseAt) : "—";
     $("#surveyRankingTitle").textContent = config.rankingTitle || "結果ランキング";
     $("#surveyRankingDescription").textContent = config.rankingDescription || "回答者が選択した項目を集計しています。";
+    const fullButton = $("#surveyFullRankingButton");
+    if (fullButton) fullButton.href = `survey-ranking.html?campaign=${encodeURIComponent(campaign?.name || "")}`;
+    commentsShown = COMMENTS_INITIAL;
     ranking(campaign, config); ratings(campaign); members(campaign); comments(campaign);
   }
   function form(config) {
@@ -100,7 +116,8 @@ $("#surveyLastSync").textContent = dateTime(payload.generatedAt);
     if (!campaigns.length) { hidden($("#surveyLoading"), true); hidden($("#surveyDataError"), false); $("#surveyDataError").textContent = "まだ集計対象の回答がありません。"; return; }
     const selectWrap = $("#surveyCampaignWrap"), select = $("#surveyCampaign"); select.replaceChildren();
     campaigns.forEach((item) => { const option = document.createElement("option"); option.value = item.name; option.textContent = item.name; select.append(option); });
-    const active = campaigns.find((item) => item.name === payload.activeCampaign) || campaigns[0]; select.value = active.name; hidden(selectWrap, campaigns.length <= 1); campaign(active, config, payload);
+    const requested = new URLSearchParams(location.search).get("campaign");
+    const active = campaigns.find((item) => item.name === requested) || campaigns.find((item) => item.name === payload.activeCampaign) || campaigns[0]; select.value = active.name; hidden(selectWrap, campaigns.length <= 1); campaign(active, config, payload);
     select.addEventListener("change", () => { campaign(campaigns.find((item) => item.name === select.value) || campaigns[0], config, payload); window.dispatchEvent(new CustomEvent("rescene:content-rendered")); });
     hidden($("#surveyLoading"), true); window.dispatchEvent(new CustomEvent("rescene:content-rendered"));
   }
