@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T07:00:16+09:00",
+  "generatedAt": "2026-12-20T09:47:52+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -1097,13 +1097,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1026
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1027
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--genie.json"
     },
     {
@@ -1125,13 +1125,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1026
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1027
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--genie.json"
     },
     {
@@ -1139,19 +1139,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "LOVE ATTACK",
       "chartId": "genie",
       "chartName": "Genie Real-time",
-      "currentRank": 32,
-      "previousRank": 33,
-      "movement": 1,
+      "currentRank": 12,
+      "previousRank": 32,
+      "movement": 20,
       "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2024-09-18T23:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 495,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--genie.json"
     },
     {
@@ -1159,14 +1159,14 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pinball",
       "chartId": "genie",
       "chartName": "Genie Real-time",
-      "currentRank": 198,
-      "previousRank": 164,
-      "movement": -34,
-      "movementType": "down",
+      "currentRank": 164,
+      "previousRank": 198,
+      "movement": 34,
+      "movementType": "up",
       "status": "in",
       "peakRank": 78,
       "firstChartedAt": "2026-07-15T09:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 149,
       "outOfChartCount": 42,
       "outOfChartHistory": [
@@ -1311,8 +1311,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--genie.json"
     },
     {
@@ -1334,13 +1334,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1026
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1027
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--genie.json"
     },
     {
@@ -1348,19 +1348,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "genie",
       "chartName": "Genie Real-time",
-      "currentRank": 53,
-      "previousRank": 44,
-      "movement": -9,
-      "movementType": "down",
+      "currentRank": 48,
+      "previousRank": 53,
+      "movement": 5,
+      "movementType": "up",
       "status": "in",
       "peakRank": 7,
       "firstChartedAt": "2026-06-08T08:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 196,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--genie.json"
     },
     {
@@ -1382,13 +1382,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1026
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1027
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--genie.json"
     },
     {
@@ -1410,13 +1410,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1026
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1027
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--genie.json"
     },
     {
@@ -1438,13 +1438,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1026
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1027
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--genie.json"
     },
     {
@@ -1599,13 +1599,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-18T09:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 11
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 12
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--genie.json"
     },
     {
@@ -1613,19 +1613,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "genie",
       "chartName": "Genie Real-time",
-      "currentRank": 60,
-      "previousRank": 43,
-      "movement": -17,
-      "movementType": "down",
+      "currentRank": 50,
+      "previousRank": 60,
+      "movement": 10,
+      "movementType": "up",
       "status": "in",
       "peakRank": 4,
       "firstChartedAt": "2026-07-08T19:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 166,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--genie.json"
     },
     {
@@ -1633,14 +1633,14 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "With",
       "chartId": "genie",
       "chartName": "Genie Real-time",
-      "currentRank": 33,
-      "previousRank": 32,
-      "movement": -1,
-      "movementType": "down",
+      "currentRank": 16,
+      "previousRank": 33,
+      "movement": 17,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-11-03T23:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 48,
       "outOfChartCount": 1,
       "outOfChartHistory": [
@@ -1652,8 +1652,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 82
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--genie.json"
     },
     {
@@ -1979,13 +1979,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T01:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T03:16:22+09:00",
-          "observations": 856
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 857
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--bugs.json"
     },
     {
@@ -2007,13 +2007,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T01:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T03:16:22+09:00",
-          "observations": 856
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 857
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--bugs.json"
     },
     {
@@ -2021,19 +2021,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "LOVE ATTACK",
       "chartId": "bugs",
       "chartName": "Bugs Real-time",
-      "currentRank": 11,
+      "currentRank": 7,
       "previousRank": 11,
-      "movement": 0,
-      "movementType": "same",
+      "movement": 4,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2024-09-22T22:00:00+09:00",
-      "lastChartedAt": "2026-12-20T01:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 477,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--bugs.json"
     },
     {
@@ -2041,14 +2041,14 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pinball",
       "chartId": "bugs",
       "chartName": "Bugs Real-time",
-      "currentRank": 60,
+      "currentRank": 67,
       "previousRank": 60,
-      "movement": 0,
-      "movementType": "same",
+      "movement": -7,
+      "movementType": "down",
       "status": "in",
       "peakRank": 18,
       "firstChartedAt": "2026-07-13T09:00:00+09:00",
-      "lastChartedAt": "2026-12-20T01:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 157,
       "outOfChartCount": 6,
       "outOfChartHistory": [
@@ -2095,8 +2095,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--bugs.json"
     },
     {
@@ -2118,13 +2118,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T01:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T03:16:22+09:00",
-          "observations": 856
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 857
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--bugs.json"
     },
     {
@@ -2132,19 +2132,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "bugs",
       "chartName": "Bugs Real-time",
-      "currentRank": 32,
+      "currentRank": 27,
       "previousRank": 32,
-      "movement": 0,
-      "movementType": "same",
+      "movement": 5,
+      "movementType": "up",
       "status": "in",
       "peakRank": 2,
       "firstChartedAt": "2026-06-05T21:00:00+09:00",
-      "lastChartedAt": "2026-12-20T01:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 197,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--bugs.json"
     },
     {
@@ -2166,13 +2166,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T01:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T03:16:22+09:00",
-          "observations": 856
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 857
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--bugs.json"
     },
     {
@@ -2194,13 +2194,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T01:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T03:16:22+09:00",
-          "observations": 856
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 857
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--bugs.json"
     },
     {
@@ -2222,13 +2222,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T01:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T03:16:22+09:00",
-          "observations": 856
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 857
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--bugs.json"
     },
     {
@@ -2236,14 +2236,14 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Runaway",
       "chartId": "bugs",
       "chartName": "Bugs Real-time",
-      "currentRank": 72,
+      "currentRank": 94,
       "previousRank": 72,
-      "movement": 0,
-      "movementType": "same",
+      "movement": -22,
+      "movementType": "down",
       "status": "in",
       "peakRank": 14,
       "firstChartedAt": "2026-06-05T09:00:00+09:00",
-      "lastChartedAt": "2026-12-20T01:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 198,
       "outOfChartCount": 4,
       "outOfChartHistory": [
@@ -2276,8 +2276,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--bugs.json"
     },
     {
@@ -2285,19 +2285,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "bugs",
       "chartName": "Bugs Real-time",
-      "currentRank": 57,
+      "currentRank": 44,
       "previousRank": 57,
-      "movement": 0,
-      "movementType": "same",
+      "movement": 13,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-07-08T19:00:00+09:00",
-      "lastChartedAt": "2026-12-20T01:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 166,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--bugs.json"
     },
     {
@@ -2305,14 +2305,14 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "With",
       "chartId": "bugs",
       "chartName": "Bugs Real-time",
-      "currentRank": 7,
+      "currentRank": 6,
       "previousRank": 7,
-      "movement": 0,
-      "movementType": "same",
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-11-03T23:00:00+09:00",
-      "lastChartedAt": "2026-12-20T01:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 48,
       "outOfChartCount": 1,
       "outOfChartHistory": [
@@ -2324,8 +2324,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 70
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--bugs.json"
     },
     {
@@ -2651,13 +2651,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1029
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1030
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--flo.json"
     },
     {
@@ -2679,13 +2679,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1029
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1030
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--flo.json"
     },
     {
@@ -2693,19 +2693,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "LOVE ATTACK",
       "chartId": "flo",
       "chartName": "FLO Chart",
-      "currentRank": 15,
-      "previousRank": 13,
-      "movement": -2,
+      "currentRank": 29,
+      "previousRank": 15,
+      "movement": -14,
       "movementType": "down",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2024-10-08T20:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 336,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--flo.json"
     },
     {
@@ -2769,13 +2769,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-08T16:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 31
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 32
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--flo.json"
     },
     {
@@ -2797,13 +2797,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1029
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1030
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--flo.json"
     },
     {
@@ -2811,19 +2811,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "flo",
       "chartName": "FLO Chart",
-      "currentRank": 50,
-      "previousRank": 43,
-      "movement": -7,
-      "movementType": "down",
+      "currentRank": 49,
+      "previousRank": 50,
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 5,
       "firstChartedAt": "2026-06-15T09:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 189,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--flo.json"
     },
     {
@@ -2845,13 +2845,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1029
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1030
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--flo.json"
     },
     {
@@ -2873,13 +2873,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1029
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1030
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--flo.json"
     },
     {
@@ -2901,13 +2901,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T21:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 1029
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 1030
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--flo.json"
     },
     {
@@ -2943,13 +2943,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-11-28T19:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-20T07:00:00+09:00",
-          "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-          "observations": 65
+          "lastObservedAt": "2026-12-20T09:00:00+09:00",
+          "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+          "observations": 66
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--flo.json"
     },
     {
@@ -2957,19 +2957,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "flo",
       "chartName": "FLO Chart",
-      "currentRank": 54,
-      "previousRank": 48,
-      "movement": -6,
+      "currentRank": 56,
+      "previousRank": 54,
+      "movement": -2,
       "movementType": "down",
       "status": "in",
       "peakRank": 4,
       "firstChartedAt": "2026-07-09T01:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 165,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--flo.json"
     },
     {
@@ -2977,14 +2977,14 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "With",
       "chartId": "flo",
       "chartName": "FLO Chart",
-      "currentRank": 17,
-      "previousRank": 15,
-      "movement": -2,
+      "currentRank": 30,
+      "previousRank": 17,
+      "movement": -13,
       "movementType": "down",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-11-03T23:00:00+09:00",
-      "lastChartedAt": "2026-12-20T07:00:00+09:00",
+      "lastChartedAt": "2026-12-20T09:00:00+09:00",
       "chartDays": 48,
       "outOfChartCount": 1,
       "outOfChartHistory": [
@@ -2996,8 +2996,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 82
         }
       ],
-      "lastCheckedAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastCheckedAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--flo.json"
     },
     {
@@ -4065,9 +4065,9 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "FLO Chart",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-20T07:00:16+09:00",
-      "lastSuccessAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastAttemptAt": "2026-12-20T09:47:52+09:00",
+      "lastSuccessAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 4,
       "error": "",
@@ -4080,27 +4080,27 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "Bugs Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-20T07:00:16+09:00",
-      "lastSuccessAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T01:00:00+09:00",
+      "lastAttemptAt": "2026-12-20T09:47:52+09:00",
+      "lastSuccessAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
-        "nativeTime": "1797696000000"
+        "nativeTime": "1797724800000"
       }
     },
     "melon": {
       "chartId": "melon",
       "chartName": "Melon TOP100",
-      "ok": true,
-      "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-20T07:00:16+09:00",
+      "ok": false,
+      "retainedPrevious": true,
+      "lastAttemptAt": "2026-12-20T09:47:52+09:00",
       "lastSuccessAt": "2026-12-20T07:00:16+09:00",
       "chartAt": "2026-12-20T07:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
-      "error": "",
+      "error": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>",
       "metadata": {
         "nativeDay": "2026.12.20",
         "nativeHour": "07:00"
@@ -4111,14 +4111,14 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "Genie Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-20T07:00:16+09:00",
-      "lastSuccessAt": "2026-12-20T07:00:16+09:00",
-      "chartAt": "2026-12-20T07:00:00+09:00",
+      "lastAttemptAt": "2026-12-20T09:47:52+09:00",
+      "lastSuccessAt": "2026-12-20T09:47:52+09:00",
+      "chartAt": "2026-12-20T09:00:00+09:00",
       "itemCount": 200,
       "matchedCount": 5,
       "error": "",
       "metadata": {
-        "nativeTime": "07:00"
+        "nativeTime": "09:00"
       }
     },
     "vibe": {
@@ -4255,8 +4255,8 @@ window.RESCENE_KOREAN_CHARTS = {
     "publishedSongs": 12,
     "chartCount": 10,
     "inChartCount": 51,
-    "freshSourceCount": 10,
-    "staleSourceCount": 0
+    "freshSourceCount": 9,
+    "staleSourceCount": 1
   },
   "notice": "Notion設定と最初の正常同期後に順位データが表示されます。",
   "configuration": {
