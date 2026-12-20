@@ -1,44 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T02:39:34.808Z",
+  "generatedAt": "2026-12-20T04:22:31.076Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 257,
-      "totalSelections": 733,
-      "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T02:33:00.000Z",
+      "responseCount": 274,
+      "totalSelections": 782,
+      "firstResponseAt": "2026-12-19T02:13:08.929Z",
+      "lastResponseAt": "2026-12-20T04:22:15.455Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 92,
-          "respondentRate": 35.8,
-          "selectionShare": 12.6
+          "votes": 104,
+          "respondentRate": 38,
+          "selectionShare": 13.3
         },
         {
           "name": "WITH",
-          "votes": 82,
-          "respondentRate": 31.9,
-          "selectionShare": 11.2
+          "votes": 84,
+          "respondentRate": 30.7,
+          "selectionShare": 10.7
         },
         {
-          "name": "Runaway",
-          "votes": 63,
+          "name": "LOVE ATTACK",
+          "votes": 67,
           "respondentRate": 24.5,
           "selectionShare": 8.6
         },
         {
-          "name": "LOVE ATTACK",
-          "votes": 62,
+          "name": "Runaway",
+          "votes": 66,
           "respondentRate": 24.1,
-          "selectionShare": 8.5
+          "selectionShare": 8.4
         },
         {
           "name": "Pinball",
-          "votes": 61,
+          "votes": 65,
           "respondentRate": 23.7,
           "selectionShare": 8.3
         }
@@ -47,35 +47,35 @@
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 92,
-          "respondentRate": 35.8,
-          "selectionShare": 12.6
+          "votes": 104,
+          "respondentRate": 38,
+          "selectionShare": 13.3
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 82,
-          "respondentRate": 31.9,
-          "selectionShare": 11.2
+          "votes": 84,
+          "respondentRate": 30.7,
+          "selectionShare": 10.7
         },
         {
           "rank": 3,
-          "name": "Runaway",
-          "votes": 63,
+          "name": "LOVE ATTACK",
+          "votes": 67,
           "respondentRate": 24.5,
           "selectionShare": 8.6
         },
         {
           "rank": 4,
-          "name": "LOVE ATTACK",
-          "votes": 62,
+          "name": "Runaway",
+          "votes": 66,
           "respondentRate": 24.1,
-          "selectionShare": 8.5
+          "selectionShare": 8.4
         },
         {
           "rank": 5,
           "name": "Pinball",
-          "votes": 61,
+          "votes": 65,
           "respondentRate": 23.7,
           "selectionShare": 8.3
         },
@@ -109,11 +109,11 @@
         },
         {
           "rank": 13,
-          "name": "YoYo"
+          "name": "Love Echo"
         },
         {
           "rank": 14,
-          "name": "Love Echo"
+          "name": "YoYo"
         },
         {
           "rank": 15,
@@ -133,11 +133,11 @@
         },
         {
           "rank": 19,
-          "name": "Heart Drop"
+          "name": "Mood"
         },
         {
           "rank": 20,
-          "name": "Mood"
+          "name": "Heart Drop"
         },
         {
           "rank": 21,
@@ -153,7 +153,7 @@
         },
         {
           "rank": 24,
-          "name": "CRASH"
+          "name": "MEME"
         },
         {
           "rank": 25,
@@ -161,19 +161,19 @@
         },
         {
           "rank": 26,
-          "name": "Going on"
+          "name": "Counting Star"
         },
         {
           "rank": 27,
-          "name": "Higher"
+          "name": "CRASH"
         },
         {
           "rank": 28,
-          "name": "MEME"
+          "name": "Going on"
         },
         {
           "rank": 29,
-          "name": "Counting Star"
+          "name": "Higher"
         },
         {
           "rank": 30,
@@ -187,6 +187,11 @@
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "ドミュズの音がするから‼️",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
         {
           "text": "リセンヌのコンセプトをがよく表現されている曲だから",
           "author": "匿名REMINE",
@@ -278,7 +283,7 @@
           "date": "2026-12-19"
         },
         {
-          "text": "Higherは本当にかっこよすぎて大好き<3",
+          "text": "Higherは本当にかっこよすぎて大好き\\<3",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
@@ -493,8 +498,8 @@
       "name": "第1回 RESCENE好きな曲アンケート",
       "responseCount": 192,
       "totalSelections": 532,
-      "firstResponseAt": "2026-08-15T12:53:00.000Z",
-      "lastResponseAt": "2026-10-26T12:44:00.000Z",
+      "firstResponseAt": "2026-08-15T12:53:28.551Z",
+      "lastResponseAt": "2026-10-26T12:44:59.134Z",
       "ranking": [
         {
           "name": "Deja Vu",
@@ -524,7 +529,7 @@
           "name": "Bloom",
           "votes": 32,
           "respondentRate": 16.7,
-          "selectionShare": 6.0
+          "selectionShare": 6
         }
       ],
       "fullRanking": [
@@ -561,7 +566,7 @@
           "name": "Bloom",
           "votes": 32,
           "respondentRate": 16.7,
-          "selectionShare": 6.0
+          "selectionShare": 6
         },
         {
           "rank": 6,
@@ -758,7 +763,7 @@
           "date": "2026-08-16"
         },
         {
-          "text": "メロディと歌声がとてもいいです(^^♪",
+          "text": "メロディと歌声がとてもいいです(\\^\\^♪",
           "author": "匿名REMINE",
           "date": "2026-08-16"
         },
