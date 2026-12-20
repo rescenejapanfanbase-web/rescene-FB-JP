@@ -10189,6 +10189,11 @@
       "chartAt": "2026-12-21T03:00:00+09:00",
       "checkedAt": "2026-12-21T03:38:49+09:00",
       "rank": null
+    },
+    {
+      "chartAt": "2026-12-21T06:00:00+09:00",
+      "checkedAt": "2026-12-21T06:27:45+09:00",
+      "rank": null
     }
   ],
   "outOfChartHistory": [
@@ -10356,12 +10361,12 @@
     {
       "startAt": "2026-12-18T09:00:00+09:00",
       "endAt": "",
-      "lastObservedAt": "2026-12-21T03:00:00+09:00",
-      "lastCheckedAt": "2026-12-21T03:38:49+09:00",
-      "observations": 17
+      "lastObservedAt": "2026-12-21T06:00:00+09:00",
+      "lastCheckedAt": "2026-12-21T06:27:45+09:00",
+      "observations": 18
     }
   ],
-  "generatedAt": "2026-12-21T03:38:49+09:00",
+  "generatedAt": "2026-12-21T06:27:45+09:00",
   "summary": {
     "peakRank": 104,
     "firstChartedAt": "2026-06-08T08:00:00+09:00",
@@ -10369,7 +10374,7 @@
     "chartDays": 179,
     "currentRank": null,
     "status": "out",
-    "pointCount": 1538
+    "pointCount": 1539
   },
   "sources": [
     {
