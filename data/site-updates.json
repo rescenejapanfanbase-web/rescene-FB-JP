@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:01:57.737561+00:00",
+  "generatedAt": "2026-12-20T12:02:07.290322+00:00",
   "items": [
     {
       "date": "2026-12-20",
@@ -87,7 +87,7 @@
       "date": "2026-12-20",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "e8b164d",
+      "commit": "3f9df0e",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -96,7 +96,16 @@
         "data/mv-candidates.json",
         "data/mv-data.js",
         "data/mv.json",
-        "data/seo-status.json"
+        "data/quality-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "7083a98",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
@@ -122,15 +131,6 @@
         "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
         "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
         "scripts/__pycache__/check-external-links.cpython-313.pyc"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b7f0f3d",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {
