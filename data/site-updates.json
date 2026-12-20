@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:40:12.762989+00:00",
+  "generatedAt": "2026-12-20T17:14:12.242340+00:00",
   "items": [
     {
       "date": "2026-12-20",
@@ -103,7 +103,7 @@
       "date": "2026-12-20",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "3f9df0e",
+      "commit": "b5f54ef",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -112,7 +112,7 @@
         "data/mv-candidates.json",
         "data/mv-data.js",
         "data/mv.json",
-        "data/quality-report.json"
+        "data/seo-status.json"
       ]
     },
     {
