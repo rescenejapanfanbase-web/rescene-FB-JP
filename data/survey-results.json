@@ -1,51 +1,76 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T22:00:22.727Z",
+  "generatedAt": "2026-12-20T00:46:08.936Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 223,
-      "totalSelections": 635,
+      "responseCount": 236,
+      "totalSelections": 674,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-19T21:46:00.000Z",
+      "lastResponseAt": "2026-12-20T00:39:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 87,
-          "respondentRate": 39,
-          "selectionShare": 13.7
+          "votes": 90,
+          "respondentRate": 38.1,
+          "selectionShare": 13.4
         },
         {
           "name": "WITH",
-          "votes": 67,
-          "respondentRate": 30,
-          "selectionShare": 10.6
+          "votes": 72,
+          "respondentRate": 30.5,
+          "selectionShare": 10.7
         },
         {
           "name": "Runaway",
-          "votes": 58,
-          "respondentRate": 26,
-          "selectionShare": 9.1
+          "votes": 60,
+          "respondentRate": 25.4,
+          "selectionShare": 8.9
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 53,
-          "respondentRate": 23.8,
-          "selectionShare": 8.3
+          "votes": 57,
+          "respondentRate": 24.2,
+          "selectionShare": 8.5
         },
         {
           "name": "Bloom",
-          "votes": 46,
-          "respondentRate": 20.6,
-          "selectionShare": 7.2
+          "votes": 50,
+          "respondentRate": 21.2,
+          "selectionShare": 7.4
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "落ち着いた感じのメロディーに広がる壮大感が凄くて魅力的😭",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
+        {
+          "text": "runawayとかデジャブの儚い感じが好き、",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "曲はもちろんだけどYoYoの振り付けが大好き",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "初めて聞いた時ぶっ刺さった。多分今死んでる。",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
+        {
+          "text": "RESCENEを知った、推すきっかけになった曲だからです！",
+          "author": "匿名REMINE",
+          "date": "2026-12-19"
+        },
         {
           "text": "Deja Vuを聴いてRESCENEのファンになったから",
           "author": "匿名REMINE",
@@ -118,31 +143,6 @@
         },
         {
           "text": "Love echoはヤバい",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "withはRESCENEのデビューまでの道のりから今までの集大成みたいになっていて、感動するから。",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "雰囲気が大好きだしみんなが可愛すぎる❤︎",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "LOVE ATTACKは私が曲を作る人ならこんな曲をリセンヌにプレゼントしたいなと思う曲です。",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "Runawayはイントロから神",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "RESCENE大好き‼️‼️‼️‼️‼️",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }

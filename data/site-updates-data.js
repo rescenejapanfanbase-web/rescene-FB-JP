@@ -1,17 +1,6 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-19T21:12:14.058988+00:00",
+  "generatedAt": "2026-12-20T00:46:10.526129+00:00",
   "items": [
-    {
-      "date": "2026-12-19",
-      "title": "第2回アンケート告知のリンク先をアンケートページへ変更",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "0b97175",
-      "files": [
-        "articles/2-rescene-5531ce2708.html",
-        "data/news-data.js",
-        "data/news.json"
-      ]
-    },
     {
       "date": "2026-12-19",
       "title": "アンケート集計を手動反映（第2回 137件）",
@@ -97,32 +86,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-19",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "42da098",
+      "commit": "33531f5",
       "files": [
         "data/external-link-report.json"
       ]
     },
     {
       "date": "2026-12-19",
-      "title": "chore: generate SEO and OGP",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "fc51839",
-      "files": [
-        "articles/fanbase-site.html",
-        "articles/rescene-3-ff6ccf6554.html",
-        "assets/ogp/404.jpg",
-        "assets/ogp/about.jpg",
-        "assets/ogp/analytics.jpg",
-        "assets/ogp/article.jpg",
-        "assets/ogp/awards.jpg",
-        "assets/ogp/chants.jpg"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "2982ac0",
+      "commit": "d56b5fd",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
