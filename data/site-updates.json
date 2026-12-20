@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:48:35.615485+00:00",
+  "generatedAt": "2026-12-20T10:01:57.737561+00:00",
   "items": [
     {
       "date": "2026-12-20",
@@ -122,22 +122,6 @@
         "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
         "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
         "scripts/__pycache__/check-external-links.cpython-313.pyc"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "df547f5",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "assets/mv/youtube/638f3ttCR20.jpg",
-        "assets/mv/youtube/Gu_4J16N2fY.jpg",
-        "assets/mv/youtube/_zzAi5x0cXc.jpg",
-        "assets/mv/youtube/ou2Y2vGKCyY.jpg",
-        "assets/mv/youtube/pey3E47eSc8.jpg",
-        "assets/optimized/393707ab5831b637/ou2y2vgkcyy-w1280.webp",
-        "assets/optimized/393707ab5831b637/ou2y2vgkcyy-w480.webp"
       ]
     },
     {
