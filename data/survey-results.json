@@ -1,46 +1,46 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T01:03:22.624Z",
+  "generatedAt": "2026-12-20T01:10:44.345Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 237,
-      "totalSelections": 677,
+      "responseCount": 253,
+      "totalSelections": 721,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T01:01:00.000Z",
+      "lastResponseAt": "2026-12-20T01:09:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 90,
-          "respondentRate": 38,
-          "selectionShare": 13.3
+          "respondentRate": 35.6,
+          "selectionShare": 12.5
         },
         {
           "name": "WITH",
-          "votes": 72,
-          "respondentRate": 30.4,
-          "selectionShare": 10.6
+          "votes": 79,
+          "respondentRate": 31.2,
+          "selectionShare": 11
         },
         {
           "name": "Runaway",
-          "votes": 60,
-          "respondentRate": 25.3,
-          "selectionShare": 8.9
+          "votes": 62,
+          "respondentRate": 24.5,
+          "selectionShare": 8.6
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 57,
+          "votes": 61,
           "respondentRate": 24.1,
-          "selectionShare": 8.4
+          "selectionShare": 8.5
         },
         {
-          "name": "Bloom",
-          "votes": 50,
-          "respondentRate": 21.1,
-          "selectionShare": 7.4
+          "name": "Pinball",
+          "votes": 60,
+          "respondentRate": 23.7,
+          "selectionShare": 8.3
         }
       ],
       "ratings": [],
