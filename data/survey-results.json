@@ -1,44 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T04:22:31.076Z",
+  "generatedAt": "2026-12-20T04:48:34.357Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 274,
-      "totalSelections": 782,
-      "firstResponseAt": "2026-12-19T02:13:08.929Z",
-      "lastResponseAt": "2026-12-20T04:22:15.455Z",
+      "responseCount": 278,
+      "totalSelections": 794,
+      "firstResponseAt": "2026-12-19T02:13:00.000Z",
+      "lastResponseAt": "2026-12-20T04:39:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 104,
-          "respondentRate": 38,
-          "selectionShare": 13.3
+          "votes": 107,
+          "respondentRate": 38.5,
+          "selectionShare": 13.5
         },
         {
           "name": "WITH",
-          "votes": 84,
-          "respondentRate": 30.7,
+          "votes": 85,
+          "respondentRate": 30.6,
           "selectionShare": 10.7
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 67,
+          "votes": 68,
           "respondentRate": 24.5,
           "selectionShare": 8.6
         },
         {
           "name": "Runaway",
-          "votes": 66,
+          "votes": 67,
           "respondentRate": 24.1,
           "selectionShare": 8.4
         },
         {
           "name": "Pinball",
-          "votes": 65,
+          "votes": 66,
           "respondentRate": 23.7,
           "selectionShare": 8.3
         }
@@ -47,35 +47,35 @@
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 104,
-          "respondentRate": 38,
-          "selectionShare": 13.3
+          "votes": 107,
+          "respondentRate": 38.5,
+          "selectionShare": 13.5
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 84,
-          "respondentRate": 30.7,
+          "votes": 85,
+          "respondentRate": 30.6,
           "selectionShare": 10.7
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 67,
+          "votes": 68,
           "respondentRate": 24.5,
           "selectionShare": 8.6
         },
         {
           "rank": 4,
           "name": "Runaway",
-          "votes": 66,
+          "votes": 67,
           "respondentRate": 24.1,
           "selectionShare": 8.4
         },
         {
           "rank": 5,
           "name": "Pinball",
-          "votes": 65,
+          "votes": 66,
           "respondentRate": 23.7,
           "selectionShare": 8.3
         },
@@ -188,6 +188,11 @@
       "memberDistribution": [],
       "publicComments": [
         {
+          "text": "UhUh　華やかで煌びやか、なのにしっとりした上品さも感じられるサウンドがとっても好き💞意外にベースが低めに鳴っているので力強さまで加わって、デビューにふさわしい決意と喜びの一曲になっていると思う！　Deja Vu   多幸感と儚さを限界まで高めるときっとこんな一曲になるんだと思う✨コレオも可愛らしくてだいすき！　　MVP   まだあまり知られていないけれどものすごい名曲！みなみちゃん、リブちゃんの伸びやかな歌声はもちろん最高だし、メイちゃんの甘い声がブリッジパートのオリジナリティを創っていて素敵！",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
+        {
           "text": "ドミュズの音がするから‼️",
           "author": "匿名REMINE",
           "date": "2026-12-20"
@@ -283,7 +288,7 @@
           "date": "2026-12-19"
         },
         {
-          "text": "Higherは本当にかっこよすぎて大好き\\<3",
+          "text": "Higherは本当にかっこよすぎて大好き<3",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
@@ -498,8 +503,8 @@
       "name": "第1回 RESCENE好きな曲アンケート",
       "responseCount": 192,
       "totalSelections": 532,
-      "firstResponseAt": "2026-08-15T12:53:28.551Z",
-      "lastResponseAt": "2026-10-26T12:44:59.134Z",
+      "firstResponseAt": "2026-08-15T12:53:00.000Z",
+      "lastResponseAt": "2026-10-26T12:44:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
@@ -763,7 +768,7 @@
           "date": "2026-08-16"
         },
         {
-          "text": "メロディと歌声がとてもいいです(\\^\\^♪",
+          "text": "メロディと歌声がとてもいいです(^^♪",
           "author": "匿名REMINE",
           "date": "2026-08-16"
         },

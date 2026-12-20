@@ -1,85 +1,102 @@
 {
-  "generatedAt": "2026-12-20T00:46:10.526129+00:00",
+  "generatedAt": "2026-12-20T04:48:35.615485+00:00",
   "items": [
     {
-      "date": "2026-12-19",
-      "title": "アンケート集計を手動反映（第2回 137件）",
+      "date": "2026-12-20",
+      "title": "fix: コメントプレースホルダー「新的提交内容」も除外",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "594c16d",
+      "commit": "8a5f6c1",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json",
+        "scripts/sync-notion-survey.mjs"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "fix: アンケートJS/CSS参照にバージョンを付けてキャッシュを更新",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "a309beb",
+      "files": [
+        "survey-ranking.html",
+        "survey.html"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "fix: i18n.js構文エラー修正（Languageボタン復旧）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "2b31dd7",
+      "files": [
+        "js/common.js",
+        "js/i18n.js"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "feat: アンケート全曲ランキングページとコメントのもっと見るを追加",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "2caa638",
+      "files": [
+        "css/survey.css",
+        "data/survey-config.json",
+        "data/survey-results-data.js",
+        "data/survey-results.json",
+        "js/survey-ranking.js",
+        "js/survey.js",
+        "scripts/generate-seo.py",
+        "scripts/sync-notion-survey.mjs"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "feat: Language対応を拡張（アンケート多言語・コメント翻訳ボタン・UI辞書拡充）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "0615579",
+      "files": [
+        "css/survey.css",
+        "js/common.js",
+        "js/i18n.js",
+        "js/survey-i18n.js",
+        "js/survey-ranking.js",
+        "js/survey.js",
+        "survey-ranking.html",
+        "survey.html"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "chore: アンケート集計を手動反映（第2回274件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "6dfe57d",
       "files": [
         "data/survey-results-data.js",
         "data/survey-results.json"
       ]
     },
     {
-      "date": "2026-12-19",
-      "title": "アンケート集計を手動反映（第2回 108件）",
+      "date": "2026-12-20",
+      "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "92c75f0",
+      "commit": "83ac603",
       "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
+        "data/external-link-report.json"
       ]
     },
     {
-      "date": "2026-12-19",
-      "title": "fix: 全体同期にアンケート集計ステップを追加",
+      "date": "2026-12-20",
+      "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "dc09d45",
+      "commit": "e8b164d",
       "files": [
-        "scripts/sync-all-content.sh"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "feat: ミナミ「날 위한 이별」をディスコグラフィへ追加（Spotify未掲載のためApple Musicのみ）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b58b3d3",
-      "files": [
-        "assets/discography/notion/farewall-for-myself.svg",
-        "data/discography-data.js",
-        "data/discography-manual.json",
-        "data/discography.json",
-        "scripts/sync-notion-discography.mjs",
-        "scripts/validate-site.py"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "feat: ホームにアンケート実施中セクションとタイルを追加",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "bc38da6",
-      "files": [
-        "index.html"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "feat: aggregate survey hourly via Korean chart sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "7f0f517",
-      "files": [
-        "scripts/stamp-korean-chart-run.py"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "chore: アンケート集計を手動反映（第2回82件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "d717f6a",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "title": "chore: アンケート集計を手動反映（第2回72件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "e35db75",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/mv-data.js",
+        "data/mv.json",
+        "data/seo-status.json"
       ]
     },
     {
