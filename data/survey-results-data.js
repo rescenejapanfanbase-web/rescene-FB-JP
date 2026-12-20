@@ -1,51 +1,56 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-20T00:46:08.936Z",
+  "generatedAt": "2026-12-20T01:03:22.624Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 236,
-      "totalSelections": 674,
+      "responseCount": 237,
+      "totalSelections": 677,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T00:39:00.000Z",
+      "lastResponseAt": "2026-12-20T01:01:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 90,
-          "respondentRate": 38.1,
-          "selectionShare": 13.4
+          "respondentRate": 38,
+          "selectionShare": 13.3
         },
         {
           "name": "WITH",
           "votes": 72,
-          "respondentRate": 30.5,
-          "selectionShare": 10.7
+          "respondentRate": 30.4,
+          "selectionShare": 10.6
         },
         {
           "name": "Runaway",
           "votes": 60,
-          "respondentRate": 25.4,
+          "respondentRate": 25.3,
           "selectionShare": 8.9
         },
         {
           "name": "LOVE ATTACK",
           "votes": 57,
-          "respondentRate": 24.2,
-          "selectionShare": 8.5
+          "respondentRate": 24.1,
+          "selectionShare": 8.4
         },
         {
           "name": "Bloom",
           "votes": 50,
-          "respondentRate": 21.2,
+          "respondentRate": 21.1,
           "selectionShare": 7.4
         }
       ],
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "最高",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
         {
           "text": "落ち着いた感じのメロディーに広がる壮大感が凄くて魅力的😭",
           "author": "匿名REMINE",
@@ -138,11 +143,6 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "text": "コンセプトが好き",
-          "author": "匿名REMINE",
-          "date": "2026-12-19"
-        },
-        {
-          "text": "Love echoはヤバい",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         }
