@@ -1,83 +1,83 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-20T06:47:46.804Z",
+  "generatedAt": "2026-12-20T08:43:18.925Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 298,
-      "totalSelections": 852,
+      "responseCount": 308,
+      "totalSelections": 880,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T06:37:00.000Z",
+      "lastResponseAt": "2026-12-20T08:40:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 118,
-          "respondentRate": 39.6,
-          "selectionShare": 13.8
+          "votes": 120,
+          "respondentRate": 39,
+          "selectionShare": 13.6
         },
         {
           "name": "WITH",
-          "votes": 94,
-          "respondentRate": 31.5,
-          "selectionShare": 11
+          "votes": 98,
+          "respondentRate": 31.8,
+          "selectionShare": 11.1
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 73,
-          "respondentRate": 24.5,
+          "votes": 76,
+          "respondentRate": 24.7,
           "selectionShare": 8.6
+        },
+        {
+          "name": "Pinball",
+          "votes": 71,
+          "respondentRate": 23.1,
+          "selectionShare": 8.1
         },
         {
           "name": "Runaway",
           "votes": 71,
-          "respondentRate": 23.8,
-          "selectionShare": 8.3
-        },
-        {
-          "name": "Pinball",
-          "votes": 70,
-          "respondentRate": 23.5,
-          "selectionShare": 8.2
+          "respondentRate": 23.1,
+          "selectionShare": 8.1
         }
       ],
       "fullRanking": [
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 118,
-          "respondentRate": 39.6,
-          "selectionShare": 13.8
+          "votes": 120,
+          "respondentRate": 39,
+          "selectionShare": 13.6
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 94,
-          "respondentRate": 31.5,
-          "selectionShare": 11
+          "votes": 98,
+          "respondentRate": 31.8,
+          "selectionShare": 11.1
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 73,
-          "respondentRate": 24.5,
+          "votes": 76,
+          "respondentRate": 24.7,
           "selectionShare": 8.6
         },
         {
           "rank": 4,
-          "name": "Runaway",
+          "name": "Pinball",
           "votes": 71,
-          "respondentRate": 23.8,
-          "selectionShare": 8.3
+          "respondentRate": 23.1,
+          "selectionShare": 8.1
         },
         {
           "rank": 5,
-          "name": "Pinball",
-          "votes": 70,
-          "respondentRate": 23.5,
-          "selectionShare": 8.2
+          "name": "Runaway",
+          "votes": 71,
+          "respondentRate": 23.1,
+          "selectionShare": 8.1
         },
         {
           "rank": 6,
@@ -105,11 +105,11 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "rank": 12,
-          "name": "In my lotion"
+          "name": "Love Echo"
         },
         {
           "rank": 13,
-          "name": "Love Echo"
+          "name": "In my lotion"
         },
         {
           "rank": 14,
@@ -145,31 +145,31 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "rank": 22,
-          "name": "DRAGON"
-        },
-        {
-          "rank": 23,
           "name": "MEME"
         },
         {
-          "rank": 24,
-          "name": "Cotton Candy"
+          "rank": 23,
+          "name": "DRAGON"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Going on"
         },
         {
+          "rank": 25,
+          "name": "Cotton Candy"
+        },
+        {
           "rank": 26,
-          "name": "Hello XO"
+          "name": "CRASH"
         },
         {
           "rank": 27,
-          "name": "Counting Star"
+          "name": "Hello XO"
         },
         {
           "rank": 28,
-          "name": "CRASH"
+          "name": "Counting Star"
         },
         {
           "rank": 29,
@@ -187,6 +187,26 @@ window.RESCENE_SURVEY_RESULTS = {
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "聞いてて気持ちがいい",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
+        {
+          "text": "今頭で流れてたから！全部好きすぎて、決め手がこれしかなかった",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
+        {
+          "text": "RESCENEさんを初めて知ったのがPinballで、音の使い方に感動した覚えがあります。選ばさせていただきました3曲以外も含めて、全体的に曲が美しく幻想的だと感じています。絵画の世界における印象派的な作品、グループというように感じています。",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
+        {
+          "text": "함께 있음으로써 서로의 매력이 더욱 빛나고, 세상을 화려하게 물들여 간다는 긍정적인 메시지가 듣는 사람에게 힘을 줍니다.",
+          "author": "匿名REMINE",
+          "date": "2026-12-20"
+        },
         {
           "text": "Yoyoはデビュー曲の衝撃が忘れられない、pinballはMVの夏の終わりを感じる雰囲気が好きDeja vuは気づけば1番聞いている曲",
           "author": "匿名REMINE",
