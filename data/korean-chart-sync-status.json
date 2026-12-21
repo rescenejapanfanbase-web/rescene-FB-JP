@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:36:54+09:00",
+  "generatedAt": "2026-12-21T19:30:23+09:00",
   "workflow": "Sync Korean Charts",
   "ok": true,
   "partial": false,
   "successfulCharts": [
-    "youtube-kr"
+    "bugs-daily",
+    "genie-daily"
   ],
   "failedCharts": {},
   "configuration": {
@@ -155,17 +156,17 @@
       "chartName": "Bugs Daily",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-20T18:19:38+09:00",
-      "lastSuccessAt": "2026-12-20T18:19:38+09:00",
-      "chartAt": "2026-12-19T00:00:00+09:00",
+      "lastAttemptAt": "2026-12-21T19:30:23+09:00",
+      "lastSuccessAt": "2026-12-21T19:30:23+09:00",
+      "chartAt": "2026-12-20T00:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 6,
       "error": "",
       "metadata": {
         "period": "daily",
         "sourceMode": "official-html",
-        "sourceUrl": "https://music.bugs.co.kr/chart/track/day/total?chartdate=20261219",
-        "nativeDate": "2026-12-19",
+        "sourceUrl": "https://music.bugs.co.kr/chart/track/day/total?chartdate=20261220",
+        "nativeDate": "2026-12-20",
         "publishedAt": "12:00 KST",
         "chartDateRule": "source-verified-previous-day",
         "total": 100
@@ -176,17 +177,17 @@
       "chartName": "Genie Daily",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-20T18:44:40+09:00",
+      "lastAttemptAt": "2026-12-21T19:30:23+09:00",
       "error": "",
-      "lastSuccessAt": "2026-12-20T18:44:40+09:00",
-      "chartAt": "2026-12-19T00:00:00+09:00",
+      "lastSuccessAt": "2026-12-21T19:30:23+09:00",
+      "chartAt": "2026-12-20T00:00:00+09:00",
       "itemCount": 200,
       "matchedCount": 5,
       "metadata": {
         "period": "daily",
         "sourceMode": "official-json",
         "sourceUrl": "https://app.genie.co.kr/chart/j_RankSongList.json",
-        "nativeDate": "2026-12-19",
+        "nativeDate": "2026-12-20",
         "publishedAt": "12:00 KST",
         "chartDateRule": "previous-day-after-publication",
         "pageSize": 25,
@@ -208,14 +209,15 @@
   "automation": {
     "eventName": "schedule",
     "scheduled": true,
-    "schedule": "40 2 * * *",
+    "schedule": "17 3 * * *",
     "resolvedCharts": [
-      "youtube-kr"
+      "genie-daily",
+      "bugs-daily"
     ],
-    "runId": "50771525989",
-    "runNumber": "1820",
+    "runId": "50780708040",
+    "runNumber": "1821",
     "runAttempt": "1",
-    "sha": "d8860fc916dbfe5b95264810b348199218c7eaa4",
-    "completedAt": "2026-12-21T18:36:58+09:00"
+    "sha": "3f4e07ec8039f4af745a91c460145f5d59974fa5",
+    "completedAt": "2026-12-21T19:30:33+09:00"
   }
 }
