@@ -1,33 +1,33 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-21T07:33:25.240Z",
+  "generatedAt": "2026-12-21T08:45:04.283Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 330,
-      "totalSelections": 932,
+      "responseCount": 331,
+      "totalSelections": 935,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-21T05:29:00.000Z",
+      "lastResponseAt": "2026-12-21T07:38:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 129,
-          "respondentRate": 39.1,
-          "selectionShare": 13.8
+          "votes": 130,
+          "respondentRate": 39.3,
+          "selectionShare": 13.9
         },
         {
           "name": "WITH",
           "votes": 107,
-          "respondentRate": 32.4,
-          "selectionShare": 11.5
+          "respondentRate": 32.3,
+          "selectionShare": 11.4
         },
         {
           "name": "LOVE ATTACK",
           "votes": 83,
-          "respondentRate": 25.2,
+          "respondentRate": 25.1,
           "selectionShare": 8.9
         },
         {
@@ -47,22 +47,22 @@ window.RESCENE_SURVEY_RESULTS = {
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 129,
-          "respondentRate": 39.1,
-          "selectionShare": 13.8
+          "votes": 130,
+          "respondentRate": 39.3,
+          "selectionShare": 13.9
         },
         {
           "rank": 2,
           "name": "WITH",
           "votes": 107,
-          "respondentRate": 32.4,
-          "selectionShare": 11.5
+          "respondentRate": 32.3,
+          "selectionShare": 11.4
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
           "votes": 83,
-          "respondentRate": 25.2,
+          "respondentRate": 25.1,
           "selectionShare": 8.9
         },
         {
@@ -153,15 +153,15 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "rank": 24,
-          "name": "DRAGON"
+          "name": "Cotton Candy"
         },
         {
           "rank": 25,
-          "name": "Hello XO"
+          "name": "DRAGON"
         },
         {
           "rank": 26,
-          "name": "Cotton Candy"
+          "name": "Hello XO"
         },
         {
           "rank": 27,
