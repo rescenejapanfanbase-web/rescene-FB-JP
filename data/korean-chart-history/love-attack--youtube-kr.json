@@ -481,6 +481,13 @@
       "rank": 18,
       "sourceRank": 18,
       "origin": "official-playlist"
+    },
+    {
+      "chartAt": "2026-12-21T00:00:00+09:00",
+      "checkedAt": "2026-12-21T18:36:54+09:00",
+      "rank": 18,
+      "sourceRank": 18,
+      "origin": "official-playlist"
     }
   ],
   "outOfChartHistory": [
@@ -492,15 +499,15 @@
       "observations": 1
     }
   ],
-  "generatedAt": "2026-12-20T17:43:12+09:00",
+  "generatedAt": "2026-12-21T18:36:54+09:00",
   "summary": {
     "peakRank": 1,
     "firstChartedAt": "2024-09-23T00:00:00+09:00",
-    "lastChartedAt": "2026-12-14T00:00:00+09:00",
-    "chartDays": 51,
+    "lastChartedAt": "2026-12-21T00:00:00+09:00",
+    "chartDays": 52,
     "currentRank": 18,
     "status": "in",
-    "pointCount": 51
+    "pointCount": 52
   },
   "sources": [
     {
