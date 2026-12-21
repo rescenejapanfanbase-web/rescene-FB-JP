@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:44:51.563Z",
+  "generatedAt": "2026-12-21T00:15:17.765Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@
     "plusChatAvailable": 131,
     "plusChatAdded": 110,
     "plusChatDuplicates": 21,
-    "manual": 13,
-    "manualAdded": 10,
+    "manual": 16,
+    "manualAdded": 13,
     "manualDuplicates": 3
   },
   "plusChatGeneratedAt": "2026-12-19T08:44:51Z",
@@ -2680,6 +2680,24 @@
       "sourceMonth": "2026-12"
     },
     {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-22",
+      "description": "KBS Kpopの音楽トーク番組「리무진서비스（リムジンサービス）」年末特集（EP.248）にミナミが出演します。LE SSERAFIMのキム・チェウォンとの共演で、先行公開では「Bambi」を披露しています。通常は火曜18:00にYouTube（KBS Kpop）で公開されます。",
+      "end": "",
+      "id": "manual-2026-12-22-leemujin-service-minami",
+      "image": "",
+      "link": "https://www.inven.co.kr/board/webzine/2097/2765222",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "KBS「리무진서비스」EP.248 年末特集（ミナミ出演）",
+      "source": "manual",
+      "start": "2026-12-22T18:00:00+09:00",
+      "title": "KBS「리무진서비스」EP.248 年末特集（ミナミ出演）",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
       "id": "pluschat-2026-12-24-all-day-cd7e113f40a74c968a20f410",
       "title": "2026 SBS 가요대전 30th",
       "originalTitle": "2026 SBS 가요대전 30th",
@@ -2736,6 +2754,24 @@
       "sourceMonth": "2026-12"
     },
     {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-26",
+      "description": "MBCバラエティ「전지적 참견 시점（全知的おせっかい視点）」第430回にRESCENEが出演します。俳優キム・ソンギュがRESCENEと対面する回で、12月19日放送回の予告で12月26日放送と案内されました。MBCで23:10から放送されます。",
+      "end": "2026-12-27T00:50:00+09:00",
+      "id": "manual-2026-12-26-omniscient-interfering-view",
+      "image": "",
+      "link": "https://www.newsen.com/news_view.php?uid=202612192253076110",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "MBC「전지적 참견 시점」第430回（RESCENE出演）",
+      "source": "manual",
+      "start": "2026-12-26T23:10:00+09:00",
+      "title": "MBC「전지적 참견 시점」第430回（RESCENE出演）",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
       "id": "pluschat-2026-12-29-2050-433b415d723da9107de6205b",
       "title": "2026 MBC 放送연예대상 MC&시상자",
       "originalTitle": "2026 MBC 방송연예대상 MC&시상자",
@@ -2769,6 +2805,24 @@
       "source": "manual",
       "start": "2026-12-29T20:50:00+09:00",
       "title": "2026 MBC放送芸能大賞（ミナミMC／ウォニ プレゼンター）",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
+      "allDay": true,
+      "category": "出演",
+      "date": "2026-12-30",
+      "description": "「2026 SBS芸能大賞」の特別ステージにRESCENEが出演し、イ・ジヘ親子と「Pretty Girl」を披露します。SBSで生放送され、開始時刻は未発表です。日本ではKNTVで20:30〜翌2:00に放送予定です。",
+      "end": "",
+      "id": "manual-2026-12-30-sbs-entertainment-awards",
+      "image": "",
+      "link": "https://www.xportsnews.com/article/2230585",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "2026 SBS芸能大賞 特別ステージ（イ・ジヘ＆テリと「Pretty Girl」）",
+      "source": "manual",
+      "start": "2026-12-30",
+      "title": "2026 SBS芸能大賞 特別ステージ（イ・ジヘ＆テリと「Pretty Girl」）",
       "translationStatus": "original",
       "type": "event"
     },
