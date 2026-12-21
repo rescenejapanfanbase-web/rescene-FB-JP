@@ -1,7 +1,7 @@
 window.RESCENE_MV = {
-  "generatedAt": "2026-12-20T15:40:12.639Z",
+  "generatedAt": "2026-12-21T01:08:44.841Z",
   "source": "youtube+notion",
-  "youtubeGeneratedAt": "2026-12-20T20:33:58.439Z",
+  "youtubeGeneratedAt": "2026-12-21T00:20:50.921Z",
   "dataSourceId": "e85d399d-5506-4ab3-8355-e94325fbf5b1",
   "notionDatabaseUrl": "https://app.notion.com/p/5f26ec69338a46f1ad9a82e070e92ad9",
   "years": [
@@ -313,7 +313,7 @@ window.RESCENE_MV = {
       "thumbnail": "assets/mv/uhuh.jpg",
       "date": "2024-03-26",
       "year": "2024",
-      "publishedAt": "2024-03-26T09:00:07.000Z",
+      "publishedAt": "2024-03-26T00:00:00.000Z",
       "kind": "OFFICIAL MV",
       "badge": "OFFICIAL MV",
       "type": "official",

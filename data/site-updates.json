@@ -1,57 +1,36 @@
 {
-  "generatedAt": "2026-12-20T21:30:09.800778+00:00",
+  "generatedAt": "2026-12-21T01:08:44.993934+00:00",
   "items": [
     {
-      "date": "2026-12-20",
-      "title": "fix: アンケートJS/CSS参照にバージョンを付けてキャッシュを更新",
+      "date": "2026-12-21",
+      "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "a309beb",
+      "commit": "990bf58",
       "files": [
-        "survey-ranking.html",
-        "survey.html"
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/rescene-schedule.ics",
+        "data/schedule-data.js",
+        "data/schedule.json",
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc"
       ]
     },
     {
-      "date": "2026-12-20",
-      "title": "fix: i18n.js構文エラー修正（Languageボタン復旧）",
+      "date": "2026-12-21",
+      "title": "Add Dec 22 LeeMujin Service (Minami), Dec 26 Omniscient Interfering View, Dec 30 SBS Entertainment Awards stage to schedule",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "2b31dd7",
+      "commit": "aac9493",
       "files": [
-        "js/common.js",
-        "js/i18n.js"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "title": "feat: Language対応を拡張（アンケート多言語・コメント翻訳ボタン・UI辞書拡充）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "0615579",
-      "files": [
-        "css/survey.css",
-        "js/common.js",
-        "js/i18n.js",
-        "js/survey-i18n.js",
-        "js/survey-ranking.js",
-        "js/survey.js",
-        "survey-ranking.html",
-        "survey.html"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "title": "chore: アンケート集計を手動反映（第2回274件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6dfe57d",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
+        "data/schedule-manual.json"
       ]
     },
     {
       "date": "2026-12-20",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "83ac603",
+      "commit": "22b27a3",
       "files": [
         "data/external-link-report.json"
       ]
