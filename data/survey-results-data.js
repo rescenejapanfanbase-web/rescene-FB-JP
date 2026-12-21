@@ -1,83 +1,83 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-21T02:15:38.066Z",
+  "generatedAt": "2026-12-21T05:22:16.044Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 324,
-      "totalSelections": 918,
+      "responseCount": 329,
+      "totalSelections": 931,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-20T22:39:00.000Z",
+      "lastResponseAt": "2026-12-21T04:11:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 125,
-          "respondentRate": 38.6,
-          "selectionShare": 13.6
+          "votes": 128,
+          "respondentRate": 38.9,
+          "selectionShare": 13.7
         },
         {
           "name": "WITH",
-          "votes": 105,
-          "respondentRate": 32.4,
-          "selectionShare": 11.4
+          "votes": 107,
+          "respondentRate": 32.5,
+          "selectionShare": 11.5
         },
         {
           "name": "LOVE ATTACK",
           "votes": 83,
-          "respondentRate": 25.6,
-          "selectionShare": 9
+          "respondentRate": 25.2,
+          "selectionShare": 8.9
         },
         {
           "name": "Pinball",
-          "votes": 72,
+          "votes": 73,
           "respondentRate": 22.2,
           "selectionShare": 7.8
         },
         {
           "name": "Runaway",
-          "votes": 71,
-          "respondentRate": 21.9,
-          "selectionShare": 7.7
+          "votes": 73,
+          "respondentRate": 22.2,
+          "selectionShare": 7.8
         }
       ],
       "fullRanking": [
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 125,
-          "respondentRate": 38.6,
-          "selectionShare": 13.6
+          "votes": 128,
+          "respondentRate": 38.9,
+          "selectionShare": 13.7
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 105,
-          "respondentRate": 32.4,
-          "selectionShare": 11.4
+          "votes": 107,
+          "respondentRate": 32.5,
+          "selectionShare": 11.5
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
           "votes": 83,
-          "respondentRate": 25.6,
-          "selectionShare": 9
+          "respondentRate": 25.2,
+          "selectionShare": 8.9
         },
         {
           "rank": 4,
           "name": "Pinball",
-          "votes": 72,
+          "votes": 73,
           "respondentRate": 22.2,
           "selectionShare": 7.8
         },
         {
           "rank": 5,
           "name": "Runaway",
-          "votes": 71,
-          "respondentRate": 21.9,
-          "selectionShare": 7.7
+          "votes": 73,
+          "respondentRate": 22.2,
+          "selectionShare": 7.8
         },
         {
           "rank": 6,
@@ -133,11 +133,11 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "rank": 19,
-          "name": "Mood"
+          "name": "Heart Drop"
         },
         {
           "rank": 20,
-          "name": "Heart Drop"
+          "name": "Mood"
         },
         {
           "rank": 21,
@@ -187,6 +187,11 @@ window.RESCENE_SURVEY_RESULTS = {
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "全部いいから3曲選ぶのは厳しい",
+          "author": "匿名REMINE",
+          "date": "2026-12-21"
+        },
         {
           "text": "イントロが好き",
           "author": "匿名REMINE",
