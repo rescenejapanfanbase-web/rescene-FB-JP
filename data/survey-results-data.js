@@ -1,45 +1,45 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-21T19:07:03.753Z",
+  "generatedAt": "2026-12-21T22:01:07.125Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 334,
-      "totalSelections": 944,
+      "responseCount": 335,
+      "totalSelections": 947,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-21T12:13:00.000Z",
+      "lastResponseAt": "2026-12-21T19:55:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 130,
-          "respondentRate": 38.9,
+          "votes": 131,
+          "respondentRate": 39.1,
           "selectionShare": 13.8
         },
         {
           "name": "WITH",
           "votes": 108,
-          "respondentRate": 32.3,
+          "respondentRate": 32.2,
           "selectionShare": 11.4
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 85,
-          "respondentRate": 25.4,
-          "selectionShare": 9
+          "votes": 86,
+          "respondentRate": 25.7,
+          "selectionShare": 9.1
         },
         {
           "name": "Pinball",
-          "votes": 74,
-          "respondentRate": 22.2,
-          "selectionShare": 7.8
+          "votes": 75,
+          "respondentRate": 22.4,
+          "selectionShare": 7.9
         },
         {
           "name": "Runaway",
           "votes": 73,
-          "respondentRate": 21.9,
+          "respondentRate": 21.8,
           "selectionShare": 7.7
         }
       ],
@@ -47,36 +47,36 @@ window.RESCENE_SURVEY_RESULTS = {
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 130,
-          "respondentRate": 38.9,
+          "votes": 131,
+          "respondentRate": 39.1,
           "selectionShare": 13.8
         },
         {
           "rank": 2,
           "name": "WITH",
           "votes": 108,
-          "respondentRate": 32.3,
+          "respondentRate": 32.2,
           "selectionShare": 11.4
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 85,
-          "respondentRate": 25.4,
-          "selectionShare": 9
+          "votes": 86,
+          "respondentRate": 25.7,
+          "selectionShare": 9.1
         },
         {
           "rank": 4,
           "name": "Pinball",
-          "votes": 74,
-          "respondentRate": 22.2,
-          "selectionShare": 7.8
+          "votes": 75,
+          "respondentRate": 22.4,
+          "selectionShare": 7.9
         },
         {
           "rank": 5,
           "name": "Runaway",
           "votes": 73,
-          "respondentRate": 21.9,
+          "respondentRate": 21.8,
           "selectionShare": 7.7
         },
         {
@@ -187,6 +187,11 @@ window.RESCENE_SURVEY_RESULTS = {
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "優しい気持ちになります",
+          "author": "匿名REMINE",
+          "date": "2026-12-21"
+        },
         {
           "text": "LOVE ATTACKはリセンヌが初のメロンチャート１位になった曲でもあるし、中毒性が半端なくてどんな時でも聴いていたい曲から。백하요란パフォーマンスの時のミナミに一目惚れしたのがきっかけでパフォーマンスも曲調も含めめっちゃ好み。mvpは落ち込んだ時に励ましてくれるような曲でテンポ感とメロディラインが好き。",
           "author": "匿名REMINE",
