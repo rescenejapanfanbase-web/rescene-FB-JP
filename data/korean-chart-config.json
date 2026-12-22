@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:12:26+09:00",
+  "generatedAt": "2026-12-22T20:48:44+09:00",
   "source": "notion",
   "dataSourceId": "65d8c1e7-e1a1-400e-84ad-61908e78d0fc",
   "charts": [
@@ -468,15 +468,15 @@
       ],
       "charts": [
         "melon",
+        "melon-daily",
         "genie",
+        "genie-daily",
         "bugs",
+        "bugs-daily",
         "flo",
         "vibe",
         "youtube-kr",
-        "spotify-kr",
-        "melon-daily",
-        "genie-daily",
-        "bugs-daily"
+        "spotify-kr"
       ],
       "published": true,
       "order": 130,
@@ -498,15 +498,15 @@
       ],
       "charts": [
         "melon",
+        "melon-daily",
         "genie",
+        "genie-daily",
         "bugs",
+        "bugs-daily",
         "flo",
         "vibe",
         "youtube-kr",
-        "spotify-kr",
-        "melon-daily",
-        "genie-daily",
-        "bugs-daily"
+        "spotify-kr"
       ],
       "published": true,
       "order": 140,
@@ -527,15 +527,15 @@
       ],
       "charts": [
         "melon",
+        "melon-daily",
         "genie",
+        "genie-daily",
         "bugs",
+        "bugs-daily",
         "flo",
         "vibe",
         "youtube-kr",
-        "spotify-kr",
-        "melon-daily",
-        "genie-daily",
-        "bugs-daily"
+        "spotify-kr"
       ],
       "published": true,
       "order": 150,
@@ -556,15 +556,15 @@
       ],
       "charts": [
         "melon",
+        "melon-daily",
         "genie",
+        "genie-daily",
         "bugs",
+        "bugs-daily",
         "flo",
         "vibe",
         "youtube-kr",
-        "spotify-kr",
-        "melon-daily",
-        "genie-daily",
-        "bugs-daily"
+        "spotify-kr"
       ],
       "published": true,
       "order": 160,
