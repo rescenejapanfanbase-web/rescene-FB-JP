@@ -1,83 +1,83 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-22T11:21:34.998Z",
+  "generatedAt": "2026-12-22T13:38:39.654Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 337,
-      "totalSelections": 951,
+      "responseCount": 339,
+      "totalSelections": 957,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-22T06:03:00.000Z",
+      "lastResponseAt": "2026-12-22T12:22:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 132,
-          "respondentRate": 39.2,
-          "selectionShare": 13.9
+          "votes": 134,
+          "respondentRate": 39.5,
+          "selectionShare": 14
         },
         {
           "name": "WITH",
-          "votes": 108,
-          "respondentRate": 32,
+          "votes": 109,
+          "respondentRate": 32.2,
           "selectionShare": 11.4
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 86,
-          "respondentRate": 25.5,
-          "selectionShare": 9
+          "votes": 87,
+          "respondentRate": 25.7,
+          "selectionShare": 9.1
         },
         {
           "name": "Pinball",
           "votes": 75,
-          "respondentRate": 22.3,
-          "selectionShare": 7.9
+          "respondentRate": 22.1,
+          "selectionShare": 7.8
         },
         {
           "name": "Runaway",
           "votes": 73,
-          "respondentRate": 21.7,
-          "selectionShare": 7.7
+          "respondentRate": 21.5,
+          "selectionShare": 7.6
         }
       ],
       "fullRanking": [
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 132,
-          "respondentRate": 39.2,
-          "selectionShare": 13.9
+          "votes": 134,
+          "respondentRate": 39.5,
+          "selectionShare": 14
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 108,
-          "respondentRate": 32,
+          "votes": 109,
+          "respondentRate": 32.2,
           "selectionShare": 11.4
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 86,
-          "respondentRate": 25.5,
-          "selectionShare": 9
+          "votes": 87,
+          "respondentRate": 25.7,
+          "selectionShare": 9.1
         },
         {
           "rank": 4,
           "name": "Pinball",
           "votes": 75,
-          "respondentRate": 22.3,
-          "selectionShare": 7.9
+          "respondentRate": 22.1,
+          "selectionShare": 7.8
         },
         {
           "rank": 5,
           "name": "Runaway",
           "votes": 73,
-          "respondentRate": 21.7,
-          "selectionShare": 7.7
+          "respondentRate": 21.5,
+          "selectionShare": 7.6
         },
         {
           "rank": 6,
@@ -141,23 +141,23 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "rank": 21,
-          "name": "Going on"
-        },
-        {
-          "rank": 22,
-          "name": "Lucky you"
-        },
-        {
-          "rank": 23,
           "name": "MEME"
         },
         {
+          "rank": 22,
+          "name": "DRAGON"
+        },
+        {
+          "rank": 23,
+          "name": "Going on"
+        },
+        {
           "rank": 24,
-          "name": "Cotton Candy"
+          "name": "Lucky you"
         },
         {
           "rank": 25,
-          "name": "DRAGON"
+          "name": "Cotton Candy"
         },
         {
           "rank": 26,
@@ -353,12 +353,12 @@ window.RESCENE_SURVEY_RESULTS = {
           "date": "2026-12-19"
         },
         {
-          "text": "いつものRESCENEとはひと味違うlucky youが大好きです💕",
+          "text": "初めて聞いたときに　これだ！！　と思ったから",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
         {
-          "text": "初めて聞いたときに　これだ！！　と思ったから",
+          "text": "いつものRESCENEとはひと味違うlucky youが大好きです💕",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
@@ -538,12 +538,12 @@ window.RESCENE_SURVEY_RESULTS = {
           "date": "2026-12-19"
         },
         {
-          "text": "もはや私の人生曲",
+          "text": "UhUhは曲はもちろんコレオも最高な至高の作品です",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
         {
-          "text": "UhUhは曲はもちろんコレオも最高な至高の作品です",
+          "text": "もはや私の人生曲",
           "author": "匿名REMINE",
           "date": "2026-12-19"
         },
