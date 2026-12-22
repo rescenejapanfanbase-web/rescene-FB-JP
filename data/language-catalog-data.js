@@ -1,5 +1,5 @@
 window.RESCENE_LANGUAGE_CATALOG = {
-  "generatedAt": "2026-12-22T09:39:32.703Z",
+  "generatedAt": "2026-12-22T11:21:37.524Z",
   "sourceFiles": [
     "data/homepage.json",
     "data/news.json",
@@ -150,11 +150,11 @@ window.RESCENE_LANGUAGE_CATALOG = {
     "YoYo — Melonチャート": "YoYo — Melon 차트",
     "RESCENEの、デビューアルバムの先行リリース曲として2024年2月29日に配信された。": "Melon 일간 차트 최고 683위를 기록했습니다.",
     "UhUh — Melonチャート": "UhUh — Melon 차트",
-    "RESCENEのデビュー曲。2026年7月19日に初めて日間チャート圏内に進入。": "Melon 일간 차트 최고 980위를 기록했습니다.",
+    "RESCENEのデビュー曲。2026年7月19日に初めて日間チャート圏内に進入。": "Melon 일간 차트 최고 811위를 기록했습니다.",
     "LOVE ATTACK — Melonチャート": "LOVE ATTACK — Melon 차트",
     "2026年7月8日22時、Melon TOP100でグループ初となる1位を記録。": "Melon TOP100 최고 1위, Melon 일간 차트 최고 1위를 기록했습니다.",
     "Pinball — Melonチャート": "Pinball — Melon 차트",
-    "SCENEDROMEのダブルタイトルの1つ。\n2026年1月21日にはJapanese Versionを配信。": "Melon TOP100 최고 56위, Melon 일간 차트 최고 106위를 기록했습니다.",
+    "SCENEDROMEのダブルタイトルの1つ。\n2026年1月21日にはJapanese Versionを配信。": "Melon TOP100 최고 13위, Melon 일간 차트 최고 33위를 기록했습니다.",
     "Glow Up — Melonチャート": "Glow Up — Melon 차트",
     "2nd mini Albumのタイトル曲。": "Melon 일간 차트 최고 250위를 기록했습니다.",
     "Deja Vu — Melonチャート": "Deja Vu — Melon 차트",
@@ -162,13 +162,13 @@ window.RESCENE_LANGUAGE_CATALOG = {
     "Heart Drop — Melonチャート": "Heart Drop — Melon 차트",
     "lip bombのダブルタイトルの1つ。先行曲として2025年11月6日に配信開始された。": "Melon 일간 차트 최고 575위를 기록했습니다.",
     "Bloom — Melonチャート": "Bloom — Melon 차트",
-    "lip Bombのダブルタイトルの1つ。さ\n2026年6月3日に初めて日間1000位以内に進入。発売してから約1年4ヶ月越しの記録": "Melon 일간 차트 최고 275위를 기록했습니다.",
+    "lip Bombのダブルタイトルの1つ。さ\n2026年6月3日に初めて日間1000位以内に進入。発売してから約1年4ヶ月越しの記録": "Melon 일간 차트 최고 271위를 기록했습니다.",
     "Busy Boy — Melonチャート": "Busy Boy — Melon 차트",
     "グローバル音楽プロジェクト「AA Project」の第1弾楽曲として2026年2月27日にリリースされた。": "Melon 일간 차트 최고 301위를 기록했습니다.",
     "Runaway — Melonチャート": "Runaway — Melon 차트",
-    "2026年7月6日に初めてTOP100に進入。HOT100では2位を記録。": "Melon TOP100 최고 16위, Melon 일간 차트 최고 50위를 기록했습니다.",
+    "2026年7月6日に初めてTOP100に進入。HOT100では2位を記録。": "Melon TOP100 최고 10위, Melon 일간 차트 최고 21위를 기록했습니다.",
     "Pretty Girl — Melonチャート": "Pretty Girl — Melon 차트",
-    "KARAのPretty Girlをリメイク。\n初日日間順位は19位を記録。": "Melon TOP100 최고 4위, Melon 일간 차트 최고 6위를 기록했습니다."
+    "KARAのPretty Girlをリメイク。\n初日日間順位は19位を記録。": "Melon TOP100 최고 2위, Melon 일간 차트 최고 4위를 기록했습니다."
   },
   "en": {
     "RESCENE JAPAN FANBASE ウェブサイト": "RESCENE JAPAN FANBASE Website",
@@ -304,11 +304,11 @@ window.RESCENE_LANGUAGE_CATALOG = {
     "YoYo — Melonチャート": "YoYo — Melon Chart",
     "RESCENEの、デビューアルバムの先行リリース曲として2024年2月29日に配信された。": "Peaked at No. 683 on the Melon Daily Chart.",
     "UhUh — Melonチャート": "UhUh — Melon Chart",
-    "RESCENEのデビュー曲。2026年7月19日に初めて日間チャート圏内に進入。": "Peaked at No. 980 on the Melon Daily Chart.",
+    "RESCENEのデビュー曲。2026年7月19日に初めて日間チャート圏内に進入。": "Peaked at No. 811 on the Melon Daily Chart.",
     "LOVE ATTACK — Melonチャート": "LOVE ATTACK — Melon Chart",
     "2026年7月8日22時、Melon TOP100でグループ初となる1位を記録。": "Peaked at No. 1 on the Melon TOP100 and No. 1 on the Melon Daily Chart.",
     "Pinball — Melonチャート": "Pinball — Melon Chart",
-    "SCENEDROMEのダブルタイトルの1つ。\n2026年1月21日にはJapanese Versionを配信。": "Peaked at No. 56 on the Melon TOP100 and No. 106 on the Melon Daily Chart.",
+    "SCENEDROMEのダブルタイトルの1つ。\n2026年1月21日にはJapanese Versionを配信。": "Peaked at No. 13 on the Melon TOP100 and No. 33 on the Melon Daily Chart.",
     "Glow Up — Melonチャート": "Glow Up — Melon Chart",
     "2nd mini Albumのタイトル曲。": "Peaked at No. 250 on the Melon Daily Chart.",
     "Deja Vu — Melonチャート": "Deja Vu — Melon Chart",
@@ -316,12 +316,12 @@ window.RESCENE_LANGUAGE_CATALOG = {
     "Heart Drop — Melonチャート": "Heart Drop — Melon Chart",
     "lip bombのダブルタイトルの1つ。先行曲として2025年11月6日に配信開始された。": "Peaked at No. 575 on the Melon Daily Chart.",
     "Bloom — Melonチャート": "Bloom — Melon Chart",
-    "lip Bombのダブルタイトルの1つ。さ\n2026年6月3日に初めて日間1000位以内に進入。発売してから約1年4ヶ月越しの記録": "Peaked at No. 275 on the Melon Daily Chart.",
+    "lip Bombのダブルタイトルの1つ。さ\n2026年6月3日に初めて日間1000位以内に進入。発売してから約1年4ヶ月越しの記録": "Peaked at No. 271 on the Melon Daily Chart.",
     "Busy Boy — Melonチャート": "Busy Boy — Melon Chart",
     "グローバル音楽プロジェクト「AA Project」の第1弾楽曲として2026年2月27日にリリースされた。": "Peaked at No. 301 on the Melon Daily Chart.",
     "Runaway — Melonチャート": "Runaway — Melon Chart",
-    "2026年7月6日に初めてTOP100に進入。HOT100では2位を記録。": "Peaked at No. 16 on the Melon TOP100 and No. 50 on the Melon Daily Chart.",
+    "2026年7月6日に初めてTOP100に進入。HOT100では2位を記録。": "Peaked at No. 10 on the Melon TOP100 and No. 21 on the Melon Daily Chart.",
     "Pretty Girl — Melonチャート": "Pretty Girl — Melon Chart",
-    "KARAのPretty Girlをリメイク。\n初日日間順位は19位を記録。": "Peaked at No. 4 on the Melon TOP100 and No. 6 on the Melon Daily Chart."
+    "KARAのPretty Girlをリメイク。\n初日日間順位は19位を記録。": "Peaked at No. 2 on the Melon TOP100 and No. 4 on the Melon Daily Chart."
   }
 };

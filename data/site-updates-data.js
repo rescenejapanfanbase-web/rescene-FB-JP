@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-22T06:35:58.698782+00:00",
+  "generatedAt": "2026-12-22T11:21:37.498239+00:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -10,6 +10,20 @@ window.RESCENE_SITE_UPDATES = {
         "data/discography-data.js",
         "data/discography-manual.json",
         "data/discography.json"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "data: update awards sources and chart tracking",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "2e2918d",
+      "files": [
+        "data/korean-chart-config.json",
+        "data/korean-charts-data.js",
+        "data/korean-charts.json",
+        "data/records-data.js",
+        "data/records-manual.json",
+        "data/records.json"
       ]
     },
     {
