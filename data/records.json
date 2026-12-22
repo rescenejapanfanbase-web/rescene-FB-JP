@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:58:49.207Z",
+  "generatedAt": "2026-12-22T10:12:26.753017Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -205,12 +205,12 @@
         "ko": {
           "title": "UhUh — Melon 차트",
           "song": "UhUh",
-          "description": "Melon 일간 차트 최고 980위를 기록했습니다."
+          "description": "Melon 일간 차트 최고 811위를 기록했습니다."
         },
         "en": {
           "title": "UhUh — Melon Chart",
           "song": "UhUh",
-          "description": "Peaked at No. 980 on the Melon Daily Chart."
+          "description": "Peaked at No. 811 on the Melon Daily Chart."
         }
       },
       "notionPageId": "3a9229d2-19da-8007-a288-fb5e0457d2b1",
@@ -261,12 +261,12 @@
         "ko": {
           "title": "Pinball — Melon 차트",
           "song": "Pinball",
-          "description": "Melon TOP100 최고 56위, Melon 일간 차트 최고 106위를 기록했습니다."
+          "description": "Melon TOP100 최고 13위, Melon 일간 차트 최고 33위를 기록했습니다."
         },
         "en": {
           "title": "Pinball — Melon Chart",
           "song": "Pinball",
-          "description": "Peaked at No. 56 on the Melon TOP100 and No. 106 on the Melon Daily Chart."
+          "description": "Peaked at No. 13 on the Melon TOP100 and No. 33 on the Melon Daily Chart."
         }
       },
       "notionPageId": "3a8229d2-19da-8064-ac9d-faa0f279109b",
@@ -373,12 +373,12 @@
         "ko": {
           "title": "Bloom — Melon 차트",
           "song": "Bloom",
-          "description": "Melon 일간 차트 최고 275위를 기록했습니다."
+          "description": "Melon 일간 차트 최고 271위를 기록했습니다."
         },
         "en": {
           "title": "Bloom — Melon Chart",
           "song": "Bloom",
-          "description": "Peaked at No. 275 on the Melon Daily Chart."
+          "description": "Peaked at No. 271 on the Melon Daily Chart."
         }
       },
       "notionPageId": "3a8229d2-19da-8056-8372-ea072ada671b",
@@ -429,12 +429,12 @@
         "ko": {
           "title": "Runaway — Melon 차트",
           "song": "Runaway",
-          "description": "Melon TOP100 최고 16위, Melon 일간 차트 최고 50위를 기록했습니다."
+          "description": "Melon TOP100 최고 10위, Melon 일간 차트 최고 21위를 기록했습니다."
         },
         "en": {
           "title": "Runaway — Melon Chart",
           "song": "Runaway",
-          "description": "Peaked at No. 16 on the Melon TOP100 and No. 50 on the Melon Daily Chart."
+          "description": "Peaked at No. 10 on the Melon TOP100 and No. 21 on the Melon Daily Chart."
         }
       },
       "notionPageId": "3a8229d2-19da-8085-bd74-eddf70d6f28b",
@@ -457,12 +457,12 @@
         "ko": {
           "title": "Pretty Girl — Melon 차트",
           "song": "Pretty Girl",
-          "description": "Melon TOP100 최고 4위, Melon 일간 차트 최고 6위를 기록했습니다."
+          "description": "Melon TOP100 최고 2위, Melon 일간 차트 최고 4위를 기록했습니다."
         },
         "en": {
           "title": "Pretty Girl — Melon Chart",
           "song": "Pretty Girl",
-          "description": "Peaked at No. 4 on the Melon TOP100 and No. 6 on the Melon Daily Chart."
+          "description": "Peaked at No. 2 on the Melon TOP100 and No. 4 on the Melon Daily Chart."
         }
       },
       "notionPageId": "3a8229d2-19da-8127-a70b-cda37cd8f8da",
@@ -554,12 +554,12 @@
       "title": "AAA 2026 — AAA BEST ARTIST",
       "date": "2026-12-06",
       "year": 2026,
-      "ceremony": "AAA2026",
+      "ceremony": "AAA 2026",
       "category": "AAA BEST ARTIST",
       "recipient": "RESCENE",
       "status": "won",
       "description": "AAA BEST ARTIST賞を受賞",
-      "officialUrl": "",
+      "officialUrl": "https://www.asiaartistawards.com/ja/news/2026121416240378504",
       "image": "",
       "order": 9999,
       "notionPageId": "42e229d2-19da-80ca-a609-d866713840d3",
@@ -569,12 +569,12 @@
       "title": "AAA 2026 — AAA ICONIC ARTIST",
       "date": "2026-12-05",
       "year": 2026,
-      "ceremony": "AAA2026",
+      "ceremony": "AAA 2026",
       "category": "AAA ICONIC ARTIST",
       "recipient": "RESCENE",
       "status": "won",
       "description": "AAA ICONIC ARTIST賞を受賞",
-      "officialUrl": "",
+      "officialUrl": "https://www.asiaartistawards.com/ja/news/2026121416240378504",
       "image": "",
       "order": 9999,
       "notionPageId": "42d229d2-19da-80d6-81ee-ede2d7c4d71c",

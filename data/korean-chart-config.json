@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:09:18+09:00",
+  "generatedAt": "2026-12-22T19:12:26+09:00",
   "source": "notion",
   "dataSourceId": "65d8c1e7-e1a1-400e-84ad-61908e78d0fc",
   "charts": [
@@ -454,6 +454,123 @@
       "releaseDate": "2026-11-03",
       "externalIds": {},
       "notionPageId": "3f7229d2-19da-8040-8260-e6a15ba3f254"
+    },
+    {
+      "id": "finest-thing",
+      "title": "Finest Thing",
+      "aliases": [
+        "FINEST THING",
+        "Finest Thing"
+      ],
+      "artistAliases": [
+        "RESCENE",
+        "리센느"
+      ],
+      "charts": [
+        "melon",
+        "genie",
+        "bugs",
+        "flo",
+        "vibe",
+        "youtube-kr",
+        "spotify-kr",
+        "melon-daily",
+        "genie-daily",
+        "bugs-daily"
+      ],
+      "published": true,
+      "order": 130,
+      "releaseDate": "2026-11-03",
+      "externalIds": {},
+      "notionPageId": "43e229d2-19da-81a1-8e65-d842e000d3ed"
+    },
+    {
+      "id": "inside-out",
+      "title": "백화요란 (Inside Out)",
+      "aliases": [
+        "백화요란",
+        "Inside Out",
+        "백화요란 (Inside Out)"
+      ],
+      "artistAliases": [
+        "RESCENE",
+        "리센느"
+      ],
+      "charts": [
+        "melon",
+        "genie",
+        "bugs",
+        "flo",
+        "vibe",
+        "youtube-kr",
+        "spotify-kr",
+        "melon-daily",
+        "genie-daily",
+        "bugs-daily"
+      ],
+      "published": true,
+      "order": 140,
+      "releaseDate": "2026-11-03",
+      "externalIds": {},
+      "notionPageId": "43e229d2-19da-81e5-99d2-e72092724439"
+    },
+    {
+      "id": "meme",
+      "title": "MEME",
+      "aliases": [
+        "MEME",
+        "Meme"
+      ],
+      "artistAliases": [
+        "RESCENE",
+        "리센느"
+      ],
+      "charts": [
+        "melon",
+        "genie",
+        "bugs",
+        "flo",
+        "vibe",
+        "youtube-kr",
+        "spotify-kr",
+        "melon-daily",
+        "genie-daily",
+        "bugs-daily"
+      ],
+      "published": true,
+      "order": 150,
+      "releaseDate": "2026-11-03",
+      "externalIds": {},
+      "notionPageId": "43e229d2-19da-817a-8784-e205da1d20fc"
+    },
+    {
+      "id": "dragon",
+      "title": "Dragon",
+      "aliases": [
+        "Dragon",
+        "DRAGON"
+      ],
+      "artistAliases": [
+        "RESCENE",
+        "리센느"
+      ],
+      "charts": [
+        "melon",
+        "genie",
+        "bugs",
+        "flo",
+        "vibe",
+        "youtube-kr",
+        "spotify-kr",
+        "melon-daily",
+        "genie-daily",
+        "bugs-daily"
+      ],
+      "published": true,
+      "order": 160,
+      "releaseDate": "2026-11-03",
+      "externalIds": {},
+      "notionPageId": "43e229d2-19da-81c4-b284-e954dc024a1d"
     }
   ]
 }
