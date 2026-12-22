@@ -1,7 +1,7 @@
 window.RESCENE_MV = {
   "generatedAt": "2026-12-21T01:08:44.841Z",
   "source": "youtube+notion",
-  "youtubeGeneratedAt": "2026-12-22T07:30:32.105Z",
+  "youtubeGeneratedAt": "2026-12-22T11:58:33.255Z",
   "dataSourceId": "e85d399d-5506-4ab3-8355-e94325fbf5b1",
   "notionDatabaseUrl": "https://app.notion.com/p/5f26ec69338a46f1ad9a82e070e92ad9",
   "years": [
