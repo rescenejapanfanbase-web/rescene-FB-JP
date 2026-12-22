@@ -146,7 +146,61 @@ def state_tests():
         assert_equal(final["summary"]["inChartCount"], 0, "summary")
 
 
+def release_boundary_tests():
+    config = normalize_config({
+        "source": "test",
+        "charts": [{"id": "melon", "enabled": True, "published": True, "order": 10}],
+        "songs": [{
+            "id": "new-song",
+            "title": "New Song",
+            "aliases": ["New Song"],
+            "artistAliases": ["RESCENE"],
+            "charts": ["melon"],
+            "published": True,
+            "order": 10,
+            "releaseDate": "2026-08-02",
+        }],
+    })
+    chart_row = next(x for x in config["charts"] if x["id"] == "melon")
+    with tempfile.TemporaryDirectory() as temp:
+        root = Path(temp)
+        payload = empty_public_payload(config)
+        replacements, _ = apply_successful_chart(
+            root, payload, config, chart_row, [],
+            "2026-08-01T23:00:00+09:00", "2026-08-01T23:05:00+09:00",
+        )
+        assert_equal(replacements[0]["status"], "untracked", "pre-release status")
+        assert_equal(replacements[0]["outOfChartHistory"], [], "pre-release out history")
+        history = json.loads((root / replacements[0]["historyPath"]).read_text(encoding="utf-8"))
+        assert_equal(history["points"], [], "pre-release out point omitted")
+
+        payload["entries"] = replacements
+        replacements, _ = apply_successful_chart(
+            root, payload, config, chart_row, [],
+            "2026-08-02T00:00:00+09:00", "2026-08-02T00:05:00+09:00",
+        )
+        assert_equal(replacements[0]["status"], "out", "release-day out status")
+        assert_equal(
+            replacements[0]["outOfChartHistory"][0]["startAt"],
+            "2026-08-02T00:00:00+09:00",
+            "release-day out history retained",
+        )
+
+        payload["entries"] = replacements
+        replacements, _ = apply_successful_chart(
+            root, payload, config, chart_row,
+            [{"rank": 10, "title": "New Song", "artist": "RESCENE"}],
+            "2026-08-03T00:00:00+09:00", "2026-08-03T00:05:00+09:00",
+        )
+        assert_equal(
+            replacements[0]["outOfChartHistory"][0]["endAt"],
+            "2026-08-03T00:00:00+09:00",
+            "release-day out range closed by rank",
+        )
+
+
 if __name__ == "__main__":
     parser_tests()
     state_tests()
+    release_boundary_tests()
     print("Korean chart offline regression tests passed.")

@@ -9,7 +9,15 @@ from typing import Any
 
 from bs4 import BeautifulSoup
 
-from korean_chart_core import KST, compact, safe_int, summarize_history
+from korean_chart_core import (
+    KST,
+    compact,
+    is_pre_release_out_point,
+    prune_pre_release_out_history,
+    rebuild_out_of_chart_history,
+    safe_int,
+    summarize_history,
+)
 
 GUYSO_BASE = "https://xn--o39an51b2re.com"
 GUYSO_SOURCE = {
@@ -366,8 +374,9 @@ def parse_history_page(chart_id: str, html: str, *, max_rank: int, source_url: s
     return []
 
 
-def merge_historical_points(history: dict[str, Any], incoming: list[dict[str, Any]], *, checked_at: str) -> tuple[int, int]:
+def merge_historical_points(history: dict[str, Any], incoming: list[dict[str, Any]], *, checked_at: str, release_date: Any = "") -> tuple[int, int]:
     """Merge backfill points without replacing live/official observations."""
+    prune_pre_release_out_history(history, release_date)
     existing = [point for point in history.get("points", []) if isinstance(point, dict) and point.get("chartAt")]
     by_time = {str(point["chartAt"]): dict(point) for point in existing}
     added = 0
@@ -375,7 +384,9 @@ def merge_historical_points(history: dict[str, Any], incoming: list[dict[str, An
     for raw in incoming:
         chart_at = str(raw.get("chartAt") or "")
         rank = safe_int(raw.get("rank"))
-        if not chart_at or rank is None:
+        if not chart_at or is_pre_release_out_point(raw, release_date):
+            continue
+        if rank is None:
             continue
         candidate = dict(raw)
         candidate["checkedAt"] = checked_at
@@ -389,6 +400,7 @@ def merge_historical_points(history: dict[str, Any], incoming: list[dict[str, An
         # A live/official observation always wins on an identical chart period.
     points = sorted(by_time.values(), key=lambda point: str(point.get("chartAt") or ""))
     history["points"] = points
+    history["outOfChartHistory"] = rebuild_out_of_chart_history(points, release_date)
     history["summary"] = {
         **summarize_history(points),
         **{key: value for key, value in (history.get("summary") or {}).items() if key in {"currentRank", "status"}},

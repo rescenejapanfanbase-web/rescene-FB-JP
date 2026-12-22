@@ -15,9 +15,11 @@ from korean_chart_core import (
     KST,
     atomic_write_json,
     finalize_public_payload,
+    is_pre_release_out_point,
     iso_kst,
     json_to_js,
     load_json,
+    rebuild_out_of_chart_history,
     safe_int,
     summarize_history,
 )
@@ -67,31 +69,6 @@ def valid_point(point: dict[str, Any], chart_id: str) -> bool:
     return checked_at >= publication_at
 
 
-def rebuild_outages(points: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    ranges: list[dict[str, Any]] = []
-    for point in sorted(points, key=lambda row: str(row.get("chartAt") or "")):
-        rank = safe_int(point.get("rank"))
-        chart_at = str(point.get("chartAt") or "")
-        checked_at = str(point.get("checkedAt") or "")
-        if rank is None:
-            if ranges and not ranges[-1].get("endAt"):
-                ranges[-1]["lastObservedAt"] = chart_at
-                ranges[-1]["lastCheckedAt"] = checked_at
-                ranges[-1]["observations"] = int(ranges[-1].get("observations") or 0) + 1
-            else:
-                ranges.append({
-                    "startAt": chart_at,
-                    "endAt": "",
-                    "lastObservedAt": chart_at,
-                    "lastCheckedAt": checked_at,
-                    "observations": 1,
-                })
-        elif ranges and not ranges[-1].get("endAt"):
-            ranges[-1]["endAt"] = chart_at
-            ranges[-1]["lastCheckedAt"] = checked_at
-    return ranges
-
-
 def movement_from(previous: int | None, current: int | None, had_history: bool) -> tuple[int | None, str, str]:
     if current is None:
         return None, "stay-out" if previous is None else "out", "out"
@@ -107,6 +84,11 @@ def main() -> int:
     if not isinstance(config, dict) or not isinstance(public, dict):
         raise RuntimeError("韓国チャート設定または公開データを読み込めません。")
 
+    release_dates = {
+        song.get("id"): song.get("releaseDate")
+        for song in config.get("songs", [])
+        if isinstance(song, dict)
+    }
     entries = {
         (entry.get("songId"), entry.get("chartId")): dict(entry)
         for entry in public.get("entries", [])
@@ -125,14 +107,25 @@ def main() -> int:
                 point for point in history.get("points", [])
                 if isinstance(point, dict)
             ]
-            retained = [point for point in original if valid_point(point, chart_id)]
+            release_date = release_dates.get(history.get("songId"))
+            retained = [
+                point for point in original
+                if valid_point(point, chart_id)
+                and not is_pre_release_out_point(point, release_date)
+            ]
             removed = len(original) - len(retained)
-            if not removed:
+            has_pre_release_range = any(
+                isinstance(item, dict)
+                and str(item.get("startAt") or "")[:10]
+                < str(release_date or "")
+                for item in history.get("outOfChartHistory", [])
+            )
+            if not removed and not has_pre_release_range:
                 continue
 
             retained.sort(key=lambda row: str(row.get("chartAt") or ""))
             history["points"] = retained
-            history["outOfChartHistory"] = rebuild_outages(retained)
+            history["outOfChartHistory"] = rebuild_out_of_chart_history(retained, release_date)
             stats = summarize_history(retained)
             ranked = [point for point in retained if safe_int(point.get("rank")) is not None]
             current = safe_int(retained[-1].get("rank")) if retained else None

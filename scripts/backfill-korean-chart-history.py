@@ -150,6 +150,8 @@ def update_public_history_summaries(public: dict[str, Any], config: dict[str, An
         entry = entries.get((song_id, chart_id)) or make_entry(song, chart)
         entry.update({
             **stats,
+            "outOfChartCount": len(history.get("outOfChartHistory", [])),
+            "outOfChartHistory": history.get("outOfChartHistory", [])[-20:],
             "songId": song_id,
             "songTitle": song["title"],
             "chartId": chart_id,
@@ -230,7 +232,12 @@ def main() -> int:
                         "points": [],
                         "outOfChartHistory": [],
                     })
-                    add_count, update_count = merge_historical_points(history, points, checked_at=checked_at)
+                    add_count, update_count = merge_historical_points(
+                        history,
+                        points,
+                        checked_at=checked_at,
+                        release_date=song.get("releaseDate"),
+                    )
                     history["generatedAt"] = checked_at
                     history["songTitle"] = song["title"]
                     history["chartName"] = charts[chart_id]["name"]

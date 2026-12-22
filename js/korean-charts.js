@@ -65,6 +65,24 @@
       :'';
   };
   const rankLabel=(value)=>isRank(value)?`#${Number(value)}`:'圏外';
+  const releaseDayForSong=(songId)=>String(songMap[songId]?.releaseDate||'').slice(0,10);
+  const isPreReleaseOutPoint=(point,songId)=>{
+    const releaseDay=releaseDayForSong(songId);
+    const pointDay=dayKey(point?.chartAt);
+    return Boolean(releaseDay&&pointDay&&pointDay<releaseDay&&!isRank(point?.rank));
+  };
+  const filteredOutages=(outages,songId)=>{
+    const releaseDay=releaseDayForSong(songId);
+    if(!releaseDay)return Array.isArray(outages)?outages:[];
+    return (Array.isArray(outages)?outages:[]).flatMap(item=>{
+      const startDay=dayKey(item?.startAt);
+      if(!startDay||startDay>=releaseDay)return [item];
+      const lastObservedDay=dayKey(item?.lastObservedAt);
+      const endDay=dayKey(item?.endAt);
+      if((lastObservedDay&&lastObservedDay<releaseDay)||(!lastObservedDay&&endDay&&endDay<=releaseDay))return [];
+      return [{...item,startAt:`${releaseDay}T00:00:00+09:00`}];
+    });
+  };
   const statusOf=(chartId)=>sourceStatus[chartId]||{};
 
   function movement(entry){
@@ -561,7 +579,8 @@
   }
 
   function renderSelectedHistory(){
-    const allPoints=sortedPoints(selectedHistory.points);
+    const allPoints=sortedPoints(selectedHistory.points)
+      .filter(point=>!isPreReleaseOutPoint(point,selectedEntry?.songId));
     const range=byId('historyRangeSelector')?.value||'all';
     const hourly=selectedHistoryChart?.cadence==='hourly';
     const rangeWrap=byId('historyRangeSelector')?.closest('.chart-history-range');
@@ -599,7 +618,7 @@
     sourceParts.push(`<span>${hourly?`${displayedDay||'最新'}の1日分`: `${visible.length.toLocaleString('ja-JP')}点表示`}</span>`);
     if(byId('chartHistorySource'))byId('chartHistorySource').innerHTML=sourceParts.join('<i>／</i>');
 
-    const outages=Array.isArray(selectedHistory.outOfChartHistory)?selectedHistory.outOfChartHistory:[];
+    const outages=filteredOutages(selectedHistory.outOfChartHistory,selectedEntry?.songId);
     if(byId('chartOutHistory')){
       byId('chartOutHistory').innerHTML=outages.length
         ?`<h4>圏外履歴</h4><div class="chart-out-list">${outages.slice(-12).reverse().map(item=>`<span class="chart-out-chip">${esc(dateTime(item.startAt,true))} → ${esc(item.endAt?dateTime(item.endAt,true):'継続中')}</span>`).join('')}</div>`

@@ -119,8 +119,46 @@ def merge_tests():
     equal(history["summary"]["currentRank"], 8, "summary current preserved")
 
 
+def release_boundary_merge_tests():
+    history = {
+        "points": [
+            {"chartAt": "2026-08-01T00:00:00+09:00", "rank": None},
+            {"chartAt": "2026-08-02T00:00:00+09:00", "rank": None},
+        ],
+        "outOfChartHistory": [{
+            "startAt": "2026-08-01T00:00:00+09:00",
+            "endAt": "",
+            "lastObservedAt": "2026-08-02T00:00:00+09:00",
+            "observations": 2,
+        }],
+        "summary": {"currentRank": None, "status": "out"},
+    }
+    added, updated = merge_historical_points(history, [
+        {"chartAt": "2026-07-31T00:00:00+09:00", "rank": None, "origin": "guyso"},
+        {"chartAt": "2026-08-03T00:00:00+09:00", "rank": 10, "origin": "guyso"},
+    ], checked_at="2026-08-04T00:00:00+09:00", release_date="2026-08-02")
+    equal((added, updated), (1, 0), "release-boundary merge counters")
+    equal(
+        [(point["chartAt"], point["rank"]) for point in history["points"]],
+        [("2026-08-02T00:00:00+09:00", None), ("2026-08-03T00:00:00+09:00", 10)],
+        "pre-release out points removed, release day retained",
+    )
+    equal(
+        history["outOfChartHistory"],
+        [{
+            "startAt": "2026-08-02T00:00:00+09:00",
+            "endAt": "2026-08-03T00:00:00+09:00",
+            "lastObservedAt": "2026-08-02T00:00:00+09:00",
+            "lastCheckedAt": "2026-08-04T00:00:00+09:00",
+            "observations": 1,
+        }],
+        "out range starts on release day",
+    )
+
+
 if __name__ == "__main__":
     parser_tests()
     backfill_entrypoint_tests()
     merge_tests()
+    release_boundary_merge_tests()
     print("Korean chart history regression tests passed.")

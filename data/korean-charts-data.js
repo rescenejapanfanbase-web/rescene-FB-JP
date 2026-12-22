@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:48:44+09:00",
+  "generatedAt": "2026-12-22T21:56:09+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -880,11 +880,11 @@ window.RESCENE_KOREAN_CHARTS = {
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-10-23T18:00:00+09:00",
+          "startAt": "2026-11-03T00:00:00+09:00",
           "endAt": "2026-11-03T23:00:00+09:00",
           "lastObservedAt": "2026-11-03T18:00:00+09:00",
           "lastCheckedAt": "2026-11-03T23:59:32+09:00",
-          "observations": 82
+          "observations": 6
         }
       ],
       "lastCheckedAt": "2026-12-22T17:44:11+09:00",
@@ -1181,16 +1181,8 @@ window.RESCENE_KOREAN_CHARTS = {
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
       "lastChartedAt": "2026-12-21T00:00:00+09:00",
       "chartDays": 40,
-      "outOfChartCount": 1,
-      "outOfChartHistory": [
-        {
-          "startAt": "2026-10-23T00:00:00+09:00",
-          "endAt": "2026-11-03T00:00:00+09:00",
-          "lastObservedAt": "2026-11-02T00:00:00+09:00",
-          "lastCheckedAt": "2026-11-04T20:38:01+09:00",
-          "observations": 11
-        }
-      ],
+      "outOfChartCount": 0,
+      "outOfChartHistory": [],
       "lastCheckedAt": "2026-12-22T20:48:44+09:00",
       "chartAt": "2026-12-21T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--melon-daily.json"
@@ -1842,11 +1834,11 @@ window.RESCENE_KOREAN_CHARTS = {
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-10-23T18:00:00+09:00",
+          "startAt": "2026-11-03T00:00:00+09:00",
           "endAt": "2026-11-03T23:00:00+09:00",
           "lastObservedAt": "2026-11-03T18:00:00+09:00",
           "lastCheckedAt": "2026-11-03T23:59:32+09:00",
-          "observations": 82
+          "observations": 6
         }
       ],
       "lastCheckedAt": "2026-12-22T17:44:11+09:00",
@@ -2151,16 +2143,8 @@ window.RESCENE_KOREAN_CHARTS = {
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
       "lastChartedAt": "2026-12-21T00:00:00+09:00",
       "chartDays": 40,
-      "outOfChartCount": 1,
-      "outOfChartHistory": [
-        {
-          "startAt": "2026-10-23T00:00:00+09:00",
-          "endAt": "2026-11-03T00:00:00+09:00",
-          "lastObservedAt": "2026-11-02T00:00:00+09:00",
-          "lastCheckedAt": "2026-11-04T19:53:05+09:00",
-          "observations": 11
-        }
-      ],
+      "outOfChartCount": 0,
+      "outOfChartHistory": [],
       "lastCheckedAt": "2026-12-22T19:09:18+09:00",
       "chartAt": "2026-12-21T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--genie-daily.json"
@@ -2529,11 +2513,11 @@ window.RESCENE_KOREAN_CHARTS = {
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-10-23T18:00:00+09:00",
+          "startAt": "2026-11-03T00:00:00+09:00",
           "endAt": "2026-11-03T23:00:00+09:00",
           "lastObservedAt": "2026-11-03T18:00:00+09:00",
           "lastCheckedAt": "2026-11-03T23:59:32+09:00",
-          "observations": 70
+          "observations": 6
         }
       ],
       "lastCheckedAt": "2026-12-22T17:44:11+09:00",
@@ -2830,16 +2814,8 @@ window.RESCENE_KOREAN_CHARTS = {
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
       "lastChartedAt": "2026-12-21T00:00:00+09:00",
       "chartDays": 40,
-      "outOfChartCount": 1,
-      "outOfChartHistory": [
-        {
-          "startAt": "2026-10-23T00:00:00+09:00",
-          "endAt": "2026-11-03T00:00:00+09:00",
-          "lastObservedAt": "2026-11-02T00:00:00+09:00",
-          "lastCheckedAt": "2026-11-04T19:53:05+09:00",
-          "observations": 11
-        }
-      ],
+      "outOfChartCount": 0,
+      "outOfChartHistory": [],
       "lastCheckedAt": "2026-12-22T19:09:18+09:00",
       "chartAt": "2026-12-21T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--bugs-daily.json"
@@ -3201,11 +3177,11 @@ window.RESCENE_KOREAN_CHARTS = {
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-10-23T18:00:00+09:00",
+          "startAt": "2026-11-03T00:00:00+09:00",
           "endAt": "2026-11-03T23:00:00+09:00",
           "lastObservedAt": "2026-11-03T18:00:00+09:00",
           "lastCheckedAt": "2026-11-03T23:59:32+09:00",
-          "observations": 82
+          "observations": 6
         }
       ],
       "lastCheckedAt": "2026-12-22T17:44:11+09:00",
@@ -3513,11 +3489,11 @@ window.RESCENE_KOREAN_CHARTS = {
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-10-24T00:00:00+09:00",
+          "startAt": "2026-11-03T00:00:00+09:00",
           "endAt": "2026-11-04T00:00:00+09:00",
           "lastObservedAt": "2026-11-03T00:00:00+09:00",
           "lastCheckedAt": "2026-11-04T11:20:32+09:00",
-          "observations": 11
+          "observations": 1
         }
       ],
       "lastCheckedAt": "2026-12-22T12:20:13+09:00",
@@ -3916,16 +3892,8 @@ window.RESCENE_KOREAN_CHARTS = {
       "firstChartedAt": "2026-11-09T00:00:00+09:00",
       "lastChartedAt": "2026-12-21T00:00:00+09:00",
       "chartDays": 7,
-      "outOfChartCount": 1,
-      "outOfChartHistory": [
-        {
-          "startAt": "2026-10-19T00:00:00+09:00",
-          "endAt": "2026-11-09T00:00:00+09:00",
-          "lastObservedAt": "2026-11-02T00:00:00+09:00",
-          "lastCheckedAt": "2026-11-09T19:17:32+09:00",
-          "observations": 3
-        }
-      ],
+      "outOfChartCount": 0,
+      "outOfChartHistory": [],
       "lastCheckedAt": "2026-12-22T18:30:34+09:00",
       "chartAt": "2026-12-21T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--youtube-kr.json"
@@ -4259,11 +4227,11 @@ window.RESCENE_KOREAN_CHARTS = {
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-10-24T00:00:00+09:00",
+          "startAt": "2026-11-03T00:00:00+09:00",
           "endAt": "2026-11-05T00:00:00+09:00",
           "lastObservedAt": "2026-11-04T00:00:00+09:00",
           "lastCheckedAt": "2026-11-05T17:06:06+09:00",
-          "observations": 12
+          "observations": 2
         }
       ],
       "lastCheckedAt": "2026-12-22T16:43:37+09:00",

@@ -7,7 +7,7 @@ import json
 import re
 import unicodedata
 from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -313,6 +313,122 @@ def summarize_history(points: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def parse_release_date(value: Any) -> date | None:
+    """Return a song release date (YYYY-MM-DD), or None when unset/invalid."""
+    text = str(value or "").strip()[:10]
+    try:
+        return date.fromisoformat(text)
+    except ValueError:
+        return None
+
+
+def chart_point_date(value: Any) -> date | None:
+    """Return the KST calendar date of a chart timestamp."""
+    text = str(value or "").strip()
+    if not text:
+        return None
+    try:
+        parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=KST)
+    return parsed.astimezone(KST).date()
+
+
+def is_pre_release_out_point(point: dict[str, Any], release_date_value: Any) -> bool:
+    """True only for an out-of-chart observation before the release date.
+
+    The release date itself is included in the published history. Ranked
+    observations are never treated as pre-release out-of-chart history.
+    """
+    release = parse_release_date(release_date_value)
+    point_date = chart_point_date(point.get("chartAt"))
+    return bool(
+        release
+        and point_date
+        and point_date < release
+        and safe_int(point.get("rank")) is None
+    )
+
+
+def rebuild_out_of_chart_history(
+    points: list[dict[str, Any]],
+    release_date_value: Any = "",
+) -> list[dict[str, Any]]:
+    """Rebuild out-of-chart ranges, starting no earlier than release day."""
+    ranges: list[dict[str, Any]] = []
+    for point in sorted(points, key=lambda row: str(row.get("chartAt") or "")):
+        if not isinstance(point, dict) or not point.get("chartAt"):
+            continue
+        if is_pre_release_out_point(point, release_date_value):
+            continue
+        chart_at = str(point.get("chartAt") or "")
+        checked_at = str(point.get("checkedAt") or chart_at)
+        if safe_int(point.get("rank")) is None:
+            if ranges and not ranges[-1].get("endAt"):
+                ranges[-1]["lastObservedAt"] = chart_at
+                ranges[-1]["lastCheckedAt"] = checked_at
+                ranges[-1]["observations"] = int(ranges[-1].get("observations") or 0) + 1
+            else:
+                ranges.append({
+                    "startAt": chart_at,
+                    "endAt": "",
+                    "lastObservedAt": chart_at,
+                    "lastCheckedAt": checked_at,
+                    "observations": 1,
+                })
+        elif ranges and not ranges[-1].get("endAt"):
+            ranges[-1]["endAt"] = chart_at
+            ranges[-1]["lastCheckedAt"] = checked_at
+    return ranges
+
+
+def prune_pre_release_out_history(history: dict[str, Any], release_date_value: Any) -> bool:
+    """Remove pre-release out observations and rebuild their ranges."""
+    original_points = [point for point in history.get("points", []) if isinstance(point, dict)]
+    points = [
+        point for point in original_points
+        if not is_pre_release_out_point(point, release_date_value)
+    ]
+    ranges = rebuild_out_of_chart_history(points, release_date_value)
+    changed = points != original_points or ranges != history.get("outOfChartHistory", [])
+    history["points"] = points
+    history["outOfChartHistory"] = ranges
+    return changed
+
+
+def filter_out_of_chart_history(
+    ranges: list[dict[str, Any]],
+    release_date_value: Any,
+) -> list[dict[str, Any]]:
+    """Clip/drop stored ranges when the underlying points are unavailable."""
+    release = parse_release_date(release_date_value)
+    if not release:
+        return [dict(item) for item in ranges if isinstance(item, dict)]
+    filtered: list[dict[str, Any]] = []
+    for raw in ranges:
+        if not isinstance(raw, dict):
+            continue
+        item = dict(raw)
+        start_date = chart_point_date(item.get("startAt"))
+        if start_date and start_date < release:
+            last_observed = chart_point_date(item.get("lastObservedAt"))
+            end_date = chart_point_date(item.get("endAt"))
+            if (last_observed and last_observed < release) or (
+                not last_observed and end_date and end_date <= release
+            ):
+                continue
+            item["startAt"] = datetime(
+                release.year, release.month, release.day, tzinfo=KST
+            ).isoformat()
+            # The exact retained observation count cannot be derived from a
+            # clipped range alone; rebuilt histories replace this value.
+            item["observations"] = None
+        filtered.append(item)
+    return filtered
+
+
 def append_observation(
     history: dict[str, Any],
     *,
@@ -391,18 +507,34 @@ def apply_successful_chart(
                 for key in ("origin", "sourceName", "sourceUrl", "views")
                 if matched.get(key) not in (None, "")
             }
-        changed = append_observation(
-            history,
-            rank=rank,
-            chart_at=chart_at,
-            checked_at=checked_at,
-            source_rank=safe_int(matched.get("rank")) if matched else None,
-            source_metadata=source_metadata,
+        release_date = song.get("releaseDate")
+        pruned = prune_pre_release_out_history(history, release_date)
+        pre_release_out = is_pre_release_out_point(
+            {"chartAt": chart_at, "rank": rank}, release_date
         )
-        if changed or not hpath.exists():
-            update_out_of_chart_ranges(history, rank=rank, chart_at=chart_at, checked_at=checked_at)
+        if pre_release_out:
+            # Do not record a song as out of chart before it was released.
+            # Release-day observations (ranked or out) are retained.
+            changed = pruned
+        else:
+            changed = append_observation(
+                history,
+                rank=rank,
+                chart_at=chart_at,
+                checked_at=checked_at,
+                source_rank=safe_int(matched.get("rank")) if matched else None,
+                source_metadata=source_metadata,
+            ) or pruned
+            history["outOfChartHistory"] = rebuild_out_of_chart_history(
+                history.get("points", []), release_date
+            )
         stats = summarize_history(history.get("points", []))
-        if rank is None:
+        if pre_release_out:
+            movement = None
+            movement_type = "untracked"
+            status = "untracked"
+            previous_rank = None
+        elif rank is None:
             movement = None
             movement_type = "out" if previous_rank is not None else "stay-out"
             status = "out"
@@ -446,6 +578,24 @@ def finalize_public_payload(public_payload: dict[str, Any], config: dict[str, An
     public_payload["configSource"] = config.get("source", "unknown")
     public_payload["charts"] = config.get("charts", [])
     public_payload["songs"] = config.get("songs", [])
+    release_dates = {
+        x["id"]: x.get("releaseDate")
+        for x in config.get("songs", [])
+        if isinstance(x, dict) and x.get("id")
+    }
+    for entry in public_payload.get("entries", []):
+        if not isinstance(entry, dict):
+            continue
+        original_ranges = entry.get("outOfChartHistory", [])
+        filtered_ranges = filter_out_of_chart_history(
+            original_ranges, release_dates.get(entry.get("songId"))
+        )
+        dropped = len(original_ranges) - len(filtered_ranges)
+        entry["outOfChartHistory"] = filtered_ranges
+        if dropped:
+            entry["outOfChartCount"] = max(
+                0, int(entry.get("outOfChartCount") or 0) - dropped
+            )
     public_payload["entries"] = sorted(
         [x for x in public_payload.get("entries", []) if x.get("songId") in published_song_ids and x.get("chartId") in published_chart_ids],
         key=lambda x: (
