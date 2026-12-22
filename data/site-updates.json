@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:21:38.305951+00:00",
+  "generatedAt": "2026-12-22T21:25:55.260588+00:00",
   "items": [
     {
       "date": "2026-12-23",
@@ -81,16 +81,16 @@
       "date": "2026-12-22",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "38254e1",
+      "commit": "9f8e1bf",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
+        "assets/mv/youtube/_zzAi5x0cXc.jpg",
+        "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w480.webp",
+        "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w768.webp",
+        "data/image-manifest.json",
+        "data/image-optimization.json",
         "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/mv-data.js",
-        "data/mv.json",
-        "data/notion-records-sync-status.json"
+        "data/language-catalog.json"
       ]
     },
     {
