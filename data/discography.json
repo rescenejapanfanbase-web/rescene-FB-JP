@@ -419,8 +419,7 @@
         }
       ],
       "appleMusic": "https://music.apple.com/jp/album/farewall-for-myself/6849067510?i=6849067518",
-      "spotify": "",
-      "spotifyUnavailable": true,
+      "spotify": "https://open.spotify.com/track/4frb7q3aj4TRu8KsijIziz",
       "cover": "assets/discography/notion/farewall-for-myself.jpg",
       "order": 9999,
       "published": true,
