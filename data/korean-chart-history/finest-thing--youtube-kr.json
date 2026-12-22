@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "songId": "finest-thing",
+  "songTitle": "Finest Thing",
+  "chartId": "youtube-kr",
+  "chartName": "YouTube Music Korea Top Songs",
+  "points": [
+    {
+      "chartAt": "2026-11-02T00:00:00+09:00",
+      "rank": 65,
+      "origin": "guyso",
+      "sourceName": "가이섬",
+      "sourceUrl": "https://xn--o39an51b2re.com/chart/youtube/track-weekly/trend/ranking/565f6b7a7154616d386c51",
+      "isoYear": 2026,
+      "isoWeek": 45,
+      "views": 540906,
+      "checkedAt": "2026-12-23T08:02:04+09:00"
+    },
+    {
+      "chartAt": "2026-11-09T00:00:00+09:00",
+      "rank": 23,
+      "origin": "guyso",
+      "sourceName": "가이섬",
+      "sourceUrl": "https://xn--o39an51b2re.com/chart/youtube/track-weekly/trend/ranking/565f6b7a7154616d386c51",
+      "isoYear": 2026,
+      "isoWeek": 46,
+      "views": 1152838,
+      "checkedAt": "2026-12-23T08:02:04+09:00"
+    },
+    {
+      "chartAt": "2026-11-16T00:00:00+09:00",
+      "rank": 61,
+      "origin": "guyso",
+      "sourceName": "가이섬",
+      "sourceUrl": "https://xn--o39an51b2re.com/chart/youtube/track-weekly/trend/ranking/565f6b7a7154616d386c51",
+      "isoYear": 2026,
+      "isoWeek": 47,
+      "views": 584390,
+      "checkedAt": "2026-12-23T08:02:04+09:00"
+    },
+    {
+      "chartAt": "2026-11-23T00:00:00+09:00",
+      "rank": 99,
+      "origin": "guyso",
+      "sourceName": "가이섬",
+      "sourceUrl": "https://xn--o39an51b2re.com/chart/youtube/track-weekly/trend/ranking/565f6b7a7154616d386c51",
+      "isoYear": 2026,
+      "isoWeek": 48,
+      "views": 405192,
+      "checkedAt": "2026-12-23T08:02:04+09:00"
+    }
+  ],
+  "outOfChartHistory": [],
+  "summary": {
+    "peakRank": 23,
+    "firstChartedAt": "2026-11-02T00:00:00+09:00",
+    "lastChartedAt": "2026-11-23T00:00:00+09:00",
+    "chartDays": 4,
+    "pointCount": 4
+  },
+  "sources": [
+    {
+      "id": "guyso",
+      "name": "가이섬",
+      "url": "https://xn--o39an51b2re.com",
+      "role": "historical-backfill"
+    }
+  ],
+  "generatedAt": "2026-12-23T08:02:04+09:00",
+  "backfill": {
+    "source": "가이섬",
+    "sourceUrl": "https://xn--o39an51b2re.com/chart/youtube/track-weekly/trend/ranking/565f6b7a7154616d386c51",
+    "lastRunAt": "2026-12-23T08:02:04+09:00",
+    "importedThisRun": 4,
+    "updatedThisRun": 0
+  }
+}
