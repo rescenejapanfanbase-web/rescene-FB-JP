@@ -1,6 +1,17 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-22T03:15:47.364638+00:00",
+  "generatedAt": "2026-12-22T06:35:58.698782+00:00",
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "feat: add Spotify link for MINAMI Farewall For Myself",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "75d2da1",
+      "files": [
+        "data/discography-data.js",
+        "data/discography-manual.json",
+        "data/discography.json"
+      ]
+    },
     {
       "date": "2026-12-22",
       "title": "chore: update external link report",
@@ -24,6 +35,22 @@ window.RESCENE_SITE_UPDATES = {
         "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
         "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
         "scripts/__pycache__/check-external-links.cpython-313.pyc"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "3bd2597",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/mv-data.js",
+        "data/mv.json",
+        "data/seo-status.json"
       ]
     },
     {
@@ -65,24 +92,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "2d28077",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Add Dec 22 LeeMujin Service (Minami), Dec 26 Omniscient Interfering View, Dec 30 SBS Entertainment Awards stage to schedule",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "aac9493",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "22b27a3",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
