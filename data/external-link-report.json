@@ -1,37 +1,29 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T23:48:13Z",
-  "startedAt": "2026-12-20T23:48:07Z",
-  "elapsedSeconds": 6.15,
+  "generatedAt": "2026-12-22T02:21:03Z",
+  "startedAt": "2026-12-22T02:20:54Z",
+  "elapsedSeconds": 9.93,
   "summary": {
-    "checked": 117,
-    "ok": 110,
-    "warning": 7,
+    "checked": 120,
+    "ok": 118,
+    "warning": 2,
     "broken": 0,
-    "hosts": 28
+    "hosts": 31
   },
   "services": [
-    {
-      "key": "x",
-      "label": "X",
-      "checked": 29,
-      "ok": 25,
-      "warning": 4,
-      "broken": 0
-    },
-    {
-      "key": "other",
-      "label": "birthdayadjp.shop",
-      "checked": 15,
-      "ok": 13,
-      "warning": 2,
-      "broken": 0
-    },
     {
       "key": "facebook",
       "label": "Facebook",
       "checked": 1,
       "ok": 0,
+      "warning": 1,
+      "broken": 0
+    },
+    {
+      "key": "other",
+      "label": "www.bntnews.co.kr",
+      "checked": 18,
+      "ok": 17,
       "warning": 1,
       "broken": 0
     },
@@ -116,6 +108,14 @@
       "broken": 0
     },
     {
+      "key": "x",
+      "label": "X",
+      "checked": 29,
+      "ok": 29,
+      "warning": 0,
+      "broken": 0
+    },
+    {
       "key": "youtube",
       "label": "YouTube",
       "checked": 22,
@@ -125,29 +125,6 @@
     }
   ],
   "items": [
-    {
-      "url": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
-      "normalizedUrl": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
-      "finalUrl": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
-      "service": "birthdayadjp.shop",
-      "serviceKey": "other",
-      "status": "warning",
-      "httpStatus": 429,
-      "message": "HTTP 429（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "articles/rescene-3-ff6ccf6554.html",
-          "line": 63,
-          "label": "クラウドファンディングはこちら ↗"
-        },
-        {
-          "file": "data/news.json",
-          "line": 28,
-          "label": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！"
-        }
-      ]
-    },
     {
       "url": "https://www.facebook.com/RESCENE.official",
       "normalizedUrl": "https://www.facebook.com/RESCENE.official",
@@ -191,98 +168,6 @@
           "file": "data/news.json",
           "line": 78,
           "label": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/Rescene_FB_JP",
-      "normalizedUrl": "https://x.com/Rescene_FB_JP",
-      "finalUrl": "https://x.com/Rescene_FB_JP",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "warning",
-      "httpStatus": 403,
-      "message": "HTTP 403（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "articles/fanbase-site.html",
-          "line": 62,
-          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
-        },
-        {
-          "file": "data/news-manual.json",
-          "line": 239,
-          "label": "RESCENE JAPAN FANBASE ウェブサイト"
-        },
-        {
-          "file": "data/news.json",
-          "line": 15,
-          "label": "RESCENE JAPAN FANBASE ウェブサイト"
-        },
-        {
-          "file": "fanbase-site.html",
-          "line": 62,
-          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/rescene_fb_jp?s=11",
-      "normalizedUrl": "https://x.com/rescene_fb_jp",
-      "finalUrl": "https://x.com/rescene_fb_jp",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "warning",
-      "httpStatus": 403,
-      "message": "HTTP 403（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/contact.json",
-          "line": 31,
-          "label": "メイン案内"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/RESCENE_twt",
-      "normalizedUrl": "https://x.com/RESCENE_twt",
-      "finalUrl": "https://x.com/RESCENE_twt",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "warning",
-      "httpStatus": 403,
-      "message": "HTTP 403（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 40,
-          "label": "Members X"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/RESCENEofficial",
-      "normalizedUrl": "https://x.com/RESCENEofficial",
-      "finalUrl": "https://x.com/RESCENEofficial",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "warning",
-      "httpStatus": 403,
-      "message": "HTTP 403（自動確認が制限されています）",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 26,
-          "label": "Official X"
-        },
-        {
-          "file": "index.html",
-          "line": 181,
-          "label": "Official X"
         }
       ]
     },
@@ -603,6 +488,29 @@
           "file": "index.html",
           "line": 182,
           "label": "Apple Music"
+        }
+      ]
+    },
+    {
+      "url": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
+      "normalizedUrl": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
+      "finalUrl": "https://en.birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project?shpxid=a9d1361f-c52d-4701-aad1-93a87008e048",
+      "service": "birthdayadjp.shop",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "articles/rescene-3-ff6ccf6554.html",
+          "line": 63,
+          "label": "クラウドファンディングはこちら ↗"
+        },
+        {
+          "file": "data/news.json",
+          "line": 28,
+          "label": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！"
         }
       ]
     },
@@ -1229,7 +1137,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2861,
+          "line": 2915,
           "label": "제41회 골든디스크 어워즈"
         }
       ]
@@ -1247,7 +1155,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2895,
+          "line": 2949,
           "label": "[PULSE] 発売記念ファンサイン会 - 디어마이뮤즈"
         }
       ]
@@ -1397,7 +1305,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2709,
+          "line": 2727,
           "label": "2026 KBS芸能大賞 40周年祝賀公演"
         }
       ]
@@ -1492,7 +1400,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797810492059&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797906058339&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1531,6 +1439,24 @@
       ]
     },
     {
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765222",
+      "normalizedUrl": "https://www.inven.co.kr/board/webzine/2097/2765222",
+      "finalUrl": "https://www.inven.co.kr/board/webzine/2097/2765222",
+      "service": "www.inven.co.kr",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2690,
+          "label": "KBS「리무진서비스」EP.248 年末特集（ミナミ出演）"
+        }
+      ]
+    },
+    {
       "url": "https://www.mydaily.co.kr/page/view/2026120810182991734",
       "normalizedUrl": "https://www.mydaily.co.kr/page/view/2026120810182991734",
       "finalUrl": "https://www.mydaily.co.kr/page/view/2026120810182991734",
@@ -1558,8 +1484,26 @@
         },
         {
           "file": "data/schedule.json",
-          "line": 2765,
+          "line": 2801,
           "label": "2026 MBC放送芸能大賞（ミナミMC／ウォニ プレゼンター）"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newsen.com/news_view.php?uid=202612192253076110",
+      "normalizedUrl": "https://www.newsen.com/news_view.php?uid=202612192253076110",
+      "finalUrl": "https://www.newsen.com/news_view.php?uid=202612192253076110",
+      "service": "www.newsen.com",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2764,
+          "label": "MBC「전지적 참견 시점」第430回（RESCENE出演）"
         }
       ]
     },
@@ -1599,7 +1543,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2821,
+          "line": 2875,
           "label": "2026 MBC歌謡大祭典〈SHOUT OUT〉"
         }
       ]
@@ -1637,6 +1581,24 @@
           "file": "data/schedule.json",
           "line": 2597,
           "label": "Mnet Plus「MY FIRST MAMA」RESCENE編 公開"
+        }
+      ]
+    },
+    {
+      "url": "https://www.xportsnews.com/article/2230585",
+      "normalizedUrl": "https://www.xportsnews.com/article/2230585",
+      "finalUrl": "https://www.xportsnews.com/article/2230585",
+      "service": "www.xportsnews.com",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2819,
+          "label": "2026 SBS芸能大賞 特別ステージ（イ・ジヘ＆テリと「Pretty Girl」）"
         }
       ]
     },
@@ -1863,6 +1825,39 @@
       ]
     },
     {
+      "url": "https://x.com/Rescene_FB_JP",
+      "normalizedUrl": "https://x.com/Rescene_FB_JP",
+      "finalUrl": "https://x.com/Rescene_FB_JP",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "articles/fanbase-site.html",
+          "line": 62,
+          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
+        },
+        {
+          "file": "data/news-manual.json",
+          "line": 239,
+          "label": "RESCENE JAPAN FANBASE ウェブサイト"
+        },
+        {
+          "file": "data/news.json",
+          "line": 15,
+          "label": "RESCENE JAPAN FANBASE ウェブサイト"
+        },
+        {
+          "file": "fanbase-site.html",
+          "line": 62,
+          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
+        }
+      ]
+    },
+    {
       "url": "https://x.com/rescene_fb_jp/status/2034547997087088775?s=46",
       "normalizedUrl": "https://x.com/rescene_fb_jp/status/2034547997087088775",
       "finalUrl": "https://x.com/rescene_fb_jp/status/2034547997087088775",
@@ -1938,6 +1933,65 @@
           "file": "data/news.json",
           "line": 315,
           "label": "｢With｣で初のRAKを達成！"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/rescene_fb_jp?s=11",
+      "normalizedUrl": "https://x.com/rescene_fb_jp",
+      "finalUrl": "https://x.com/rescene_fb_jp",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/contact.json",
+          "line": 31,
+          "label": "メイン案内"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/RESCENE_twt",
+      "normalizedUrl": "https://x.com/RESCENE_twt",
+      "finalUrl": "https://x.com/RESCENE_twt",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 40,
+          "label": "Members X"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/RESCENEofficial",
+      "normalizedUrl": "https://x.com/RESCENEofficial",
+      "finalUrl": "https://x.com/RESCENEofficial",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 26,
+          "label": "Official X"
+        },
+        {
+          "file": "index.html",
+          "line": 181,
+          "label": "Official X"
         }
       ]
     },
