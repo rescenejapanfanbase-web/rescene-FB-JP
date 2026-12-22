@@ -2434,18 +2434,19 @@ BEGIN:VEVENT
 UID:manual-2026-12-30-sbs-entertainment-awards@rescene-fb.jp
 DTSTAMP:20261222T093932Z
 LAST-MODIFIED:20261222T093932Z
-SUMMARY:2026 SBS芸能大賞 特別ステージ（イ・ジヘ＆テリと
- 「Pretty Girl」）
+SUMMARY:2026 SBS芸能大賞 特別ステージ（RESCENE）
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 DESCRIPTION:「2026 SBS芸能大賞」の特別ステージにRESCENEが出
- 演し、イ・ジヘ親子と「Pretty Girl」を披露します。SBSで
- 生放送され、開始時刻は未発表です。日本ではKNTVで20:3
- 0〜翌2:00に放送予定です。\n\n関連リンク: https://www.xports
- news.com/article/2230585\n\nRESCENE JAPAN FANBASE: https://rescene-fb.jp/s
- chedule.html?date=2026-12-30&event=manual-2026-12-30-sbs-entertainment-awa
- rds
-URL:https://www.xportsnews.com/article/2230585
+ 演予定です。当初はイ・ジヘ親子と「Pretty Girl」を披露
+ する予定でしたが、イ・ジヘは12月22日に親子での出演
+ 辞退を発表しました。RESCENEのステージが予定どおり行
+ われるかは未確認です。SBSで生放送され、開始時刻は
+ 未発表です。日本ではKNTVで20:30〜翌2:00に放送予定です
+ 。\n\n関連リンク: https://www.starnewskorea.com/ja/star/2026/12/22/2
+ 026122207061993952\n\nRESCENE JAPAN FANBASE: https://rescene-fb.jp/schedul
+ e.html?date=2026-12-30&event=manual-2026-12-30-sbs-entertainment-awards
+URL:https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952
 CATEGORIES:出演
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2527,16 +2528,19 @@ SUMMARY:2026 MBC歌謡大祭典〈SHOUT OUT〉
 DTSTART:20261231T115000Z
 DTEND:20261231T125000Z
 DESCRIPTION:年末恒例の「2026 MBC歌謡大祭典」にRESCENEが出演
- します。12月14日に出演者37組が発表されました。MBCで
- 生放送され、ロッテワールドタワーの年越しカウント
- ダウンも中継されます。日本ではU-NEXTで独占生配信さ
- れます（月額会員は追加料金なし、見逃し配信あり、
- 字幕・吹替なし）。\n\n関連リンク: https://www.soompi.com/art
- icle/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup\n\nR
- ESCENE JAPAN FANBASE: https://rescene-fb.jp/schedule.html?date=2026-12-31&
- event=manual-2026-12-31-mbc-gayo-daejejeon
-URL:https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-annou
- nces-star-studded-lineup
+ します。12月14日に出演者37組が発表されました。12月22
+ 日にコラボステージ第1弾が発表され、ミナミはMEOVVの
+ アンナ、iznaのパン・ジミン、ALLDAY PROJECTのヨンソと、
+ メイとゼナはMEOVVのエラ、TUIDEのエレナ・ジアと共演し
+ ます。MBCで生放送され、ロッテワールドタワーの年越
+ しカウントダウンも中継されます。日本ではU-NEXTで独
+ 占生配信されます（月額会員は追加料金なし、見逃し
+ 配信あり、字幕・吹替なし）。\n\n関連リンク: https://www
+ .soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collabora
+ tion-lineup\n\nRESCENE JAPAN FANBASE: https://rescene-fb.jp/schedule.html?
+ date=2026-12-31&event=manual-2026-12-31-mbc-gayo-daejejeon
+URL:https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-annou
+ nces-collaboration-lineup
 CATEGORIES:出演
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
