@@ -3,8 +3,9 @@ name: Sync YouTube Channels
 on:
   workflow_dispatch:
   schedule:
-    # JST 02:05 / 04:05 / 06:05 / 08:05 / 10:05 / 12:05 / 14:05 / 16:05
-    - cron: "5 2,4,6,8,10,12,14,16 * * *"
+    # JST 02:05 / 04:05 / 06:05 / 08:05 / 10:05 / 12:05 / 14:05 / 16:05 / 20:05
+  # 20:05はcritical枠（sync-youtube-critical.yml）と二重化し、20:00公開コンテンツを早く取り込む
+    - cron: "5 2,4,6,8,10,12,14,16,20 * * *"
       timezone: "Asia/Tokyo"
 
 permissions:
@@ -41,7 +42,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           branch="${GITHUB_REF_NAME:-main}"
-          echo "通常YouTube同期: JST 02:05 / 04:05 / 06:05 / 08:05 / 10:05 / 12:05 / 14:05 / 16:05"
+          echo "通常YouTube同期: JST 02:05 / 04:05 / 06:05 / 08:05 / 10:05 / 12:05 / 14:05 / 16:05 / 20:05"
           for attempt in 1 2 3; do
             git fetch origin "${branch}"
             git reset --hard "origin/${branch}"
