@@ -1,40 +1,40 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-23T11:22:43.173Z",
+  "generatedAt": "2026-12-23T13:37:05.560Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 344,
-      "totalSelections": 971,
+      "responseCount": 345,
+      "totalSelections": 974,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-23T10:28:00.000Z",
+      "lastResponseAt": "2026-12-23T12:52:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 135,
-          "respondentRate": 39.2,
+          "respondentRate": 39.1,
           "selectionShare": 13.9
         },
         {
           "name": "WITH",
           "votes": 112,
-          "respondentRate": 32.6,
+          "respondentRate": 32.5,
           "selectionShare": 11.5
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 90,
-          "respondentRate": 26.2,
+          "votes": 91,
+          "respondentRate": 26.4,
           "selectionShare": 9.3
         },
         {
           "name": "Pinball",
-          "votes": 76,
-          "respondentRate": 22.1,
-          "selectionShare": 7.8
+          "votes": 77,
+          "respondentRate": 22.3,
+          "selectionShare": 7.9
         },
         {
           "name": "Runaway",
@@ -48,29 +48,29 @@ window.RESCENE_SURVEY_RESULTS = {
           "rank": 1,
           "name": "Deja Vu",
           "votes": 135,
-          "respondentRate": 39.2,
+          "respondentRate": 39.1,
           "selectionShare": 13.9
         },
         {
           "rank": 2,
           "name": "WITH",
           "votes": 112,
-          "respondentRate": 32.6,
+          "respondentRate": 32.5,
           "selectionShare": 11.5
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 90,
-          "respondentRate": 26.2,
+          "votes": 91,
+          "respondentRate": 26.4,
           "selectionShare": 9.3
         },
         {
           "rank": 4,
           "name": "Pinball",
-          "votes": 76,
-          "respondentRate": 22.1,
-          "selectionShare": 7.8
+          "votes": 77,
+          "respondentRate": 22.3,
+          "selectionShare": 7.9
         },
         {
           "rank": 5,
@@ -109,11 +109,11 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "rank": 13,
-          "name": "In my lotion"
+          "name": "YoYo"
         },
         {
           "rank": 14,
-          "name": "YoYo"
+          "name": "In my lotion"
         },
         {
           "rank": 15,

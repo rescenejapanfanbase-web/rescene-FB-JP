@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-23T11:22:44.799567+00:00",
+  "generatedAt": "2026-12-23T13:37:07.291225+00:00",
   "items": [
     {
       "date": "2026-12-23",
@@ -52,16 +52,25 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-23",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "0258aae",
+      "commit": "64cd887",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
         "data/mv-candidates-data.js",
         "data/mv-candidates.json",
-        "data/mv-data.js",
-        "data/mv.json",
-        "data/seo-status.json"
+        "data/quality-report.json",
+        "data/seo-status.json",
+        "data/site-updates-data.js"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "3a97d26",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
@@ -78,20 +87,6 @@ window.RESCENE_SITE_UPDATES = {
         "data/korean-chart-history/with--melon-daily.json",
         "data/korean-chart-history/with--melon.json",
         "data/korean-chart-history/with--spotify-kr.json"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "title": "data: update awards sources and chart tracking",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "2e2918d",
-      "files": [
-        "data/korean-chart-config.json",
-        "data/korean-charts-data.js",
-        "data/korean-charts.json",
-        "data/records-data.js",
-        "data/records-manual.json",
-        "data/records.json"
       ]
     },
     {
