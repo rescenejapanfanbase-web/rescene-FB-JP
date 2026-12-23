@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:52:10.726373+00:00",
+  "generatedAt": "2026-12-23T11:22:44.799567+00:00",
   "items": [
     {
       "date": "2026-12-23",
@@ -82,17 +82,6 @@
     },
     {
       "date": "2026-12-22",
-      "title": "feat: add Spotify link for MINAMI Farewall For Myself",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "75d2da1",
-      "files": [
-        "data/discography-data.js",
-        "data/discography-manual.json",
-        "data/discography.json"
-      ]
-    },
-    {
-      "date": "2026-12-22",
       "title": "data: update awards sources and chart tracking",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "2e2918d",
@@ -103,15 +92,6 @@
         "data/records-data.js",
         "data/records-manual.json",
         "data/records.json"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "3a5b23b",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
