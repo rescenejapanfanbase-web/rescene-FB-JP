@@ -1,16 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T02:21:03Z",
-  "startedAt": "2026-12-22T02:20:54Z",
-  "elapsedSeconds": 9.93,
+  "generatedAt": "2026-12-23T00:41:18Z",
+  "startedAt": "2026-12-23T00:41:12Z",
+  "elapsedSeconds": 6.84,
   "summary": {
     "checked": 120,
-    "ok": 118,
-    "warning": 2,
+    "ok": 114,
+    "warning": 6,
     "broken": 0,
     "hosts": 31
   },
   "services": [
+    {
+      "key": "x",
+      "label": "X",
+      "checked": 29,
+      "ok": 25,
+      "warning": 4,
+      "broken": 0
+    },
     {
       "key": "facebook",
       "label": "Facebook",
@@ -108,14 +116,6 @@
       "broken": 0
     },
     {
-      "key": "x",
-      "label": "X",
-      "checked": 29,
-      "ok": 29,
-      "warning": 0,
-      "broken": 0
-    },
-    {
       "key": "youtube",
       "label": "YouTube",
       "checked": 22,
@@ -168,6 +168,98 @@
           "file": "data/news.json",
           "line": 78,
           "label": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/Rescene_FB_JP",
+      "normalizedUrl": "https://x.com/Rescene_FB_JP",
+      "finalUrl": "https://x.com/Rescene_FB_JP",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "articles/fanbase-site.html",
+          "line": 62,
+          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
+        },
+        {
+          "file": "data/news-manual.json",
+          "line": 239,
+          "label": "RESCENE JAPAN FANBASE ウェブサイト"
+        },
+        {
+          "file": "data/news.json",
+          "line": 15,
+          "label": "RESCENE JAPAN FANBASE ウェブサイト"
+        },
+        {
+          "file": "fanbase-site.html",
+          "line": 62,
+          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/rescene_fb_jp?s=11",
+      "normalizedUrl": "https://x.com/rescene_fb_jp",
+      "finalUrl": "https://x.com/rescene_fb_jp",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/contact.json",
+          "line": 31,
+          "label": "メイン案内"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/RESCENE_twt",
+      "normalizedUrl": "https://x.com/RESCENE_twt",
+      "finalUrl": "https://x.com/RESCENE_twt",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 40,
+          "label": "Members X"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/RESCENEofficial",
+      "normalizedUrl": "https://x.com/RESCENEofficial",
+      "finalUrl": "https://x.com/RESCENEofficial",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 26,
+          "label": "Official X"
+        },
+        {
+          "file": "index.html",
+          "line": 181,
+          "label": "Official X"
         }
       ]
     },
@@ -494,7 +586,7 @@
     {
       "url": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
       "normalizedUrl": "https://birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project",
-      "finalUrl": "https://en.birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project?shpxid=a9d1361f-c52d-4701-aad1-93a87008e048",
+      "finalUrl": "https://en.birthdayadjp.shop/products/rescene-3rd-anniversary-debut-project?shpxid=f625b9b4-1720-4711-b957-25524b73fb84",
       "service": "birthdayadjp.shop",
       "serviceKey": "other",
       "status": "ok",
@@ -1137,7 +1229,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2915,
+          "line": 2972,
           "label": "제41회 골든디스크 어워즈"
         }
       ]
@@ -1155,7 +1247,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2949,
+          "line": 3006,
           "label": "[PULSE] 発売記念ファンサイン会 - 디어마이뮤즈"
         }
       ]
@@ -1400,7 +1492,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797906058339&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1797986477325&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1484,7 +1576,7 @@
         },
         {
           "file": "data/schedule.json",
-          "line": 2801,
+          "line": 2820,
           "label": "2026 MBC放送芸能大賞（ミナミMC／ウォニ プレゼンター）"
         }
       ]
@@ -1531,24 +1623,6 @@
       ]
     },
     {
-      "url": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
-      "normalizedUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
-      "finalUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
-      "service": "www.soompi.com",
-      "serviceKey": "other",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/schedule.json",
-          "line": 2875,
-          "label": "2026 MBC歌謡大祭典〈SHOUT OUT〉"
-        }
-      ]
-    },
-    {
       "url": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
       "normalizedUrl": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
       "finalUrl": "https://www.soompi.com/article/1897560wpp/watch-seventeens-s-coups-rescenes-woni-heo-sung-tae-and-more-trade-hilarious-jabs-in-preview-for-who-knew-a-card-could-do-this",
@@ -1567,6 +1641,42 @@
       ]
     },
     {
+      "url": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
+      "normalizedUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
+      "finalUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
+      "service": "www.soompi.com",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2932,
+          "label": "2026 MBC歌謡大祭典〈SHOUT OUT〉"
+        }
+      ]
+    },
+    {
+      "url": "https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952",
+      "normalizedUrl": "https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952",
+      "finalUrl": "https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952",
+      "service": "www.starnewskorea.com",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2838,
+          "label": "2026 SBS芸能大賞 特別ステージ（RESCENE）"
+        }
+      ]
+    },
+    {
       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289359",
       "normalizedUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16289359",
       "finalUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16289359",
@@ -1581,24 +1691,6 @@
           "file": "data/schedule.json",
           "line": 2597,
           "label": "Mnet Plus「MY FIRST MAMA」RESCENE編 公開"
-        }
-      ]
-    },
-    {
-      "url": "https://www.xportsnews.com/article/2230585",
-      "normalizedUrl": "https://www.xportsnews.com/article/2230585",
-      "finalUrl": "https://www.xportsnews.com/article/2230585",
-      "service": "www.xportsnews.com",
-      "serviceKey": "other",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/schedule.json",
-          "line": 2819,
-          "label": "2026 SBS芸能大賞 特別ステージ（イ・ジヘ＆テリと「Pretty Girl」）"
         }
       ]
     },
@@ -1825,39 +1917,6 @@
       ]
     },
     {
-      "url": "https://x.com/Rescene_FB_JP",
-      "normalizedUrl": "https://x.com/Rescene_FB_JP",
-      "finalUrl": "https://x.com/Rescene_FB_JP",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "articles/fanbase-site.html",
-          "line": 62,
-          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
-        },
-        {
-          "file": "data/news-manual.json",
-          "line": 239,
-          "label": "RESCENE JAPAN FANBASE ウェブサイト"
-        },
-        {
-          "file": "data/news.json",
-          "line": 15,
-          "label": "RESCENE JAPAN FANBASE ウェブサイト"
-        },
-        {
-          "file": "fanbase-site.html",
-          "line": 62,
-          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
-        }
-      ]
-    },
-    {
       "url": "https://x.com/rescene_fb_jp/status/2034547997087088775?s=46",
       "normalizedUrl": "https://x.com/rescene_fb_jp/status/2034547997087088775",
       "finalUrl": "https://x.com/rescene_fb_jp/status/2034547997087088775",
@@ -1933,65 +1992,6 @@
           "file": "data/news.json",
           "line": 315,
           "label": "｢With｣で初のRAKを達成！"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/rescene_fb_jp?s=11",
-      "normalizedUrl": "https://x.com/rescene_fb_jp",
-      "finalUrl": "https://x.com/rescene_fb_jp",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/contact.json",
-          "line": 31,
-          "label": "メイン案内"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/RESCENE_twt",
-      "normalizedUrl": "https://x.com/RESCENE_twt",
-      "finalUrl": "https://x.com/RESCENE_twt",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 40,
-          "label": "Members X"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/RESCENEofficial",
-      "normalizedUrl": "https://x.com/RESCENEofficial",
-      "finalUrl": "https://x.com/RESCENEofficial",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 26,
-          "label": "Official X"
-        },
-        {
-          "file": "index.html",
-          "line": 181,
-          "label": "Official X"
         }
       ]
     },
