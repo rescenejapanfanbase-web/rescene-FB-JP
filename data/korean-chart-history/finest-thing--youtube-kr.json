@@ -48,15 +48,30 @@
       "isoWeek": 48,
       "views": 405192,
       "checkedAt": "2026-12-23T08:02:04+09:00"
+    },
+    {
+      "chartAt": "2026-12-21T00:00:00+09:00",
+      "checkedAt": "2026-12-23T18:02:58+09:00",
+      "rank": null
     }
   ],
-  "outOfChartHistory": [],
+  "outOfChartHistory": [
+    {
+      "startAt": "2026-12-21T00:00:00+09:00",
+      "endAt": "",
+      "lastObservedAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-23T18:02:58+09:00",
+      "observations": 1
+    }
+  ],
   "summary": {
     "peakRank": 23,
     "firstChartedAt": "2026-11-02T00:00:00+09:00",
     "lastChartedAt": "2026-11-23T00:00:00+09:00",
     "chartDays": 4,
-    "pointCount": 4
+    "currentRank": null,
+    "status": "out",
+    "pointCount": 5
   },
   "sources": [
     {
@@ -66,7 +81,7 @@
       "role": "historical-backfill"
     }
   ],
-  "generatedAt": "2026-12-23T08:02:04+09:00",
+  "generatedAt": "2026-12-23T18:02:58+09:00",
   "backfill": {
     "source": "가이섬",
     "sourceUrl": "https://xn--o39an51b2re.com/chart/youtube/track-weekly/trend/ranking/565f6b7a7154616d386c51",
