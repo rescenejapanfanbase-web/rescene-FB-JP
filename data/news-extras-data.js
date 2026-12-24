@@ -1,8 +1,20 @@
 window.RESCENE_NEWS_EXTRAS = {
-  "generatedAt": "2026-12-19T09:59:06.232Z",
-  "sourceNewsGeneratedAt": "2026-12-19T09:58:18.011Z",
+  "generatedAt": "2026-12-24T10:09:23.218Z",
+  "sourceNewsGeneratedAt": "2026-12-24T07:09:19.272204Z",
   "related": {
     "fanbase-site": [
+      {
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 5,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
       {
         "slug": "rescene-3-ff6ccf6554",
         "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
@@ -26,21 +38,65 @@ window.RESCENE_NEWS_EXTRAS = {
         "reasons": [
           "同じカテゴリー"
         ]
+      }
+    ],
+    "melon-2026-554a7e766f": [
+      {
+        "slug": "love-attack-spotify-5-1-814a3b80ac",
+        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
+        "date": "2026.10.12",
+        "label": "New Record",
+        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
+        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
+        "score": 19,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
+        ]
       },
       {
-        "slug": "mbc-entertainment-awards-2026-minami-woni",
-        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
-        "date": "2026.12.08",
-        "label": "MBC ENTERTAINMENT AWARDS",
-        "image": "news/fanbase-site.jpg",
-        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
-        "score": 5,
+        "slug": "love-attack-melon-2026-1-cf541f6166",
+        "title": "LOVE ATTACKがMelon日間チャートで2026年単独最多1位記録を樹立",
+        "date": "2026.09.02",
+        "label": "New Record",
+        "image": "assets/news/notion/notion-3cf229d219da80028238cfcf541f6166-ed7071d3796d.webp",
+        "text": "2026年9月2日、LOVE ATTACKが日間チャート1位総獲得数を46回とし、2026年Melon日間チャート最多獲得記録を更新しました。",
+        "score": 19,
         "reasons": [
-          "同じカテゴリー"
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
+        ]
+      },
+      {
+        "slug": "love-attack-melon-5-1-a4a47b4969",
+        "title": "LOVE ATTACKがMelon日間チャートで第5世代最長1位記録を樹立！",
+        "date": "2026.08.02",
+        "label": "New Record",
+        "image": "assets/news/notion/notion-3b0229d219da803fa497c9a4a47b4969-40e2d9234fa5.jpg",
+        "text": "2026年8月1日、LOVE ATTACKがMelon日間チャート1位保持記録で第5世代最長記録を20日に塗り替え、更新しました。",
+        "score": 19,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
         ]
       }
     ],
     "rescene-3-ff6ccf6554": [
+      {
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 7,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
       {
         "slug": "2-rescene-5531ce2708",
         "title": "第2回 RESCENE好きな曲アンケートを実施！",
@@ -60,18 +116,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "MBC ENTERTAINMENT AWARDS",
         "image": "news/fanbase-site.jpg",
         "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
-        "score": 7,
-        "reasons": [
-          "同じカテゴリー"
-        ]
-      },
-      {
-        "slug": "aaa2026-2-964a837265",
-        "title": "AAA2026にて2つの賞を受賞！",
-        "date": "2026.12.06",
-        "label": "Award",
-        "image": "assets/news/notion/notion-42f229d219da80279e5be1964a837265-7e4e6b589f6f.jpg",
-        "text": "2026年12月5,6日に開催されたAAA2026で2つの賞を受賞しました！",
         "score": 7,
         "reasons": [
           "同じカテゴリー"
@@ -463,12 +507,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "with-rak-1ff7016932",
-        "title": "｢With｣で初のRAKを達成！",
-        "date": "2026.11.05",
-        "label": "1st RAK",
-        "image": "assets/news/notion/notion-40e229d219da806abd06e21ff7016932-86a0a834f955.jpg",
-        "text": "2026年11月5日0時、LOVE ATTACKがRAK(REAL TIME ALL KILL)を達成。",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 9,
         "reasons": [
           "同じカテゴリー",
@@ -476,12 +520,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-spotify-5-1-814a3b80ac",
-        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
-        "date": "2026.10.12",
-        "label": "New Record",
-        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
-        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
+        "slug": "with-rak-1ff7016932",
+        "title": "｢With｣で初のRAKを達成！",
+        "date": "2026.11.05",
+        "label": "1st RAK",
+        "image": "assets/news/notion/notion-40e229d219da806abd06e21ff7016932-86a0a834f955.jpg",
+        "text": "2026年11月5日0時、LOVE ATTACKがRAK(REAL TIME ALL KILL)を達成。",
         "score": 9,
         "reasons": [
           "同じカテゴリー",
@@ -804,13 +848,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-spotify-5-1-814a3b80ac",
-        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
-        "date": "2026.10.12",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
         "label": "New Record",
-        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
-        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
-        "score": 16,
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 17,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -818,13 +862,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-melon-2026-1-cf541f6166",
-        "title": "LOVE ATTACKがMelon日間チャートで2026年単独最多1位記録を樹立",
-        "date": "2026.09.02",
+        "slug": "love-attack-spotify-5-1-814a3b80ac",
+        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
+        "date": "2026.10.12",
         "label": "New Record",
-        "image": "assets/news/notion/notion-3cf229d219da80028238cfcf541f6166-ed7071d3796d.webp",
-        "text": "2026年9月2日、LOVE ATTACKが日間チャート1位総獲得数を46回とし、2026年Melon日間チャート最多獲得記録を更新しました。",
-        "score": 15,
+        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
+        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
+        "score": 16,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -1010,12 +1054,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-melon-5-1-a4a47b4969",
-        "title": "LOVE ATTACKがMelon日間チャートで第5世代最長1位記録を樹立！",
-        "date": "2026.08.02",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
         "label": "New Record",
-        "image": "assets/news/notion/notion-3b0229d219da803fa497c9a4a47b4969-40e2d9234fa5.jpg",
-        "text": "2026年8月1日、LOVE ATTACKがMelon日間チャート1位保持記録で第5世代最長記録を20日に塗り替え、更新しました。",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1024,13 +1068,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-inkigayo-realtime-first",
-        "title": "「LOVE ATTACK」がSBS「人気歌謡」リアルタイム投票1位を獲得",
-        "date": "2026.07.12",
-        "label": "RECORD",
-        "image": "assets/mv/love-attack.jpg",
-        "text": "2026年7月12日放送のSBS「人気歌謡」で、「LOVE ATTACK」がリアルタイム投票1位を獲得しました。RESCENEにとって、音楽番組のリアルタイム投票1位は今回が初めてです。",
-        "score": 17,
+        "slug": "love-attack-melon-5-1-a4a47b4969",
+        "title": "LOVE ATTACKがMelon日間チャートで第5世代最長1位記録を樹立！",
+        "date": "2026.08.02",
+        "label": "New Record",
+        "image": "assets/news/notion/notion-3b0229d219da803fa497c9a4a47b4969-40e2d9234fa5.jpg",
+        "text": "2026年8月1日、LOVE ATTACKがMelon日間チャート1位保持記録で第5世代最長記録を20日に塗り替え、更新しました。",
+        "score": 19,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -1232,13 +1276,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-inkigayo-realtime-first",
-        "title": "「LOVE ATTACK」がSBS「人気歌謡」リアルタイム投票1位を獲得",
-        "date": "2026.07.12",
-        "label": "RECORD",
-        "image": "assets/mv/love-attack.jpg",
-        "text": "2026年7月12日放送のSBS「人気歌謡」で、「LOVE ATTACK」がリアルタイム投票1位を獲得しました。RESCENEにとって、音楽番組のリアルタイム投票1位は今回が初めてです。",
-        "score": 17,
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 19,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -1474,12 +1518,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-spotify-5-1-814a3b80ac",
-        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
-        "date": "2026.10.12",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
         "label": "New Record",
-        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
-        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1488,13 +1532,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-inkigayo-realtime-first",
-        "title": "「LOVE ATTACK」がSBS「人気歌謡」リアルタイム投票1位を獲得",
-        "date": "2026.07.12",
-        "label": "RECORD",
-        "image": "assets/mv/love-attack.jpg",
-        "text": "2026年7月12日放送のSBS「人気歌謡」で、「LOVE ATTACK」がリアルタイム投票1位を獲得しました。RESCENEにとって、音楽番組のリアルタイム投票1位は今回が初めてです。",
-        "score": 18,
+        "slug": "love-attack-spotify-5-1-814a3b80ac",
+        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
+        "date": "2026.10.12",
+        "label": "New Record",
+        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
+        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
+        "score": 19,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -1600,13 +1644,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-2-1-d8bbf4caa9",
-        "title": "「LOVE ATTACK」で2度目の1位を獲得！",
-        "date": "2026.08.16",
-        "label": "6th WIN",
-        "image": "assets/news/notion/notion-3be229d219da80c98f38f4d8bbf4caa9-369490594f8e.jpg",
-        "text": "2026年8月16日放送のSBS「人気歌謡」で、「LOVE ATTACK」で2度目の1位を獲得しました。",
-        "score": 18,
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 19,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -1614,12 +1658,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-1-e44b1f8e6e",
-        "title": "「LOVE ATTACK」で1位を獲得！",
-        "date": "2026.07.26",
-        "label": "3rd WIN",
-        "image": "assets/news/notion/notion-3a9229d219da8095a896f2e44b1f8e6e-ce5b428f0828.jpg",
-        "text": "2026年7月26日放送のSBS「人気歌謡」で、「LOVE ATTACK」で1位を獲得しました。",
+        "slug": "love-attack-2-1-d8bbf4caa9",
+        "title": "「LOVE ATTACK」で2度目の1位を獲得！",
+        "date": "2026.08.16",
+        "label": "6th WIN",
+        "image": "assets/news/notion/notion-3be229d219da80c98f38f4d8bbf4caa9-369490594f8e.jpg",
+        "text": "2026年8月16日放送のSBS「人気歌謡」で、「LOVE ATTACK」で2度目の1位を獲得しました。",
         "score": 18,
         "reasons": [
           "同じカテゴリー",
@@ -1909,13 +1953,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-melon-5-1-a4a47b4969",
-        "title": "LOVE ATTACKがMelon日間チャートで第5世代最長1位記録を樹立！",
-        "date": "2026.08.02",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
         "label": "New Record",
-        "image": "assets/news/notion/notion-3b0229d219da803fa497c9a4a47b4969-40e2d9234fa5.jpg",
-        "text": "2026年8月1日、LOVE ATTACKがMelon日間チャート1位保持記録で第5世代最長記録を20日に塗り替え、更新しました。",
-        "score": 18,
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 19,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -1924,6 +1968,19 @@ window.RESCENE_NEWS_EXTRAS = {
       }
     ],
     "melon-top100-first-number-one": [
+      {
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 10,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      },
       {
         "slug": "love-attack-melon-5-1-a4a47b4969",
         "title": "LOVE ATTACKがMelon日間チャートで第5世代最長1位記録を樹立！",
@@ -1944,19 +2001,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "1st RAK",
         "image": "assets/news/notion/notion-3ad229d219da80e4b912ce53bcbaebf5-40e2d9234fa5.jpg",
         "text": "2026年7月28日23時、LOVE ATTACKがRAK(REAL TIME ALL KILL)を達成。",
-        "score": 9,
-        "reasons": [
-          "同じカテゴリー",
-          "共通キーワード"
-        ]
-      },
-      {
-        "slug": "love-attack-inkigayo-realtime-first",
-        "title": "「LOVE ATTACK」がSBS「人気歌謡」リアルタイム投票1位を獲得",
-        "date": "2026.07.12",
-        "label": "RECORD",
-        "image": "assets/mv/love-attack.jpg",
-        "text": "2026年7月12日放送のSBS「人気歌謡」で、「LOVE ATTACK」がリアルタイム投票1位を獲得しました。RESCENEにとって、音楽番組のリアルタイム投票1位は今回が初めてです。",
         "score": 9,
         "reasons": [
           "同じカテゴリー",
@@ -2518,12 +2562,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "with-rak-1ff7016932",
-        "title": "｢With｣で初のRAKを達成！",
-        "date": "2026.11.05",
-        "label": "1st RAK",
-        "image": "assets/news/notion/notion-40e229d219da806abd06e21ff7016932-86a0a834f955.jpg",
-        "text": "2026年11月5日0時、LOVE ATTACKがRAK(REAL TIME ALL KILL)を達成。",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "news/fanbase-site.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 11,
         "reasons": [
           "共通キーワード",
@@ -2583,6 +2627,16 @@ window.RESCENE_NEWS_EXTRAS = {
       "xText": "【NEWS】 RESCENE JAPAN FANBASE ウェブサイト\n\nhttps://rescene-fb.jp/articles/fanbase-site.html\n\n#RESCENE #리센느 #リセンヌ",
       "lineText": "RESCENE JAPAN FANBASE ウェブサイト\nRESCENE JAPAN FANBASEのウェブサイトが出来ました！",
       "charCount": 106
+    },
+    {
+      "slug": "melon-2026-554a7e766f",
+      "date": "2026.12.24",
+      "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+      "url": "https://rescene-fb.jp/articles/melon-2026-554a7e766f.html",
+      "hashtags": "#RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.24】 Melon「2026年まとめ」で今年一番いいねをもらった歌手に！\n\nhttps://rescene-fb.jp/articles/melon-2026-554a7e766f.html\n\n#RESCENE #리센느 #リセンヌ",
+      "lineText": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！\nMelon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+      "charCount": 125
     },
     {
       "slug": "rescene-3-ff6ccf6554",

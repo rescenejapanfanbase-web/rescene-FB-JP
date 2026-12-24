@@ -1,23 +1,67 @@
 {
-  "generatedAt": "2026-12-23T21:16:54.943464+00:00",
+  "generatedAt": "2026-12-24T10:09:23.262425+00:00",
   "items": [
     {
-      "date": "2026-12-23",
-      "title": "schedule: update Dec 30 SBS stage and Dec 31 MBC collab",
+      "date": "2026-12-24",
+      "title": "feat: Melon「2026年まとめ」最多いいね記録をニュースに追加",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "36d7184",
+      "commit": "6fd241c",
       "files": [
-        "data/rescene-schedule.ics",
-        "data/schedule-data.js",
-        "data/schedule-manual.json",
-        "data/schedule.json"
+        "articles/melon-2026-554a7e766f.html",
+        "data/news-data.js",
+        "data/news.json"
       ]
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
+      "title": "ci: add 20:05 JST slot to YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "ff18461",
+      "files": [
+        ".github/workflows/sync-youtube-channels.yml"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "chore: チャート最高順位を更新（Bloom日間250位・Pinball日間32位・Pretty Girl Bugs日間7位・PULSE Spotify KR）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "b4217d4",
+      "files": [
+        "data/korean-chart-history/dragon--spotify-kr.json",
+        "data/korean-chart-history/finest-thing--spotify-kr.json",
+        "data/korean-chart-history/inside-out--spotify-kr.json",
+        "data/korean-chart-history/meme--spotify-kr.json",
+        "data/korean-chart-history/pretty-girl--bugs-daily.json",
+        "data/korean-charts-data.js",
+        "data/korean-charts.json",
+        "data/records-data.js"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "chore: アンケート集計を手動反映（第2回349件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "952e7a5",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "chore: アンケート集計を手動反映（第2回348件）",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "dc1d472",
+      "files": [
+        "data/survey-results-data.js",
+        "data/survey-results.json"
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9b08cc6",
+      "commit": "c9b3603",
       "files": [
         "data/external-link-report.json"
       ]
@@ -61,38 +105,6 @@
       "commit": "c7f2bd2",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9f8e1bf",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "assets/mv/youtube/_zzAi5x0cXc.jpg",
-        "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w480.webp",
-        "assets/optimized/9d8ff14a65f1a302/_zzai5x0cxc-w768.webp",
-        "data/image-manifest.json",
-        "data/image-optimization.json",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "title": "chore: backfill Korean chart history",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "02437a1",
-      "files": [
-        "data/korean-chart-config.json",
-        "data/korean-chart-history/dragon--bugs-daily.json",
-        "data/korean-chart-history/dragon--genie-daily.json",
-        "data/korean-chart-history/dragon--genie.json",
-        "data/korean-chart-history/dragon--melon-daily.json",
-        "data/korean-chart-history/dragon--melon.json",
-        "data/korean-chart-history/dragon--youtube-kr.json",
-        "data/korean-chart-history/finest-thing--bugs-daily.json"
       ]
     },
     {
