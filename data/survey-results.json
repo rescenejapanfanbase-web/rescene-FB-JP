@@ -1,39 +1,39 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T09:18:07.587Z",
+  "generatedAt": "2026-12-24T10:58:55.505Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 350,
-      "totalSelections": 989,
+      "responseCount": 351,
+      "totalSelections": 992,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-24T08:35:00.000Z",
+      "lastResponseAt": "2026-12-24T10:54:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 136,
-          "respondentRate": 38.9,
-          "selectionShare": 13.8
+          "respondentRate": 38.7,
+          "selectionShare": 13.7
         },
         {
           "name": "WITH",
-          "votes": 115,
-          "respondentRate": 32.9,
-          "selectionShare": 11.6
+          "votes": 116,
+          "respondentRate": 33,
+          "selectionShare": 11.7
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 93,
-          "respondentRate": 26.6,
-          "selectionShare": 9.4
+          "votes": 94,
+          "respondentRate": 26.8,
+          "selectionShare": 9.5
         },
         {
           "name": "Pinball",
           "votes": 78,
-          "respondentRate": 22.3,
+          "respondentRate": 22.2,
           "selectionShare": 7.9
         },
         {
@@ -48,28 +48,28 @@
           "rank": 1,
           "name": "Deja Vu",
           "votes": 136,
-          "respondentRate": 38.9,
-          "selectionShare": 13.8
+          "respondentRate": 38.7,
+          "selectionShare": 13.7
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 115,
-          "respondentRate": 32.9,
-          "selectionShare": 11.6
+          "votes": 116,
+          "respondentRate": 33,
+          "selectionShare": 11.7
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 93,
-          "respondentRate": 26.6,
-          "selectionShare": 9.4
+          "votes": 94,
+          "respondentRate": 26.8,
+          "selectionShare": 9.5
         },
         {
           "rank": 4,
           "name": "Pinball",
           "votes": 78,
-          "respondentRate": 22.3,
+          "respondentRate": 22.2,
           "selectionShare": 7.9
         },
         {
@@ -93,11 +93,11 @@
         },
         {
           "rank": 9,
-          "name": "Busy Boy"
+          "name": "Pretty Girl"
         },
         {
           "rank": 10,
-          "name": "Pretty Girl"
+          "name": "Busy Boy"
         },
         {
           "rank": 11,
@@ -187,6 +187,11 @@
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "曲がいい",
+          "author": "匿名REMINE",
+          "date": "2026-12-24"
+        },
         {
           "text": "良曲だらけ！",
           "author": "匿名REMINE",
