@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T12:29:57+09:00",
+  "generatedAt": "2026-12-24T13:05:49+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -3219,10 +3219,10 @@ window.RESCENE_KOREAN_CHARTS = {
       "movement": 3,
       "movementType": "up",
       "status": "in",
-      "peakRank": 9,
-      "firstChartedAt": "2026-07-31T00:00:00+09:00",
+      "peakRank": 7,
+      "firstChartedAt": "2026-07-08T00:00:00+09:00",
       "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 135,
+      "chartDays": 158,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
       "lastCheckedAt": "2026-12-23T18:55:49+09:00",
@@ -5034,18 +5034,18 @@ window.RESCENE_KOREAN_CHARTS = {
       "movement": null,
       "movementType": "stay-out",
       "status": "out",
-      "peakRank": null,
-      "firstChartedAt": "",
-      "lastChartedAt": "",
-      "chartDays": 0,
+      "peakRank": 10,
+      "firstChartedAt": "2026-11-05T00:00:00+09:00",
+      "lastChartedAt": "2026-11-20T00:00:00+09:00",
+      "chartDays": 16,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-12-23T00:00:00+09:00",
+          "startAt": "2026-11-21T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-23T00:00:00+09:00",
           "lastCheckedAt": "2026-12-23T16:32:26+09:00",
-          "observations": 1
+          "observations": 16
         }
       ],
       "lastCheckedAt": "2026-12-23T16:32:26+09:00",
@@ -5062,10 +5062,10 @@ window.RESCENE_KOREAN_CHARTS = {
       "movement": null,
       "movementType": "new",
       "status": "in",
-      "peakRank": 15,
-      "firstChartedAt": "2026-12-23T00:00:00+09:00",
+      "peakRank": 4,
+      "firstChartedAt": "2026-11-09T00:00:00+09:00",
       "lastChartedAt": "2026-12-23T00:00:00+09:00",
-      "chartDays": 1,
+      "chartDays": 33,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
       "lastCheckedAt": "2026-12-23T16:32:26+09:00",
@@ -5082,18 +5082,18 @@ window.RESCENE_KOREAN_CHARTS = {
       "movement": null,
       "movementType": "stay-out",
       "status": "out",
-      "peakRank": null,
-      "firstChartedAt": "",
-      "lastChartedAt": "",
-      "chartDays": 0,
+      "peakRank": 10,
+      "firstChartedAt": "2026-11-03T00:00:00+09:00",
+      "lastChartedAt": "2026-11-20T00:00:00+09:00",
+      "chartDays": 18,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-12-23T00:00:00+09:00",
+          "startAt": "2026-11-21T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-23T00:00:00+09:00",
           "lastCheckedAt": "2026-12-23T16:32:26+09:00",
-          "observations": 1
+          "observations": 13
         }
       ],
       "lastCheckedAt": "2026-12-23T16:32:26+09:00",
@@ -5110,18 +5110,18 @@ window.RESCENE_KOREAN_CHARTS = {
       "movement": null,
       "movementType": "stay-out",
       "status": "out",
-      "peakRank": null,
-      "firstChartedAt": "",
-      "lastChartedAt": "",
-      "chartDays": 0,
+      "peakRank": 11,
+      "firstChartedAt": "2026-11-03T00:00:00+09:00",
+      "lastChartedAt": "2026-11-18T00:00:00+09:00",
+      "chartDays": 16,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
-          "startAt": "2026-12-23T00:00:00+09:00",
+          "startAt": "2026-11-19T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-23T00:00:00+09:00",
           "lastCheckedAt": "2026-12-23T16:32:26+09:00",
-          "observations": 1
+          "observations": 14
         }
       ],
       "lastCheckedAt": "2026-12-23T16:32:26+09:00",
