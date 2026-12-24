@@ -1,22 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T00:42:29Z",
-  "startedAt": "2026-12-24T00:42:16Z",
-  "elapsedSeconds": 12.92,
+  "generatedAt": "2026-12-24T07:11:18Z",
+  "startedAt": "2026-12-24T07:11:12Z",
+  "elapsedSeconds": 6.14,
   "summary": {
-    "checked": 120,
-    "ok": 115,
-    "warning": 5,
+    "checked": 121,
+    "ok": 113,
+    "warning": 8,
     "broken": 0,
-    "hosts": 31
+    "hosts": 32
   },
   "services": [
     {
+      "key": "x",
+      "label": "X",
+      "checked": 29,
+      "ok": 25,
+      "warning": 4,
+      "broken": 0
+    },
+    {
       "key": "other",
       "label": "birthdayadjp.shop",
-      "checked": 18,
-      "ok": 15,
-      "warning": 3,
+      "checked": 19,
+      "ok": 17,
+      "warning": 2,
       "broken": 0
     },
     {
@@ -108,14 +116,6 @@
       "broken": 0
     },
     {
-      "key": "x",
-      "label": "X",
-      "checked": 29,
-      "ok": 29,
-      "warning": 0,
-      "broken": 0
-    },
-    {
       "key": "youtube",
       "label": "YouTube",
       "checked": 22,
@@ -143,7 +143,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 28,
+          "line": 44,
           "label": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！"
         }
       ]
@@ -212,26 +212,100 @@
         },
         {
           "file": "data/news.json",
-          "line": 78,
+          "line": 94,
           "label": "ミナミがフィーチャリング参加した「タタ」収録、Locoのミニアルバム『쉬운생각』が発売"
         }
       ]
     },
     {
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765222",
-      "normalizedUrl": "https://www.inven.co.kr/board/webzine/2097/2765222",
-      "finalUrl": "https://www.inven.co.kr/board/webzine/2097/2765222",
-      "service": "www.inven.co.kr",
-      "serviceKey": "other",
+      "url": "https://x.com/Rescene_FB_JP",
+      "normalizedUrl": "https://x.com/Rescene_FB_JP",
+      "finalUrl": "https://x.com/Rescene_FB_JP",
+      "service": "X",
+      "serviceKey": "x",
       "status": "warning",
-      "httpStatus": null,
-      "message": "一時的な通信エラー: [Errno 104] Connection reset by peer",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
       "method": "http-get",
       "sources": [
         {
-          "file": "data/schedule.json",
-          "line": 2690,
-          "label": "KBS「리무진서비스」EP.248 年末特集（ミナミ出演）"
+          "file": "articles/fanbase-site.html",
+          "line": 62,
+          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
+        },
+        {
+          "file": "data/news-manual.json",
+          "line": 239,
+          "label": "RESCENE JAPAN FANBASE ウェブサイト"
+        },
+        {
+          "file": "data/news.json",
+          "line": 15,
+          "label": "RESCENE JAPAN FANBASE ウェブサイト"
+        },
+        {
+          "file": "fanbase-site.html",
+          "line": 62,
+          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/rescene_fb_jp?s=11",
+      "normalizedUrl": "https://x.com/rescene_fb_jp",
+      "finalUrl": "https://x.com/rescene_fb_jp",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/contact.json",
+          "line": 31,
+          "label": "メイン案内"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/RESCENE_twt",
+      "normalizedUrl": "https://x.com/RESCENE_twt",
+      "finalUrl": "https://x.com/RESCENE_twt",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 40,
+          "label": "Members X"
+        }
+      ]
+    },
+    {
+      "url": "https://x.com/RESCENEofficial",
+      "normalizedUrl": "https://x.com/RESCENEofficial",
+      "finalUrl": "https://x.com/RESCENEofficial",
+      "service": "X",
+      "serviceKey": "x",
+      "status": "warning",
+      "httpStatus": 403,
+      "message": "HTTP 403（自動確認が制限されています）",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/official-links.json",
+          "line": 26,
+          "label": "Official X"
+        },
+        {
+          "file": "index.html",
+          "line": 181,
+          "label": "Official X"
         }
       ]
     },
@@ -573,7 +647,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 667,
+          "line": 683,
           "label": "2026愛知・名古屋アジア競技大会の広報大使に任命！"
         }
       ]
@@ -596,7 +670,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 171,
+          "line": 187,
           "label": "D Awardsに出演決定！"
         }
       ]
@@ -621,6 +695,29 @@
           "file": "survey-ended.html",
           "line": 59,
           "label": "第2回アンケートに回答する ↗"
+        }
+      ]
+    },
+    {
+      "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326620",
+      "normalizedUrl": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326620",
+      "finalUrl": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326620",
+      "service": "ent.sbs.co.kr",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "articles/melon-2026-554a7e766f.html",
+          "line": 63,
+          "label": "記事を見る"
+        },
+        {
+          "file": "data/news.json",
+          "line": 28,
+          "label": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！"
         }
       ]
     },
@@ -1006,7 +1103,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 379,
+          "line": 395,
           "label": "RESCENE 4th Mini Album『PULSE』の日本共同購入がスタート！"
         }
       ]
@@ -1201,7 +1298,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 757,
+          "line": 773,
           "label": "京畿道 高陽市 広報大使に任命"
         },
         {
@@ -1234,7 +1331,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 768,
+          "line": 784,
           "label": "慶尚北道 慶州市 広報大使に任命"
         },
         {
@@ -1267,7 +1364,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 779,
+          "line": 795,
           "label": "京畿道 水原市 広報大使に任命"
         },
         {
@@ -1300,7 +1397,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 790,
+          "line": 806,
           "label": "慶尚南道 巨済市 広報大使に任命"
         },
         {
@@ -1369,7 +1466,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 395,
+          "line": 411,
           "label": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！"
         }
       ]
@@ -1418,7 +1515,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1798072941770&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1798096277694&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1451,8 +1548,26 @@
         },
         {
           "file": "data/news.json",
-          "line": 331,
+          "line": 347,
           "label": "RESCENE OFFICIAL LIGHT STICK V2 予約販売が開始！"
+        }
+      ]
+    },
+    {
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765222",
+      "normalizedUrl": "https://www.inven.co.kr/board/webzine/2097/2765222",
+      "finalUrl": "https://www.inven.co.kr/board/webzine/2097/2765222",
+      "service": "www.inven.co.kr",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2690,
+          "label": "KBS「리무진서비스」EP.248 年末特集（ミナミ出演）"
         }
       ]
     },
@@ -1479,7 +1594,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 63,
+          "line": 79,
           "label": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演"
         },
         {
@@ -1525,7 +1640,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 187,
+          "line": 203,
           "label": "ミナミが日本地上波ドラマで挿入歌に参加が決定！"
         }
       ]
@@ -1620,7 +1735,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 107,
+          "line": 123,
           "label": "第41回 Golden disc awardsに出演決定！"
         }
       ]
@@ -1643,7 +1758,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 267,
+          "line": 283,
           "label": "RESCENE 初の単独コンサート開催決定！"
         }
       ]
@@ -1671,7 +1786,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 724,
+          "line": 740,
           "label": "「LOVE ATTACK」がSBS「人気歌謡」リアルタイム投票1位を獲得"
         },
         {
@@ -1699,7 +1814,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 299,
+          "line": 315,
           "label": "2026 KGMAにて4つの賞を受賞！"
         }
       ]
@@ -1722,7 +1837,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 699,
+          "line": 715,
           "label": "2026 K-WORLD DREAM AWARDS(KWDA)に出演が決定！"
         },
         {
@@ -1750,7 +1865,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 491,
+          "line": 507,
           "label": "2026 KWDAにて2つの賞を受賞！"
         }
       ]
@@ -1773,7 +1888,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 427,
+          "line": 443,
           "label": "Melon Music Awards 2026(MMA)に出演が決定！"
         }
       ]
@@ -1796,7 +1911,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 363,
+          "line": 379,
           "label": "2026 MAMA AWARDSに出演決定！"
         }
       ]
@@ -1819,41 +1934,8 @@
         },
         {
           "file": "data/news.json",
-          "line": 411,
+          "line": 427,
           "label": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPANに出演決定！"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/Rescene_FB_JP",
-      "normalizedUrl": "https://x.com/Rescene_FB_JP",
-      "finalUrl": "https://x.com/Rescene_FB_JP",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "articles/fanbase-site.html",
-          "line": 62,
-          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
-        },
-        {
-          "file": "data/news-manual.json",
-          "line": 239,
-          "label": "RESCENE JAPAN FANBASE ウェブサイト"
-        },
-        {
-          "file": "data/news.json",
-          "line": 15,
-          "label": "RESCENE JAPAN FANBASE ウェブサイト"
-        },
-        {
-          "file": "fanbase-site.html",
-          "line": 62,
-          "label": "RESCENE JAPAN FANBASEのXを見る ↗"
         }
       ]
     },
@@ -1880,7 +1962,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 823,
+          "line": 839,
           "label": "デビュー2周年広告プロジェクト"
         },
         {
@@ -1908,7 +1990,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 619,
+          "line": 635,
           "label": "｢LOVE ATTACK｣で初のRAKを達成！"
         }
       ]
@@ -1931,67 +2013,8 @@
         },
         {
           "file": "data/news.json",
-          "line": 315,
+          "line": 331,
           "label": "｢With｣で初のRAKを達成！"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/rescene_fb_jp?s=11",
-      "normalizedUrl": "https://x.com/rescene_fb_jp",
-      "finalUrl": "https://x.com/rescene_fb_jp",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/contact.json",
-          "line": 31,
-          "label": "メイン案内"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/RESCENE_twt",
-      "normalizedUrl": "https://x.com/RESCENE_twt",
-      "finalUrl": "https://x.com/RESCENE_twt",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 40,
-          "label": "Members X"
-        }
-      ]
-    },
-    {
-      "url": "https://x.com/RESCENEofficial",
-      "normalizedUrl": "https://x.com/RESCENEofficial",
-      "finalUrl": "https://x.com/RESCENEofficial",
-      "service": "X",
-      "serviceKey": "x",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/official-links.json",
-          "line": 26,
-          "label": "Official X"
-        },
-        {
-          "file": "index.html",
-          "line": 181,
-          "label": "Official X"
         }
       ]
     },
@@ -2072,7 +2095,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 812,
+          "line": 828,
           "label": "RESCENE Debut 2nd Anniversary"
         },
         {
@@ -2118,7 +2141,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 651,
+          "line": 667,
           "label": "「Pretty Girl」で地上波音楽番組初の1位を獲得！"
         },
         {
@@ -2146,7 +2169,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 443,
+          "line": 459,
           "label": "2026 THE FACT MUSIC AWARDS (TMA)にて2つの賞を受賞！"
         }
       ]
@@ -2205,7 +2228,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 235,
+          "line": 251,
           "label": "MMA2026にて3つの賞を受賞！"
         }
       ]
@@ -2228,7 +2251,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 347,
+          "line": 363,
           "label": "2026 SBS 가요대전に出演決定！"
         }
       ]
@@ -2251,7 +2274,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 587,
+          "line": 603,
           "label": "SPOTV K-POP AWARDS(SKA)に出演が決定！"
         },
         {
@@ -2279,7 +2302,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 603,
+          "line": 619,
           "label": "Asia Artist Awards(AAA)に出演が決定！"
         },
         {
@@ -2368,7 +2391,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 735,
+          "line": 751,
           "label": "RESCENEがMelon TOP100で初の1位を記録"
         },
         {
@@ -2419,7 +2442,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 713,
+          "line": 729,
           "label": "RESCENEが「Pretty Girl」で音楽番組初の1位を獲得"
         },
         {
@@ -2488,7 +2511,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 683,
+          "line": 699,
           "label": "第7回 島の日の広報大使に任命！"
         }
       ]
@@ -2565,7 +2588,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 203,
+          "line": 219,
           "label": "「With」で4度目の1位を獲得！"
         },
         {
@@ -2611,7 +2634,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 251,
+          "line": 267,
           "label": "「With」で2度目の1位を獲得！"
         },
         {
@@ -2675,7 +2698,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 635,
+          "line": 651,
           "label": "「LOVE ATTACK」で1位を獲得！"
         },
         {
@@ -2703,7 +2726,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 283,
+          "line": 299,
           "label": "「With」で初の1位を獲得！"
         },
         {
@@ -2749,7 +2772,7 @@
         },
         {
           "file": "data/news.json",
-          "line": 155,
+          "line": 171,
           "label": "2026 MAMA AWARDSにて｢BEST OF NEXT賞｣を受賞！"
         }
       ]
