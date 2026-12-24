@@ -1,5 +1,5 @@
 window.RESCENE_NEWS_EXTRAS = {
-  "generatedAt": "2026-12-24T10:09:23.218Z",
+  "generatedAt": "2026-12-24T12:34:04.972Z",
   "sourceNewsGeneratedAt": "2026-12-24T07:09:19.272204Z",
   "related": {
     "fanbase-site": [
@@ -8,7 +8,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 5,
         "reasons": [
@@ -90,7 +90,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 7,
         "reasons": [
@@ -511,7 +511,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 9,
         "reasons": [
@@ -852,7 +852,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 17,
         "reasons": [
@@ -1058,7 +1058,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
@@ -1280,7 +1280,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
@@ -1522,7 +1522,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
@@ -1648,7 +1648,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
@@ -1957,7 +1957,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
@@ -1973,7 +1973,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 10,
         "reasons": [
@@ -2566,7 +2566,7 @@ window.RESCENE_NEWS_EXTRAS = {
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
         "label": "New Record",
-        "image": "news/fanbase-site.jpg",
+        "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 11,
         "reasons": [

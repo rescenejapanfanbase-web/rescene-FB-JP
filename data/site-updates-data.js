@@ -1,6 +1,15 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-24T10:09:23.262425+00:00",
+  "generatedAt": "2026-12-24T12:34:05.012682+00:00",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "fix: use SCENEDROME cover for Melon 2026 article",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "d93a54c",
+      "files": [
+        "data/news.json"
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "feat: Melon「2026年まとめ」最多いいね記録をニュースに追加",
@@ -64,6 +73,31 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "c9b3603",
       "files": [
         "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "chore: generate SEO and OGP",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "75b1c7a",
+      "files": [
+        "articles/fanbase-site.html",
+        "articles/love-attack-inkigayo-realtime-first.html",
+        "articles/love-attack-melon-2026-1-cf541f6166.html",
+        "articles/love-attack-melon-5-1-a4a47b4969.html",
+        "articles/love-attack-rak-53bcbaebf5.html",
+        "articles/love-attack-spotify-5-1-814a3b80ac.html",
+        "articles/melon-2026-554a7e766f.html",
+        "articles/melon-top100-first-number-one.html"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "7cd8197",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
