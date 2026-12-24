@@ -1,45 +1,45 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-24T03:23:23.037Z",
+  "generatedAt": "2026-12-24T07:07:12.239Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 348,
-      "totalSelections": 983,
+      "responseCount": 349,
+      "totalSelections": 986,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-24T01:31:00.000Z",
+      "lastResponseAt": "2026-12-24T06:22:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 135,
-          "respondentRate": 38.8,
-          "selectionShare": 13.7
+          "votes": 136,
+          "respondentRate": 39,
+          "selectionShare": 13.8
         },
         {
           "name": "WITH",
-          "votes": 113,
-          "respondentRate": 32.5,
-          "selectionShare": 11.5
+          "votes": 114,
+          "respondentRate": 32.7,
+          "selectionShare": 11.6
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 92,
-          "respondentRate": 26.4,
+          "votes": 93,
+          "respondentRate": 26.6,
           "selectionShare": 9.4
         },
         {
           "name": "Pinball",
           "votes": 78,
-          "respondentRate": 22.4,
+          "respondentRate": 22.3,
           "selectionShare": 7.9
         },
         {
           "name": "Runaway",
           "votes": 73,
-          "respondentRate": 21,
+          "respondentRate": 20.9,
           "selectionShare": 7.4
         }
       ],
@@ -47,36 +47,36 @@ window.RESCENE_SURVEY_RESULTS = {
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 135,
-          "respondentRate": 38.8,
-          "selectionShare": 13.7
+          "votes": 136,
+          "respondentRate": 39,
+          "selectionShare": 13.8
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 113,
-          "respondentRate": 32.5,
-          "selectionShare": 11.5
+          "votes": 114,
+          "respondentRate": 32.7,
+          "selectionShare": 11.6
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 92,
-          "respondentRate": 26.4,
+          "votes": 93,
+          "respondentRate": 26.6,
           "selectionShare": 9.4
         },
         {
           "rank": 4,
           "name": "Pinball",
           "votes": 78,
-          "respondentRate": 22.4,
+          "respondentRate": 22.3,
           "selectionShare": 7.9
         },
         {
           "rank": 5,
           "name": "Runaway",
           "votes": 73,
-          "respondentRate": 21,
+          "respondentRate": 20.9,
           "selectionShare": 7.4
         },
         {
