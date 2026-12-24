@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:18:01+09:00",
+  "generatedAt": "2026-12-24T19:58:50+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -998,13 +998,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-22T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-          "observations": 134
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--melon-daily.json"
     },
     {
@@ -1026,13 +1026,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-22T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-          "observations": 134
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--melon-daily.json"
     },
     {
@@ -1047,12 +1047,12 @@ window.RESCENE_KOREAN_CHARTS = {
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2025-04-06T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 278,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 279,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--melon-daily.json"
     },
     {
@@ -1060,15 +1060,15 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pinball",
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
-      "currentRank": 76,
-      "previousRank": 74,
+      "currentRank": 78,
+      "previousRank": 76,
       "movement": -2,
       "movementType": "down",
       "status": "in",
       "peakRank": 32,
       "firstChartedAt": "2026-10-05T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 70,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 71,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
@@ -1079,8 +1079,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 64
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--melon-daily.json"
     },
     {
@@ -1102,13 +1102,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-22T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-          "observations": 134
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--melon-daily.json"
     },
     {
@@ -1116,19 +1116,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
-      "currentRank": 14,
+      "currentRank": 15,
       "previousRank": 14,
-      "movement": 0,
-      "movementType": "same",
+      "movement": -1,
+      "movementType": "down",
       "status": "in",
       "peakRank": 3,
       "firstChartedAt": "2026-07-06T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 160,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 161,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--melon-daily.json"
     },
     {
@@ -1150,13 +1150,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-22T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-          "observations": 134
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--melon-daily.json"
     },
     {
@@ -1178,13 +1178,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-22T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-          "observations": 134
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--melon-daily.json"
     },
     {
@@ -1206,13 +1206,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-22T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-          "observations": 134
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--melon-daily.json"
     },
     {
@@ -1220,19 +1220,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Runaway",
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
-      "currentRank": 50,
-      "previousRank": 48,
-      "movement": -2,
+      "currentRank": 54,
+      "previousRank": 50,
+      "movement": -4,
       "movementType": "down",
       "status": "in",
       "peakRank": 21,
       "firstChartedAt": "2026-07-06T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 160,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 161,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--melon-daily.json"
     },
     {
@@ -1240,19 +1240,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
-      "currentRank": 21,
-      "previousRank": 22,
-      "movement": 1,
-      "movementType": "up",
+      "currentRank": 23,
+      "previousRank": 21,
+      "movement": -2,
+      "movementType": "down",
       "status": "in",
       "peakRank": 4,
       "firstChartedAt": "2026-08-01T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 134,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 135,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--melon-daily.json"
     },
     {
@@ -1267,12 +1267,12 @@ window.RESCENE_KOREAN_CHARTS = {
       "status": "in",
       "peakRank": 2,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 41,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 42,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--melon-daily.json"
     },
     {
@@ -1280,19 +1280,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Finest Thing",
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
-      "currentRank": 92,
+      "currentRank": 94,
       "previousRank": 92,
-      "movement": 0,
-      "movementType": "same",
+      "movement": -2,
+      "movementType": "down",
       "status": "in",
       "peakRank": 13,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 50,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 51,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/finest-thing--melon-daily.json"
     },
     {
@@ -1300,19 +1300,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "백화요란 (Inside Out)",
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
-      "currentRank": 11,
+      "currentRank": 12,
       "previousRank": 11,
-      "movement": 0,
-      "movementType": "same",
+      "movement": -1,
+      "movementType": "down",
       "status": "in",
       "peakRank": 7,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-22T00:00:00+09:00",
-      "chartDays": 50,
+      "lastChartedAt": "2026-12-23T00:00:00+09:00",
+      "chartDays": 51,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/inside-out--melon-daily.json"
     },
     {
@@ -1320,19 +1320,27 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "MEME",
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
-      "currentRank": 97,
-      "previousRank": 96,
-      "movement": -1,
-      "movementType": "down",
-      "status": "in",
+      "currentRank": null,
+      "previousRank": 97,
+      "movement": null,
+      "movementType": "out",
+      "status": "out",
       "peakRank": 20,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
       "lastChartedAt": "2026-12-22T00:00:00+09:00",
       "chartDays": 50,
-      "outOfChartCount": 0,
-      "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "outOfChartCount": 1,
+      "outOfChartHistory": [
+        {
+          "startAt": "2026-12-23T00:00:00+09:00",
+          "endAt": "",
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 1
+        }
+      ],
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/meme--melon-daily.json"
     },
     {
@@ -1341,9 +1349,9 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartId": "melon-daily",
       "chartName": "Melon Daily",
       "currentRank": null,
-      "previousRank": 100,
+      "previousRank": null,
       "movement": null,
-      "movementType": "out",
+      "movementType": "stay-out",
       "status": "out",
       "peakRank": 25,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
@@ -1354,13 +1362,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-22T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-22T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-          "observations": 1
+          "lastObservedAt": "2026-12-23T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+          "observations": 2
         }
       ],
-      "lastCheckedAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/dragon--melon-daily.json"
     },
     {
@@ -5250,17 +5258,17 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "Melon Daily",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-23T19:59:24+09:00",
-      "lastSuccessAt": "2026-12-23T19:59:24+09:00",
-      "chartAt": "2026-12-22T00:00:00+09:00",
+      "lastAttemptAt": "2026-12-24T19:58:50+09:00",
+      "lastSuccessAt": "2026-12-24T19:58:50+09:00",
+      "chartAt": "2026-12-23T00:00:00+09:00",
       "itemCount": 100,
-      "matchedCount": 9,
+      "matchedCount": 8,
       "error": "",
       "metadata": {
         "period": "daily",
         "sourceMode": "official-html",
-        "sourceUrl": "https://www.melon.com/chart/day/index.htm?chartSearchData=20261222",
-        "nativeDate": "2026-12-22",
+        "sourceUrl": "https://www.melon.com/chart/day/index.htm?chartSearchData=20261223",
+        "nativeDate": "2026-12-23",
         "publishedAt": "12:40 KST",
         "chartDateRule": "source-verified-previous-day",
         "total": 100
@@ -5324,7 +5332,7 @@ window.RESCENE_KOREAN_CHARTS = {
   "summary": {
     "publishedSongs": 16,
     "chartCount": 10,
-    "inChartCount": 62,
+    "inChartCount": 61,
     "freshSourceCount": 10,
     "staleSourceCount": 0
   },
