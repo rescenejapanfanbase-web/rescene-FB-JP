@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T09:58:18.011Z",
+  "generatedAt": "2026-12-24T07:09:19.272204Z",
   "source": "manual+notion",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
-  "notionCount": 41,
+  "notionCount": 42,
   "news": [
     {
       "slug": "fanbase-site",
@@ -14,6 +14,22 @@
       "image": "news/fanbase-site.jpg",
       "sourceLink": "https://x.com/Rescene_FB_JP",
       "sourceLabel": "RESCENE JAPAN FANBASEのXを見る"
+    },
+    {
+      "slug": "melon-2026-554a7e766f",
+      "date": "2026.12.24",
+      "category": "notice",
+      "categoryName": "記録",
+      "label": "New Record",
+      "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+      "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+      "body": "2026年12月24日に発表されたMelon「2026 연말정산（2026年まとめ）」で、今年Melonで一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖\n曲別でも一番ハートをもらったのは「LOVE ATTACK」で、約14万ハートでした🎉",
+      "image": "news/fanbase-site.jpg",
+      "sourceLink": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326620",
+      "sourceLabel": "記事を見る",
+      "translations": {},
+      "notionPageId": "440229d2-19da-8110-a732-ee554a7e766f",
+      "notionUrl": "https://app.notion.com/p/440229d219da8110a732ee554a7e766f?pvs=204"
     },
     {
       "slug": "rescene-3-ff6ccf6554",
