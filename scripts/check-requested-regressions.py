@@ -27,7 +27,7 @@ def require_workflow_schedule(path: str, cron: str) -> None:
 
 require_workflow_schedule(
     ".github/workflows/sync-youtube-channels.yml",
-    "5 2,4,6,8,10,12,14,16 * * *",
+    "5 2,4,6,8,10,12,14,16,20 * * *",
 )
 require_workflow_schedule(
     ".github/workflows/sync-youtube-critical.yml",
