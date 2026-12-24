@@ -1,6 +1,15 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-24T12:34:05.012682+00:00",
+  "generatedAt": "2026-12-24T23:06:58.830122+00:00",
   "items": [
+    {
+      "date": "2026-12-25",
+      "title": "fix: align prepublish regression with YouTube sync cron",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "f14fca2",
+      "files": [
+        "scripts/check-requested-regressions.py"
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "fix: use SCENEDROME cover for Melon 2026 article",
@@ -79,7 +88,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-24",
       "title": "chore: generate SEO and OGP",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "75b1c7a",
+      "commit": "da57d01",
       "files": [
         "articles/fanbase-site.html",
         "articles/love-attack-inkigayo-realtime-first.html",
@@ -95,25 +104,9 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-24",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "7cd8197",
+      "commit": "bb8d1d0",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "title": "chore: critical schedule sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "54253ea",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
-        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
-        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc",
-        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
       ]
     },
     {
@@ -130,15 +123,6 @@ window.RESCENE_SITE_UPDATES = {
         "data/mv-data.js",
         "data/mv.json",
         "data/quality-report.json"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "c7f2bd2",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {

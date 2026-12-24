@@ -19,12 +19,12 @@ window.RESCENE_NEWS = [
     "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
     "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
     "body": "2026年12月24日に発表されたMelon「2026 연말정산（2026年まとめ）」で、今年Melonで一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖\n曲別でも一番ハートをもらったのは「LOVE ATTACK」で、約14万ハートでした🎉",
-    "image": "news/fanbase-site.jpg",
+    "image": "assets/discography/notion/scenedrome.jpg",
     "sourceLink": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326620",
     "sourceLabel": "記事を見る",
     "translations": {},
     "notionPageId": "440229d2-19da-8110-a732-ee554a7e766f",
-    "notionUrl": "https://app.notion.com/p/440229d219da8110a732ee554a7e766f?pvs=204"
+    "notionUrl": "https://app.notion.com/p/Melon-2026-440229d219da8110a732ee554a7e766f"
   },
   {
     "slug": "rescene-3-ff6ccf6554",

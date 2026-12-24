@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-19T09:58:18.011Z",
+  "generatedAt": "2026-12-24T23:06:13.674Z",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
-  "queriedPages": 41,
-  "notionNews": 41,
+  "queriedPages": 42,
+  "notionNews": 42,
   "notionImages": 41,
   "rows": [
+    {
+      "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+      "pageId": "440229d2-19da-8110-a732-ee554a7e766f",
+      "lastEditedTime": "2026-12-24T07:16:00.000Z",
+      "imageStatus": "local-path",
+      "imageProperty": "",
+      "imageFilename": "",
+      "imagePath": "assets/discography/notion/scenedrome.jpg",
+      "imageBytes": 0,
+      "imageContentType": ""
+    },
     {
       "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
       "pageId": "43b229d2-19da-812d-9d21-e8ff6ccf6554",
