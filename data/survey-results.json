@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T07:07:12.239Z",
+  "generatedAt": "2026-12-24T09:18:07.587Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 349,
-      "totalSelections": 986,
+      "responseCount": 350,
+      "totalSelections": 989,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-24T06:22:00.000Z",
+      "lastResponseAt": "2026-12-24T08:35:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 136,
-          "respondentRate": 39,
+          "respondentRate": 38.9,
           "selectionShare": 13.8
         },
         {
           "name": "WITH",
-          "votes": 114,
-          "respondentRate": 32.7,
+          "votes": 115,
+          "respondentRate": 32.9,
           "selectionShare": 11.6
         },
         {
@@ -38,9 +38,9 @@
         },
         {
           "name": "Runaway",
-          "votes": 73,
-          "respondentRate": 20.9,
-          "selectionShare": 7.4
+          "votes": 74,
+          "respondentRate": 21.1,
+          "selectionShare": 7.5
         }
       ],
       "fullRanking": [
@@ -48,14 +48,14 @@
           "rank": 1,
           "name": "Deja Vu",
           "votes": 136,
-          "respondentRate": 39,
+          "respondentRate": 38.9,
           "selectionShare": 13.8
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 114,
-          "respondentRate": 32.7,
+          "votes": 115,
+          "respondentRate": 32.9,
           "selectionShare": 11.6
         },
         {
@@ -75,9 +75,9 @@
         {
           "rank": 5,
           "name": "Runaway",
-          "votes": 73,
-          "respondentRate": 20.9,
-          "selectionShare": 7.4
+          "votes": 74,
+          "respondentRate": 21.1,
+          "selectionShare": 7.5
         },
         {
           "rank": 6,
