@@ -1,6 +1,6 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-25T13:58:55.791Z",
+  "generatedAt": "2026-12-25T19:45:43.519Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
