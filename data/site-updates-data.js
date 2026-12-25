@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-24T23:06:58.830122+00:00",
+  "generatedAt": "2026-12-25T02:24:25.452022+00:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -8,6 +8,31 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "f14fca2",
       "files": [
         "scripts/check-requested-regressions.py"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "chore: update external link report",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "b2f5091",
+      "files": [
+        "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "chore: critical schedule sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "a403dfc",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/quality-report.json",
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
+        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
+        "scripts/__pycache__/check-external-links.cpython-313.pyc"
       ]
     },
     {
@@ -107,22 +132,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "bb8d1d0",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "afa4e03",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/mv-data.js",
-        "data/mv.json",
-        "data/quality-report.json"
       ]
     },
     {
