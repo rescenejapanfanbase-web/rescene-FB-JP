@@ -1,27 +1,27 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-25T21:17:39.704Z",
+  "generatedAt": "2026-12-25T23:39:23.541Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 359,
-      "totalSelections": 1011,
+      "responseCount": 360,
+      "totalSelections": 1014,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-25T13:58:00.000Z",
+      "lastResponseAt": "2026-12-25T22:13:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 137,
-          "respondentRate": 38.2,
+          "votes": 138,
+          "respondentRate": 38.3,
           "selectionShare": 13.6
         },
         {
           "name": "WITH",
-          "votes": 121,
-          "respondentRate": 33.7,
+          "votes": 122,
+          "respondentRate": 33.9,
           "selectionShare": 12
         },
         {
@@ -47,15 +47,15 @@ window.RESCENE_SURVEY_RESULTS = {
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 137,
-          "respondentRate": 38.2,
+          "votes": 138,
+          "respondentRate": 38.3,
           "selectionShare": 13.6
         },
         {
           "rank": 2,
           "name": "WITH",
-          "votes": 121,
-          "respondentRate": 33.7,
+          "votes": 122,
+          "respondentRate": 33.9,
           "selectionShare": 12
         },
         {
