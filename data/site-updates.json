@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:24:25.452022+00:00",
+  "generatedAt": "2026-12-25T05:48:57.857348+00:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -36,6 +36,22 @@
       ]
     },
     {
+      "date": "2026-12-25",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "343f36f",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/seo-status.json",
+        "data/site-updates-data.js",
+        "data/site-updates.json"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "title": "fix: use SCENEDROME cover for Melon 2026 article",
       "description": "GitHubでサイト内容を更新しました。",
@@ -53,15 +69,6 @@
         "articles/melon-2026-554a7e766f.html",
         "data/news-data.js",
         "data/news.json"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "ci: add 20:05 JST slot to YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "ff18461",
-      "files": [
-        ".github/workflows/sync-youtube-channels.yml"
       ]
     },
     {
@@ -85,16 +92,6 @@
       "title": "chore: アンケート集計を手動反映（第2回349件）",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "952e7a5",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "chore: アンケート集計を手動反映（第2回348件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "dc1d472",
       "files": [
         "data/survey-results-data.js",
         "data/survey-results.json"
