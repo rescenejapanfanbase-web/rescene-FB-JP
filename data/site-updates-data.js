@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-25T05:48:57.857348+00:00",
+  "generatedAt": "2026-12-25T11:28:31.615640+00:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -58,52 +58,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "d93a54c",
       "files": [
         "data/news.json"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "feat: Melon「2026年まとめ」最多いいね記録をニュースに追加",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6fd241c",
-      "files": [
-        "articles/melon-2026-554a7e766f.html",
-        "data/news-data.js",
-        "data/news.json"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "chore: チャート最高順位を更新（Bloom日間250位・Pinball日間32位・Pretty Girl Bugs日間7位・PULSE Spotify KR）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b4217d4",
-      "files": [
-        "data/korean-chart-history/dragon--spotify-kr.json",
-        "data/korean-chart-history/finest-thing--spotify-kr.json",
-        "data/korean-chart-history/inside-out--spotify-kr.json",
-        "data/korean-chart-history/meme--spotify-kr.json",
-        "data/korean-chart-history/pretty-girl--bugs-daily.json",
-        "data/korean-charts-data.js",
-        "data/korean-charts.json",
-        "data/records-data.js"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "chore: アンケート集計を手動反映（第2回349件）",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "952e7a5",
-      "files": [
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "c9b3603",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
