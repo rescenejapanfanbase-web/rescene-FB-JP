@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-25T19:45:44.673778+00:00",
+  "generatedAt": "2026-12-25T21:17:41.406255+00:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -39,7 +39,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-25",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "de9d1c6",
+      "commit": "d2bb90e",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
