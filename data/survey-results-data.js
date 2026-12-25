@@ -1,34 +1,34 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2026-12-24T23:31:36.678Z",
+  "generatedAt": "2026-12-25T01:38:54.312Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 354,
-      "totalSelections": 999,
+      "responseCount": 355,
+      "totalSelections": 1002,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-24T22:46:00.000Z",
+      "lastResponseAt": "2026-12-25T01:12:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 137,
-          "respondentRate": 38.7,
+          "respondentRate": 38.6,
           "selectionShare": 13.7
         },
         {
           "name": "WITH",
           "votes": 118,
-          "respondentRate": 33.3,
+          "respondentRate": 33.2,
           "selectionShare": 11.8
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 95,
-          "respondentRate": 26.8,
-          "selectionShare": 9.5
+          "votes": 96,
+          "respondentRate": 27,
+          "selectionShare": 9.6
         },
         {
           "name": "Pinball",
@@ -38,9 +38,9 @@ window.RESCENE_SURVEY_RESULTS = {
         },
         {
           "name": "Runaway",
-          "votes": 75,
-          "respondentRate": 21.2,
-          "selectionShare": 7.5
+          "votes": 76,
+          "respondentRate": 21.4,
+          "selectionShare": 7.6
         }
       ],
       "fullRanking": [
@@ -48,22 +48,22 @@ window.RESCENE_SURVEY_RESULTS = {
           "rank": 1,
           "name": "Deja Vu",
           "votes": 137,
-          "respondentRate": 38.7,
+          "respondentRate": 38.6,
           "selectionShare": 13.7
         },
         {
           "rank": 2,
           "name": "WITH",
           "votes": 118,
-          "respondentRate": 33.3,
+          "respondentRate": 33.2,
           "selectionShare": 11.8
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 95,
-          "respondentRate": 26.8,
-          "selectionShare": 9.5
+          "votes": 96,
+          "respondentRate": 27,
+          "selectionShare": 9.6
         },
         {
           "rank": 4,
@@ -75,9 +75,9 @@ window.RESCENE_SURVEY_RESULTS = {
         {
           "rank": 5,
           "name": "Runaway",
-          "votes": 75,
-          "respondentRate": 21.2,
-          "selectionShare": 7.5
+          "votes": 76,
+          "respondentRate": 21.4,
+          "selectionShare": 7.6
         },
         {
           "rank": 6,
@@ -187,6 +187,11 @@ window.RESCENE_SURVEY_RESULTS = {
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "好みだったから、resceneに似合ってたから",
+          "author": "匿名REMINE",
+          "date": "2026-12-25"
+        },
         {
           "text": "曲がいい",
           "author": "匿名REMINE",
