@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:42:50.367643+00:00",
+  "generatedAt": "2026-12-26T10:55:53.731394+00:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -40,15 +40,6 @@
         "data/quality-report.json",
         "data/seo-status.json",
         "data/site-updates-data.js"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b2f5091",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
