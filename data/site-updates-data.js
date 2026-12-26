@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-26T10:55:53.731394+00:00",
+  "generatedAt": "2026-12-26T12:52:56.958762+00:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -30,16 +30,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-26",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "3c6c0d5",
+      "commit": "4204285",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/quality-report.json",
-        "data/seo-status.json",
-        "data/site-updates-data.js"
+        "assets/mv/youtube/638f3ttCR20.jpg",
+        "assets/mv/youtube/6tTsZnKysBc.jpg",
+        "assets/mv/youtube/Gu_4J16N2fY.jpg",
+        "assets/mv/youtube/QN7V87Hzmr8.jpg",
+        "assets/mv/youtube/WNl67k6StWY.jpg",
+        "assets/mv/youtube/WQuoPINWLU8.jpg",
+        "assets/mv/youtube/_zzAi5x0cXc.jpg"
       ]
     },
     {
