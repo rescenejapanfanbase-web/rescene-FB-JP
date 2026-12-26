@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-26T12:52:56.958762+00:00",
+  "generatedAt": "2026-12-26T18:46:47.019455+00:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -14,7 +14,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-26",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "a3ede45",
+      "commit": "f863206",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -40,6 +40,15 @@ window.RESCENE_SITE_UPDATES = {
         "assets/mv/youtube/WNl67k6StWY.jpg",
         "assets/mv/youtube/WQuoPINWLU8.jpg",
         "assets/mv/youtube/_zzAi5x0cXc.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "a9fe415",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
