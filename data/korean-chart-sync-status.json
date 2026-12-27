@@ -1,14 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T19:32:10+09:00",
+  "generatedAt": "2026-12-27T19:45:19+09:00",
   "workflow": "Sync Korean Charts",
   "ok": true,
   "partial": false,
   "successfulCharts": [
-    "bugs",
-    "flo",
-    "genie",
-    "melon"
+    "melon-daily"
   ],
   "failedCharts": {},
   "configuration": {
@@ -137,17 +134,17 @@
       "chartName": "Melon Daily",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-26T19:40:12+09:00",
-      "lastSuccessAt": "2026-12-26T19:40:12+09:00",
-      "chartAt": "2026-12-25T00:00:00+09:00",
+      "lastAttemptAt": "2026-12-27T19:45:19+09:00",
+      "lastSuccessAt": "2026-12-27T19:45:19+09:00",
+      "chartAt": "2026-12-26T00:00:00+09:00",
       "itemCount": 100,
-      "matchedCount": 7,
+      "matchedCount": 8,
       "error": "",
       "metadata": {
         "period": "daily",
         "sourceMode": "official-html",
-        "sourceUrl": "https://www.melon.com/chart/day/index.htm?chartSearchData=20261225",
-        "nativeDate": "2026-12-25",
+        "sourceUrl": "https://www.melon.com/chart/day/index.htm?chartSearchData=20261226",
+        "nativeDate": "2026-12-26",
         "publishedAt": "12:40 KST",
         "chartDateRule": "source-verified-previous-day",
         "total": 100
@@ -209,19 +206,16 @@
     }
   },
   "automation": {
-    "eventName": "workflow_dispatch",
-    "scheduled": false,
-    "schedule": "",
+    "eventName": "schedule",
+    "scheduled": true,
+    "schedule": "57 3 * * *",
     "resolvedCharts": [
-      "melon",
-      "genie",
-      "bugs",
-      "flo"
+      "melon-daily"
     ],
-    "runId": "52095310872",
-    "runNumber": "1885",
+    "runId": "52096792938",
+    "runNumber": "1886",
     "runAttempt": "1",
-    "sha": "b49513098f6f15d184b9b1c581a9c8c8d4377bf5",
-    "completedAt": "2026-12-27T19:32:13+09:00"
+    "sha": "7e1f3b656845026ef8ebdde41b074a3bd135ded7",
+    "completedAt": "2026-12-27T19:45:22+09:00"
   }
 }
