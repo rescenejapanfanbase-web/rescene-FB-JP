@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T13:03:01.472572+00:00",
+  "generatedAt": "2026-12-27T18:49:26.472729+00:00",
   "items": [
     {
       "date": "2026-12-27",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "1e163ed",
+      "commit": "34988f0",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -34,28 +34,21 @@
       ]
     },
     {
+      "date": "2026-12-27",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "16d0042",
+      "files": [
+        "data/youtube-channels.json"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "title": "chore: update external link report",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "87d7024",
       "files": [
         "data/external-link-report.json"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "title": "chore: critical schedule sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "f863206",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/quality-report.json",
-        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
-        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
-        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc"
       ]
     },
     {
@@ -72,15 +65,6 @@
         "data/mv-data.js",
         "data/mv.json",
         "data/quality-report.json"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "a9fe415",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {
