@@ -1,17 +1,17 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2026-12-22T09:39:32.651Z",
+  "generatedAt": "2026-12-27T09:35:05.467Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
     "notion": 41,
-    "plusChatAvailable": 134,
-    "plusChatAdded": 113,
+    "plusChatAvailable": 136,
+    "plusChatAdded": 115,
     "plusChatDuplicates": 21,
     "manual": 16,
     "manualAdded": 13,
     "manualDuplicates": 3
   },
-  "plusChatGeneratedAt": "2026-12-22T09:39:32Z",
+  "plusChatGeneratedAt": "2026-12-27T09:35:05Z",
   "events": [
     {
       "id": "39d229d2-19da-800f-bf39-f901096b6fc6",
@@ -2772,6 +2772,25 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "type": "event"
     },
     {
+      "id": "pluschat-2026-12-27-1500-73f2428bd4a50ff4214b7dd5",
+      "title": "「2027 시즌그리팅」 対面サイン会 by 위드뮤",
+      "originalTitle": "[2027 시즌그리팅] 대면 팬사인회 by 위드뮤",
+      "translationStatus": "partial",
+      "date": "2026-12-27",
+      "start": "2026-12-27T15:00:00+09:00",
+      "end": "",
+      "allDay": false,
+      "category": "イベント",
+      "type": "event",
+      "description": "",
+      "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
+      "linkLabel": "Plus Chat公式スケジュールで確認",
+      "image": "",
+      "notionUrl": "",
+      "source": "pluschat",
+      "sourceMonth": "2026-12"
+    },
+    {
       "id": "pluschat-2026-12-29-1000-edf98fa92ee56e3b3fc4f181",
       "title": "2026 MBC 가요대제전 事前収録",
       "originalTitle": "2026 MBC 가요대제전 사전 녹화",
@@ -2938,6 +2957,25 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "title": "2026 MBC歌謡大祭典〈SHOUT OUT〉",
       "translationStatus": "original",
       "type": "event"
+    },
+    {
+      "id": "pluschat-2027-01-02-2310-29c96edf61a1c3d1ddc633d5",
+      "title": "MBC「全知的おせっかい視点」",
+      "originalTitle": "MBC <전지적 참견 시점>",
+      "translationStatus": "exact",
+      "date": "2027-01-02",
+      "start": "2027-01-02T23:10:00+09:00",
+      "end": "",
+      "allDay": false,
+      "category": "出演",
+      "type": "event",
+      "description": "",
+      "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
+      "linkLabel": "Plus Chat公式スケジュールで確認",
+      "image": "",
+      "notionUrl": "",
+      "source": "pluschat",
+      "sourceMonth": "2027-01"
     },
     {
       "allDay": false,
