@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:59:20+09:00",
+  "generatedAt": "2026-12-28T19:19:12+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -4419,13 +4419,13 @@
         {
           "startAt": "2026-07-27T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 22
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 23
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--youtube-kr.json"
     },
     {
@@ -4454,13 +4454,13 @@
         {
           "startAt": "2026-10-05T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 12
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 13
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--youtube-kr.json"
     },
     {
@@ -4469,18 +4469,18 @@
       "chartId": "youtube-kr",
       "chartName": "YouTube Music Korea Top Songs",
       "currentRank": 16,
-      "previousRank": 18,
-      "movement": 2,
-      "movementType": "up",
+      "previousRank": 16,
+      "movement": 0,
+      "movementType": "same",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2024-09-23T00:00:00+09:00",
-      "lastChartedAt": "2026-12-21T00:00:00+09:00",
-      "chartDays": 52,
+      "lastChartedAt": "2026-12-28T00:00:00+09:00",
+      "chartDays": 53,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--youtube-kr.json"
     },
     {
@@ -4502,13 +4502,13 @@
         {
           "startAt": "2026-11-30T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 4
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 5
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--youtube-kr.json"
     },
     {
@@ -4530,13 +4530,13 @@
         {
           "startAt": "2026-10-26T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 9
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 10
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--youtube-kr.json"
     },
     {
@@ -4545,18 +4545,18 @@
       "chartId": "youtube-kr",
       "chartName": "YouTube Music Korea Top Songs",
       "currentRank": 36,
-      "previousRank": 30,
-      "movement": -6,
-      "movementType": "down",
+      "previousRank": 36,
+      "movement": 0,
+      "movementType": "same",
       "status": "in",
       "peakRank": 8,
       "firstChartedAt": "2026-06-01T00:00:00+09:00",
-      "lastChartedAt": "2026-12-21T00:00:00+09:00",
-      "chartDays": 30,
+      "lastChartedAt": "2026-12-28T00:00:00+09:00",
+      "chartDays": 31,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--youtube-kr.json"
     },
     {
@@ -4585,13 +4585,13 @@
         {
           "startAt": "2026-09-28T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 13
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 14
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--youtube-kr.json"
     },
     {
@@ -4613,13 +4613,13 @@
         {
           "startAt": "2026-11-09T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 7
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 8
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--youtube-kr.json"
     },
     {
@@ -4648,13 +4648,13 @@
         {
           "startAt": "2026-08-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 17
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 18
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--youtube-kr.json"
     },
     {
@@ -4676,13 +4676,13 @@
         {
           "startAt": "2026-10-19T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 10
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 11
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--youtube-kr.json"
     },
     {
@@ -4691,18 +4691,18 @@
       "chartId": "youtube-kr",
       "chartName": "YouTube Music Korea Top Songs",
       "currentRank": 25,
-      "previousRank": 26,
-      "movement": 1,
-      "movementType": "up",
+      "previousRank": 25,
+      "movement": 0,
+      "movementType": "same",
       "status": "in",
       "peakRank": 3,
       "firstChartedAt": "2026-07-06T00:00:00+09:00",
-      "lastChartedAt": "2026-12-21T00:00:00+09:00",
-      "chartDays": 25,
+      "lastChartedAt": "2026-12-28T00:00:00+09:00",
+      "chartDays": 26,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--youtube-kr.json"
     },
     {
@@ -4711,18 +4711,18 @@
       "chartId": "youtube-kr",
       "chartName": "YouTube Music Korea Top Songs",
       "currentRank": 11,
-      "previousRank": 8,
-      "movement": -3,
-      "movementType": "down",
+      "previousRank": 11,
+      "movement": 0,
+      "movementType": "same",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-11-09T00:00:00+09:00",
-      "lastChartedAt": "2026-12-21T00:00:00+09:00",
-      "chartDays": 7,
+      "lastChartedAt": "2026-12-28T00:00:00+09:00",
+      "chartDays": 8,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--youtube-kr.json"
     },
     {
@@ -4744,13 +4744,13 @@
         {
           "startAt": "2026-12-21T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 1
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 2
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/finest-thing--youtube-kr.json"
     },
     {
@@ -4759,18 +4759,18 @@
       "chartId": "youtube-kr",
       "chartName": "YouTube Music Korea Top Songs",
       "currentRank": 22,
-      "previousRank": 21,
-      "movement": -1,
-      "movementType": "down",
+      "previousRank": 22,
+      "movement": 0,
+      "movementType": "same",
       "status": "in",
       "peakRank": 5,
       "firstChartedAt": "2026-11-02T00:00:00+09:00",
-      "lastChartedAt": "2026-12-21T00:00:00+09:00",
-      "chartDays": 6,
+      "lastChartedAt": "2026-12-28T00:00:00+09:00",
+      "chartDays": 7,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/inside-out--youtube-kr.json"
     },
     {
@@ -4792,13 +4792,13 @@
         {
           "startAt": "2026-12-21T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 1
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 2
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/meme--youtube-kr.json"
     },
     {
@@ -4820,13 +4820,13 @@
         {
           "startAt": "2026-12-21T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-21T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-          "observations": 1
+          "lastObservedAt": "2026-12-28T00:00:00+09:00",
+          "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+          "observations": 2
         }
       ],
-      "lastCheckedAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastCheckedAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/dragon--youtube-kr.json"
     },
     {
@@ -5385,10 +5385,10 @@
       "chartName": "YouTube Music Korea Top Songs",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-27T18:24:03+09:00",
+      "lastAttemptAt": "2026-12-28T19:19:12+09:00",
       "error": "",
-      "lastSuccessAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastSuccessAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "itemCount": 99,
       "matchedCount": 5,
       "metadata": {

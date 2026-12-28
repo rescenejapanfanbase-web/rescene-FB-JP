@@ -1,17 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:59:20+09:00",
+  "generatedAt": "2026-12-28T19:19:12+09:00",
   "workflow": "Sync Korean Charts",
-  "ok": false,
-  "partial": true,
+  "ok": true,
+  "partial": false,
   "successfulCharts": [
-    "flo"
+    "youtube-kr"
   ],
-  "failedCharts": {
-    "melon": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>",
-    "bugs": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>",
-    "genie": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>"
-  },
+  "failedCharts": {},
   "configuration": {
     "source": "notion",
     "notionOk": true,
@@ -120,10 +116,10 @@
       "chartName": "YouTube Music Korea Top Songs",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-27T18:24:03+09:00",
+      "lastAttemptAt": "2026-12-28T19:19:12+09:00",
       "error": "",
-      "lastSuccessAt": "2026-12-27T18:24:03+09:00",
-      "chartAt": "2026-12-21T00:00:00+09:00",
+      "lastSuccessAt": "2026-12-28T19:19:12+09:00",
+      "chartAt": "2026-12-28T00:00:00+09:00",
       "itemCount": 99,
       "matchedCount": 5,
       "metadata": {
@@ -210,19 +206,16 @@
     }
   },
   "automation": {
-    "eventName": "workflow_dispatch",
-    "scheduled": false,
-    "schedule": "",
+    "eventName": "schedule",
+    "scheduled": true,
+    "schedule": "40 2 * * *",
     "resolvedCharts": [
-      "melon",
-      "genie",
-      "bugs",
-      "flo"
+      "youtube-kr"
     ],
-    "runId": "52271081976",
-    "runNumber": "1894",
+    "runId": "52274372689",
+    "runNumber": "1895",
     "runAttempt": "1",
-    "sha": "639e10bce8548aa430c15726825e1c600f0ae771",
-    "completedAt": "2026-12-28T19:00:55+09:00"
+    "sha": "39cac97910b4e9ee2b5ca3e43b17307eca13ebc6",
+    "completedAt": "2026-12-28T19:19:18+09:00"
   }
 }
