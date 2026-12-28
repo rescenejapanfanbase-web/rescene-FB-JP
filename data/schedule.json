@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:35:05.467Z",
+  "generatedAt": "2026-12-28T08:23:57.646Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@
     "plusChatAvailable": 136,
     "plusChatAdded": 115,
     "plusChatDuplicates": 21,
-    "manual": 16,
-    "manualAdded": 13,
+    "manual": 17,
+    "manualAdded": 14,
     "manualDuplicates": 3
   },
   "plusChatGeneratedAt": "2026-12-27T09:35:05Z",
@@ -2901,6 +2901,25 @@
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
+    },
+    {
+      "allDay": false,
+      "category": "放送",
+      "date": "2026-12-30",
+      "description": "日本ではHuluが見放題で独占疑似ライブ配信（12/30 20:30〜23:20予定）、KBS World Japanでも同時間帯に放送予定。韓国ではKBS2で放送。",
+      "end": "",
+      "id": "manual-2026-12-30-music-bank-global-festival-in-japan-day2",
+      "image": "",
+      "link": "https://news.yahoo.co.jp/articles/123e094443f78cd987687cf090e6ddcb4b29a6c4",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN DAY2",
+      "source": "manual",
+      "start": "2026-12-30T20:30:00+09:00",
+      "time": "20:30",
+      "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN DAY2",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "id": "pluschat-2026-12-30-2030-2bc0acf7f8ce474dc9dc3a64",
