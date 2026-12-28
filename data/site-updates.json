@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:04:54.355316+00:00",
+  "generatedAt": "2026-12-28T12:58:18.615981+00:00",
   "items": [
     {
       "date": "2026-12-28",
@@ -40,6 +40,42 @@
         "data/mv-data.js",
         "data/mv.json",
         "data/quality-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "130483c",
+      "files": [
+        "data/youtube-channels.json"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Show D Awards U-NEXT supplement in schedule",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "36d3f5c",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Fix D Awards supplement title and start time",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "8b5ab53",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Add D Awards and Music Bank broadcast descriptions",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "c4faf3a",
+      "files": [
+        "data/schedule-manual.json"
       ]
     },
     {
