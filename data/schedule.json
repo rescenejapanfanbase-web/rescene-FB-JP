@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-28T08:23:57.646Z",
+  "generatedAt": "2026-12-28T08:43:54.982Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
     "notion": 41,
-    "plusChatAvailable": 136,
-    "plusChatAdded": 115,
+    "plusChatAvailable": 137,
+    "plusChatAdded": 116,
     "plusChatDuplicates": 21,
     "manual": 17,
-    "manualAdded": 14,
-    "manualDuplicates": 3
+    "manualAdded": 15,
+    "manualDuplicates": 2
   },
-  "plusChatGeneratedAt": "2026-12-27T09:35:05Z",
+  "plusChatGeneratedAt": "2026-12-28T08:43:54Z",
   "events": [
     {
       "id": "39d229d2-19da-800f-bf39-f901096b6fc6",
@@ -2941,6 +2941,25 @@
       "sourceMonth": "2026-12"
     },
     {
+      "id": "pluschat-2026-12-30-2050-6a0f62a5b5f7267c593fc308",
+      "title": "2026 SBS 연예대상 축하 公演",
+      "originalTitle": "2026 SBS 연예대상 축하 공연",
+      "translationStatus": "partial",
+      "date": "2026-12-30",
+      "start": "2026-12-30T20:50:00+09:00",
+      "end": "",
+      "allDay": false,
+      "category": "イベント",
+      "type": "event",
+      "description": "",
+      "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
+      "linkLabel": "Plus Chat公式スケジュールで確認",
+      "image": "",
+      "notionUrl": "",
+      "source": "pluschat",
+      "sourceMonth": "2026-12"
+    },
+    {
       "id": "pluschat-2026-12-31-2050-2354aecf75c0d74330d22f7e",
       "title": "2026 MBC 가요대제전",
       "originalTitle": "2026 MBC 가요대제전",
@@ -3051,6 +3070,25 @@
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2027-01"
+    },
+    {
+      "allDay": false,
+      "category": "放送",
+      "date": "2027-01-16",
+      "description": "仁川・南洞体育館で開催されるD Awards 2027にRESCENEが出演します。日本ではU-NEXTが見放題で独占生配信。2027年1月16日17:30開始、韓国・仁川の南洞体育館。見逃し配信は準備でき次第〜2027年1月30日23:59まで。字幕・吹替なし。",
+      "end": "",
+      "id": "manual-2027-01-16-d-awards-2027",
+      "image": "",
+      "link": "https://www.unext.co.jp/ja/press-room/dawards2027-live-2026-12-25",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "D AWARDS 2027（日本ではU-NEXT独占生配信）",
+      "source": "manual",
+      "start": "2027-01-16T17:30:00+09:00",
+      "time": "17:30",
+      "title": "D AWARDS 2027（日本ではU-NEXT独占生配信）",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "allDay": false,
