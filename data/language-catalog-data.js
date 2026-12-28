@@ -1,5 +1,5 @@
 window.RESCENE_LANGUAGE_CATALOG = {
-  "generatedAt": "2026-12-28T19:50:47.531Z",
+  "generatedAt": "2026-12-28T23:09:35.725Z",
   "sourceFiles": [
     "data/homepage.json",
     "data/news.json",

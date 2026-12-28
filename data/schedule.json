@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:43:54.982Z",
+  "generatedAt": "2026-12-28T23:09:08.942Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@
     "plusChatAvailable": 137,
     "plusChatAdded": 116,
     "plusChatDuplicates": 21,
-    "manual": 17,
-    "manualAdded": 15,
+    "manual": 18,
+    "manualAdded": 16,
     "manualDuplicates": 2
   },
   "plusChatGeneratedAt": "2026-12-28T08:43:54Z",
@@ -2958,6 +2958,25 @@
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
+    },
+    {
+      "allDay": false,
+      "category": "記録",
+      "date": "2026-12-31",
+      "description": "Melonのアーティスト別ストリーミングデータ分析マガジン等の年末総まとめ、RESCENE編は12月31日公開予定。RESCENEは今年Melonで最も多くの「いいね」を獲得したアーティスト（約269万件、「LOVE ATTACK」は約14万件）と報じられている。",
+      "end": "",
+      "id": "manual-2026-12-31-melon-2026-year-end-rescene",
+      "image": "",
+      "link": "https://korepo.com/archives/1745973",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "Melon「2026年末総まとめ」RESCENE編 公開予定",
+      "source": "manual",
+      "start": "2026-12-31",
+      "time": "",
+      "title": "Melon「2026年末総まとめ」RESCENE編 公開予定",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "id": "pluschat-2026-12-31-2050-2354aecf75c0d74330d22f7e",
