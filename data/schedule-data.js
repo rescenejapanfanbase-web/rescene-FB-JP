@@ -1,5 +1,5 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2026-12-28T23:09:08.942Z",
+  "generatedAt": "2026-12-28T23:59:51.219Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -2847,24 +2847,6 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "type": "event"
     },
     {
-      "allDay": true,
-      "category": "出演",
-      "date": "2026-12-30",
-      "description": "「2026 SBS芸能大賞」の特別ステージにRESCENEが出演予定です。当初はイ・ジヘ親子と「Pretty Girl」を披露する予定でしたが、イ・ジヘは12月22日に親子での出演辞退を発表しました。RESCENEのステージが予定どおり行われるかは未確認です。SBSで生放送され、開始時刻は未発表です。日本ではKNTVで20:30〜翌2:00に放送予定です。",
-      "end": "",
-      "id": "manual-2026-12-30-sbs-entertainment-awards",
-      "image": "",
-      "link": "https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952",
-      "linkLabel": "記事を見る",
-      "notionUrl": "",
-      "originalTitle": "2026 SBS芸能大賞 特別ステージ（RESCENE）",
-      "source": "manual",
-      "start": "2026-12-30",
-      "title": "2026 SBS芸能大賞 特別ステージ（RESCENE）",
-      "translationStatus": "original",
-      "type": "event"
-    },
-    {
       "id": "pluschat-2026-12-30-1400-96871f504257ca2d5213eeae",
       "title": "2026 MBC 가요대제전 미나미 스페셜 무대 事前収録",
       "originalTitle": "2026 MBC 가요대제전 미나미 스페셜 무대 사전 녹화",
@@ -2958,6 +2940,25 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2026-12-30",
+      "description": "「2026 SBS芸能大賞」でRESCENEが祝賀公演を行います。Mnet Plus公式スケジュールに12月30日20:50「2026 SBS芸能大賞 祝賀公演」として掲載されており、RESCENEのステージ継続が確認できました。当初はイ・ジヘ親子と「Pretty Girl」を披露する予定でしたが、イ・ジヘは12月22日に親子での出演辞退を発表しています。SBSで生放送され、日本ではKNTVで20:30〜翌2:00に放送予定です。",
+      "end": "",
+      "id": "manual-2026-12-30-sbs-entertainment-awards",
+      "image": "",
+      "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b32211b7d80b527df5a9ab0",
+      "linkLabel": "公式スケジュールを見る",
+      "notionUrl": "",
+      "originalTitle": "2026 SBS芸能大賞 祝賀公演（RESCENE）",
+      "source": "manual",
+      "start": "2026-12-30T20:50:00+09:00",
+      "time": "20:50",
+      "title": "2026 SBS芸能大賞 祝賀公演（RESCENE）",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "allDay": false,
