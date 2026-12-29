@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:43:54Z",
+  "generatedAt": "2026-12-29T03:30:54Z",
   "source": "pluschat",
   "sourceBaseUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/",
   "translationDictionary": "scripts/pluschat-schedule-translations.json",
@@ -103,7 +103,7 @@
     },
     "2026-12": {
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
-      "fetchedAt": "2026-12-28T08:43:42Z",
+      "fetchedAt": "2026-12-29T03:30:40Z",
       "eventCount": 19,
       "status": "ok",
       "warnings": [
@@ -121,7 +121,6 @@
         "翻訳辞書への追加候補: 2026 MBC 가요대제전 미나미 스페셜 무대 사전 녹화 -> 2026 MBC 가요대제전 미나미 스페셜 무대 事前収録",
         "翻訳辞書への追加候補: 2026 MBC 가요대제전 메이&제나 스페셜 무대 사전 녹화 -> 2026 MBC 가요대제전 메이&제나 스페셜 무대 事前収録",
         "翻訳辞書への追加候補: KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN> -> KBS2 「2026 MUSIC BANK 글로벌 페스티벌 in JAPAN」 出演",
-        "翻訳辞書への追加候補: 2026 SBS 연예대상 축하 공연 -> 2026 SBS 연예대상 축하 公演",
         "翻訳辞書への追加候補: 2026 MBC 가요대제전 -> 2026 MBC 가요대제전"
       ]
     },
@@ -2629,14 +2628,14 @@
     },
     {
       "id": "pluschat-2026-12-30-2050-6a0f62a5b5f7267c593fc308",
-      "title": "2026 SBS 연예대상 축하 公演",
+      "title": "2026 SBS芸能大賞 祝賀公演（RESCENE）",
       "originalTitle": "2026 SBS 연예대상 축하 공연",
-      "translationStatus": "partial",
+      "translationStatus": "exact",
       "date": "2026-12-30",
       "start": "2026-12-30T20:50:00+09:00",
       "end": "",
       "allDay": false,
-      "category": "イベント",
+      "category": "出演",
       "type": "event",
       "description": "",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
