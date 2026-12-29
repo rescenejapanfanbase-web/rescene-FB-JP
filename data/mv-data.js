@@ -1,7 +1,7 @@
 window.RESCENE_MV = {
-  "generatedAt": "2026-12-24T23:06:58.709Z",
+  "generatedAt": "2026-12-29T19:53:55.635Z",
   "source": "youtube+notion",
-  "youtubeGeneratedAt": "2026-12-29T08:27:16.686Z",
+  "youtubeGeneratedAt": "2026-12-29T18:46:45.011Z",
   "dataSourceId": "e85d399d-5506-4ab3-8355-e94325fbf5b1",
   "notionDatabaseUrl": "https://app.notion.com/p/5f26ec69338a46f1ad9a82e070e92ad9",
   "years": [
@@ -47,7 +47,7 @@ window.RESCENE_MV = {
       "thumbnail": "assets/mv/pretty-girl.jpg",
       "date": "2026-07-08",
       "year": "2026",
-      "publishedAt": "2026-07-08T00:00:00.000Z",
+      "publishedAt": "2026-07-08T08:59:55.000Z",
       "kind": "SPECIAL VIDEO",
       "badge": "SPECIAL VIDEO",
       "type": "special",

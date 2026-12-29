@@ -27,6 +27,22 @@ window.RESCENE_NEWS = [
     "notionUrl": "https://app.notion.com/p/2026-MBC-445229d219da81d589c4fab99583c7b9"
   },
   {
+    "slug": "2026-mbc-e9cfac4beb",
+    "date": "2026.12.29",
+    "category": "notice",
+    "categoryName": "授賞式",
+    "label": "Award",
+    "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
+    "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニが「ベストカップル賞」を受賞しました！",
+    "body": "2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニがイ・ソンミン、ユ・ヨンウと『全知的おせっかい視点』で「ベストカップル賞」を受賞しました！",
+    "image": "news/fanbase-site.jpg",
+    "sourceLink": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027496",
+    "sourceLabel": "記事を見る",
+    "translations": {},
+    "notionPageId": "445229d2-19da-819e-b4dd-dbe9cfac4beb",
+    "notionUrl": "https://app.notion.com/p/2026-MBC-445229d219da819eb4dddbe9cfac4beb"
+  },
+  {
     "slug": "melon-2026-554a7e766f",
     "date": "2026.12.24",
     "category": "notice",

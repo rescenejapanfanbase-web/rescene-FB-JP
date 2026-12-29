@@ -1,6 +1,6 @@
 window.RESCENE_NEWS_EXTRAS = {
-  "generatedAt": "2026-12-29T12:41:41.032Z",
-  "sourceNewsGeneratedAt": "2026-12-29T12:40:51.833Z",
+  "generatedAt": "2026-12-29T19:53:55.680Z",
+  "sourceNewsGeneratedAt": "2026-12-29T19:53:14.895Z",
   "related": {
     "fanbase-site": [
       {
@@ -10,6 +10,18 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "Award",
         "image": "news/fanbase-site.jpg",
         "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
+        "score": 5,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
+      {
+        "slug": "2026-mbc-e9cfac4beb",
+        "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニが「ベストカップル賞」を受賞しました！",
         "score": 5,
         "reasons": [
           "同じカテゴリー"
@@ -26,21 +38,22 @@ window.RESCENE_NEWS_EXTRAS = {
         "reasons": [
           "同じカテゴリー"
         ]
-      },
-      {
-        "slug": "rescene-3-ff6ccf6554",
-        "title": "RESCENE 3周年記念プロジェクト クラウドファンディング開始！",
-        "date": "2026.12.19",
-        "label": "Crowdfunding",
-        "image": "assets/news/notion/notion-43b229d219da812d9d21e8ff6ccf6554-4750eedde109.jpg",
-        "text": "第1目標65,000円で東京・新大久保での広告掲出を目指します🌸 ご支援・拡散での応援をよろしくお願いいたします！",
-        "score": 5,
-        "reasons": [
-          "同じカテゴリー"
-        ]
       }
     ],
     "2026-mbc-b99583c7b9": [
+      {
+        "slug": "2026-mbc-e9cfac4beb",
+        "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニが「ベストカップル賞」を受賞しました！",
+        "score": 15,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      },
       {
         "slug": "2026-mama-awards-best-of-next-08243c1f63",
         "title": "2026 MAMA AWARDSにて｢BEST OF NEXT賞｣を受賞！",
@@ -66,15 +79,44 @@ window.RESCENE_NEWS_EXTRAS = {
           "同じカテゴリー",
           "共通キーワード"
         ]
+      }
+    ],
+    "2026-mbc-e9cfac4beb": [
+      {
+        "slug": "2026-mbc-b99583c7b9",
+        "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
+        "score": 15,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
       },
       {
-        "slug": "2026-mama-awards-caaa5f7b37",
-        "title": "2026 MAMA AWARDSに出演決定！",
-        "date": "2026.10.13",
-        "label": "An award ceremony",
-        "image": "assets/news/notion/notion-3f8229d219da80f1a216e8caaa5f7b37-97631d523ccd.jpg",
-        "text": "2026年11月20日,21日に開催される2026 MAMA AWARDSにRESCENEが出演決定しました！",
-        "score": 12,
+        "slug": "mbc-entertainment-awards-2026-minami-woni",
+        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
+        "date": "2026.12.08",
+        "label": "MBC ENTERTAINMENT AWARDS",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
+        "score": 15,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じメンバー"
+        ]
+      },
+      {
+        "slug": "2026-mama-awards-best-of-next-08243c1f63",
+        "title": "2026 MAMA AWARDSにて｢BEST OF NEXT賞｣を受賞！",
+        "date": "2026.11.20",
+        "label": "Award",
+        "image": "assets/news/notion/notion-41e229d219da80419eabfd08243c1f63-549bc08ccb81.jpg",
+        "text": "2026年11月20日に開催された2026 MAMA AWARDSで｢BEST OF NEXT賞｣を受賞しました！",
+        "score": 15,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード"
@@ -139,24 +181,24 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
-        "label": "New Record",
-        "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "slug": "2026-mbc-e9cfac4beb",
+        "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニが「ベストカップル賞」を受賞しました！",
         "score": 7,
         "reasons": [
           "同じカテゴリー"
         ]
       },
       {
-        "slug": "2-rescene-5531ce2708",
-        "title": "第2回 RESCENE好きな曲アンケートを実施！",
-        "date": "2026.12.19",
-        "label": "Survey",
-        "image": "assets/news/notion/notion-43a229d219da81aca136c65531ce2708-89da53b66c86.jpg",
-        "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 7,
         "reasons": [
           "同じカテゴリー"
@@ -207,6 +249,20 @@ window.RESCENE_NEWS_EXTRAS = {
     ],
     "mbc-entertainment-awards-2026-minami-woni": [
       {
+        "slug": "2026-mbc-e9cfac4beb",
+        "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニが「ベストカップル賞」を受賞しました！",
+        "score": 15,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じメンバー"
+        ]
+      },
+      {
         "slug": "notion-news-61587e9e36",
         "title": "ミナミが日本地上波ドラマで挿入歌に参加が決定！",
         "date": "2026.11.16",
@@ -226,19 +282,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "An award ceremony",
         "image": "assets/news/notion/notion-3e2229d219da803b9cb9f0a5ddba3cc6-8cc08e70975e.jpg",
         "text": "2026年11月14日,15日に開催されるMelon Music Awards 2026(MMA)にRESCENEが出演決定しました！",
-        "score": 10,
-        "reasons": [
-          "同じカテゴリー",
-          "共通キーワード"
-        ]
-      },
-      {
-        "slug": "2026-the-fact-music-awards-tma-2-48edbe72f9",
-        "title": "2026 THE FACT MUSIC AWARDS (TMA)にて2つの賞を受賞！",
-        "date": "2026.09.19",
-        "label": "Award",
-        "image": "assets/news/notion/notion-3e0229d219da809e90ccc748edbe72f9-e125d14d647c.jpg",
-        "text": "2026年9月19日に開催された2026 TMAにて2つの賞を受賞しました！",
         "score": 10,
         "reasons": [
           "同じカテゴリー",
@@ -466,12 +509,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "2026-kgma-4-76cbf9c655",
-        "title": "2026 KGMAにて4つの賞を受賞！",
-        "date": "2026.11.07",
+        "slug": "2026-mbc-e9cfac4beb",
+        "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
+        "date": "2026.12.29",
         "label": "Award",
-        "image": "assets/news/notion/notion-411229d219da80dcaa29ca76cbf9c655-3f905d88c095.jpg",
-        "text": "2026年11月7日に開催された2026KGMAで4つの賞を受賞しました！",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニが「ベストカップル賞」を受賞しました！",
         "score": 15,
         "reasons": [
           "同じカテゴリー",
@@ -479,12 +522,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "2026-mama-awards-caaa5f7b37",
-        "title": "2026 MAMA AWARDSに出演決定！",
-        "date": "2026.10.13",
-        "label": "An award ceremony",
-        "image": "assets/news/notion/notion-3f8229d219da80f1a216e8caaa5f7b37-97631d523ccd.jpg",
-        "text": "2026年11月20日,21日に開催される2026 MAMA AWARDSにRESCENEが出演決定しました！",
+        "slug": "2026-kgma-4-76cbf9c655",
+        "title": "2026 KGMAにて4つの賞を受賞！",
+        "date": "2026.11.07",
+        "label": "Award",
+        "image": "assets/news/notion/notion-411229d219da80dcaa29ca76cbf9c655-3f905d88c095.jpg",
+        "text": "2026年11月7日に開催された2026KGMAで4つの賞を受賞しました！",
         "score": 15,
         "reasons": [
           "同じカテゴリー",
@@ -2678,6 +2721,16 @@ window.RESCENE_NEWS_EXTRAS = {
       "xText": "【2026.12.29】 2026 MBC放送芸能大賞にて「女性新人賞」を受賞！\n\nhttps://rescene-fb.jp/articles/2026-mbc-b99583c7b9.html\n\n#RESCENE #리센느 #リセンヌ",
       "lineText": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！\n2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
       "charCount": 118
+    },
+    {
+      "slug": "2026-mbc-e9cfac4beb",
+      "date": "2026.12.29",
+      "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
+      "url": "https://rescene-fb.jp/articles/2026-mbc-e9cfac4beb.html",
+      "hashtags": "#RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.29】 2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！\n\nhttps://rescene-fb.jp/articles/2026-mbc-e9cfac4beb.html\n\n#RESCENE #리센느 #リセンヌ",
+      "lineText": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！\n2026年12月29日に開催された2026 MBC放送芸能大賞で、ウォニが「ベストカップル賞」を受賞しました！",
+      "charCount": 125
     },
     {
       "slug": "melon-2026-554a7e766f",

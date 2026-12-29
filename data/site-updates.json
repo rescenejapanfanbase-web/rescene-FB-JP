@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:46:30.224842+00:00",
+  "generatedAt": "2026-12-29T19:53:55.742857+00:00",
   "items": [
     {
       "date": "2026-12-29",
@@ -32,16 +32,16 @@
       "date": "2026-12-29",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b8d53be",
+      "commit": "f6b2684",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
-        "data/pluschat-schedule.json",
         "data/quality-report.json",
-        "data/rescene-schedule.ics",
-        "data/schedule-data.js",
-        "data/schedule.json"
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
+        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
+        "scripts/__pycache__/check-external-links.cpython-313.pyc"
       ]
     },
     {
@@ -62,20 +62,20 @@
     },
     {
       "date": "2026-12-29",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "5ba15af",
+      "files": [
+        "data/youtube-channels.json"
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "title": "Set MBC award record order to 17",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "1d650c5",
       "files": [
         "data/records-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Add Melon 2026 year-end RESCENE schedule entry (2026-12-31)",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "4af4253",
-      "files": [
-        "data/schedule-manual.json"
       ]
     },
     {
@@ -116,22 +116,6 @@
     },
     {
       "date": "2026-12-28",
-      "title": "chore: critical schedule sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "32b820e",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/quality-report.json",
-        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
-        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
-        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc"
-      ]
-    },
-    {
-      "date": "2026-12-28",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "a994cfb",
@@ -144,15 +128,6 @@
         "data/mv-data.js",
         "data/mv.json",
         "data/seo-status.json"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "7882750",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {
