@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:53:55.742857+00:00",
+  "generatedAt": "2026-12-29T21:10:07.534426+00:00",
   "items": [
     {
       "date": "2026-12-29",
@@ -98,36 +98,11 @@
     },
     {
       "date": "2026-12-29",
-      "title": "12/30 SBS芸能大賞: Mnet Plus公式掲載で祝賀公演20:50を確認し更新",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9da96d8",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
       "title": "12/29 MBC放送芸能大賞: ウォニのベストカップル賞候補を追記",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "b9320bb",
       "files": [
         "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "a994cfb",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/mv-data.js",
-        "data/mv.json",
-        "data/seo-status.json"
       ]
     },
     {
