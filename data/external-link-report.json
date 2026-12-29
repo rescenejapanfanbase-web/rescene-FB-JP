@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T00:11:07Z",
-  "startedAt": "2026-12-28T00:10:55Z",
-  "elapsedSeconds": 11.47,
+  "generatedAt": "2026-12-29T03:11:02Z",
+  "startedAt": "2026-12-29T03:10:51Z",
+  "elapsedSeconds": 11.12,
   "summary": {
-    "checked": 121,
-    "ok": 113,
+    "checked": 124,
+    "ok": 116,
     "warning": 8,
     "broken": 0,
-    "hosts": 32
+    "hosts": 34
   },
   "services": [
     {
@@ -22,8 +22,8 @@
     {
       "key": "other",
       "label": "birthdayadjp.shop",
-      "checked": 19,
-      "ok": 17,
+      "checked": 21,
+      "ok": 19,
       "warning": 2,
       "broken": 0
     },
@@ -78,8 +78,8 @@
     {
       "key": "mnetplus",
       "label": "Mnet Plus",
-      "checked": 9,
-      "ok": 9,
+      "checked": 10,
+      "ok": 10,
       "warning": 0,
       "broken": 0
     },
@@ -1109,6 +1109,24 @@
       ]
     },
     {
+      "url": "https://korepo.com/archives/1745973",
+      "normalizedUrl": "https://korepo.com/archives/1745973",
+      "finalUrl": "https://korepo.com/archives/1745973",
+      "service": "korepo.com",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2971,
+          "label": "Melon「2026年末総まとめ」RESCENE編 公開予定"
+        }
+      ]
+    },
+    {
       "url": "https://artist.mnetplus.world/main/stg/rescene-official",
       "normalizedUrl": "https://artist.mnetplus.world/main/stg/rescene-official",
       "finalUrl": "https://artist.mnetplus.world/main/stg/rescene-official",
@@ -1240,6 +1258,24 @@
       ]
     },
     {
+      "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b32211b7d80b527df5a9ab0",
+      "normalizedUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b32211b7d80b527df5a9ab0",
+      "finalUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12?eventId=6b32211b7d80b527df5a9ab0",
+      "service": "Mnet Plus",
+      "serviceKey": "mnetplus",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2952,
+          "label": "2026 SBS芸能大賞 祝賀公演（RESCENE）"
+        }
+      ]
+    },
+    {
       "url": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
       "normalizedUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
       "finalUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
@@ -1252,7 +1288,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2973,
+          "line": 3031,
           "label": "MBC「全知的おせっかい視点」"
         }
       ]
@@ -1270,7 +1306,7 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 3044,
+          "line": 3121,
           "label": "[PULSE] 発売記念ファンサイン会 - 디어마이뮤즈"
         }
       ]
@@ -1408,6 +1444,24 @@
       ]
     },
     {
+      "url": "https://news.yahoo.co.jp/articles/123e094443f78cd987687cf090e6ddcb4b29a6c4",
+      "normalizedUrl": "https://news.yahoo.co.jp/articles/123e094443f78cd987687cf090e6ddcb4b29a6c4",
+      "finalUrl": "https://news.yahoo.co.jp/articles/123e094443f78cd987687cf090e6ddcb4b29a6c4",
+      "service": "news.yahoo.co.jp",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 2895,
+          "label": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN DAY2"
+        }
+      ]
+    },
+    {
       "url": "https://sports.khan.co.kr/article/202612101142003",
       "normalizedUrl": "https://sports.khan.co.kr/article/202612101142003",
       "finalUrl": "https://sports.khan.co.kr/article/202612101142003",
@@ -1515,7 +1569,7 @@
     {
       "url": "https://weibo.com/rescene",
       "normalizedUrl": "https://weibo.com/rescene",
-      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1798416660884&sudaref=",
+      "finalUrl": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Frescene&domain=weibo.com&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0%20Safari%2F537.36%20RESCENE-Link-Checker%2F1.0&_rand=1798513856820&sudaref=",
       "service": "Weibo",
       "serviceKey": "weibo",
       "status": "ok",
@@ -1676,26 +1730,8 @@
       "sources": [
         {
           "file": "data/schedule.json",
-          "line": 2951,
+          "line": 3009,
           "label": "2026 MBC歌謡大祭典〈SHOUT OUT〉"
-        }
-      ]
-    },
-    {
-      "url": "https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952",
-      "normalizedUrl": "https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952",
-      "finalUrl": "https://www.starnewskorea.com/ja/star/2026/12/22/2026122207061993952",
-      "service": "www.starnewskorea.com",
-      "serviceKey": "other",
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "HTTP 200",
-      "method": "http-get",
-      "sources": [
-        {
-          "file": "data/schedule.json",
-          "line": 2857,
-          "label": "2026 SBS芸能大賞 特別ステージ（RESCENE）"
         }
       ]
     },
@@ -1714,6 +1750,24 @@
           "file": "data/schedule.json",
           "line": 2597,
           "label": "Mnet Plus「MY FIRST MAMA」RESCENE編 公開"
+        }
+      ]
+    },
+    {
+      "url": "https://www.unext.co.jp/ja/press-room/dawards2027-live-2026-12-25",
+      "normalizedUrl": "https://www.unext.co.jp/ja/press-room/dawards2027-live-2026-12-25",
+      "finalUrl": "https://www.unext.co.jp/ja/press-room/dawards2027-live-2026-12-25",
+      "service": "www.unext.co.jp",
+      "serviceKey": "other",
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "HTTP 200",
+      "method": "http-get",
+      "sources": [
+        {
+          "file": "data/schedule.json",
+          "line": 3102,
+          "label": "D AWARDS 2027（日本ではU-NEXT独占生配信）"
         }
       ]
     },
