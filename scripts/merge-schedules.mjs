@@ -170,7 +170,7 @@ export async function writeMergedSchedule(options = {}) {
       (candidate) => likelyDuplicate(candidate, event) || likelyDuplicate(event, candidate),
     );
     if (matched) {
-      manualDuplicates.push({ manualId: event.id, manualTitle: event.title, matchedId: matched.id, matchedTitle: matched.title, date: dateOnly(event) });
+      for (const field of ["description", "link", "linkLabel"]) {        if (!matched[field] && event[field]) matched[field] = event[field];      }      manualDuplicates.push({ manualId: event.id, manualTitle: event.title, matchedId: matched.id, matchedTitle: matched.title, date: dateOnly(event) });
     } else {
       acceptedManual.push(event);
     }
