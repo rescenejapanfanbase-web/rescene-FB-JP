@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-29T00:33:07.961894+00:00",
+  "generatedAt": "2026-12-29T09:26:02.012262+00:00",
   "items": [
     {
       "date": "2026-12-29",
@@ -17,6 +17,31 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "a2522d6",
       "files": [
         "scripts/merge-schedules.mjs"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "chore: update external link report",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "ac4fc95",
+      "files": [
+        "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "chore: critical schedule sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "b8d53be",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/pluschat-schedule.json",
+        "data/quality-report.json",
+        "data/rescene-schedule.ics",
+        "data/schedule-data.js",
+        "data/schedule.json"
       ]
     },
     {
@@ -42,6 +67,15 @@ window.RESCENE_SITE_UPDATES = {
       "title": "12/30 SBS芸能大賞: Mnet Plus公式掲載で祝賀公演20:50を確認し更新",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "9da96d8",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "12/29 MBC放送芸能大賞: ウォニのベストカップル賞候補を追記",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "b9320bb",
       "files": [
         "data/schedule-manual.json"
       ]
@@ -89,27 +123,9 @@ window.RESCENE_SITE_UPDATES = {
     },
     {
       "date": "2026-12-28",
-      "title": "Show D Awards U-NEXT supplement in schedule",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "36d3f5c",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-28",
       "title": "Fix D Awards supplement title and start time",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "8b5ab53",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Add D Awards and Music Bank broadcast descriptions",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "c4faf3a",
       "files": [
         "data/schedule-manual.json"
       ]
