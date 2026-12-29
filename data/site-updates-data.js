@@ -1,6 +1,24 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-29T00:03:15.483690+00:00",
+  "generatedAt": "2026-12-29T00:33:07.961894+00:00",
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "pluschat翻訳: 2026 SBS芸能大賞 祝賀公演のexact翻訳を追加",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "567e104",
+      "files": [
+        "scripts/pluschat-schedule-translations.json"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "merge-schedules: 手動補完の重複除外時に説明文・リンクを公式分へ引き継ぐ",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "a2522d6",
+      "files": [
+        "scripts/merge-schedules.mjs"
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "Add Melon 2026 year-end RESCENE schedule entry (2026-12-31)",
@@ -12,20 +30,20 @@ window.RESCENE_SITE_UPDATES = {
     },
     {
       "date": "2026-12-29",
-      "title": "12/30 SBS芸能大賞: Mnet Plus公式掲載で祝賀公演20:50を確認し更新",
+      "title": "12/30 SBS芸能大賞: 手動補完originalTitleを公式タイトルに合わせ重複判定対象化",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9da96d8",
+      "commit": "55ff399",
       "files": [
         "data/schedule-manual.json"
       ]
     },
     {
-      "date": "2026-12-28",
-      "title": "chore: update external link report",
+      "date": "2026-12-29",
+      "title": "12/30 SBS芸能大賞: Mnet Plus公式掲載で祝賀公演20:50を確認し更新",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "f57bcd6",
+      "commit": "9da96d8",
       "files": [
-        "data/external-link-report.json"
+        "data/schedule-manual.json"
       ]
     },
     {
