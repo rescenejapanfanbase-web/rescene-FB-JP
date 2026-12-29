@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:41:41.121667+00:00",
+  "generatedAt": "2026-12-29T12:46:30.224842+00:00",
   "items": [
     {
       "date": "2026-12-29",
@@ -58,6 +58,15 @@
         "data/quality-report.json",
         "data/seo-status.json",
         "data/site-updates-data.js"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Set MBC award record order to 17",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "1d650c5",
+      "files": [
+        "data/records-manual.json"
       ]
     },
     {

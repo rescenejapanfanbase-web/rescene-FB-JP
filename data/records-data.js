@@ -1,5 +1,5 @@
 window.RESCENE_RECORDS = {
-  "generatedAt": "2026-12-29T12:41:22.609Z",
+  "generatedAt": "2026-12-29T12:46:15.378Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -561,7 +561,7 @@ window.RESCENE_RECORDS = {
       "description": "2026年12月29日に開催された2026 MBC放送芸能大賞で、RESCENEが「全知的おせっかい視点」により女性新人賞（여자 신인상）を受賞。",
       "officialUrl": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027445",
       "image": "",
-      "order": 1
+      "order": 17
     },
     {
       "title": "AAA 2026 — AAA BEST ARTIST",
