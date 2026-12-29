@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T11:18:58+09:00",
+  "generatedAt": "2026-12-29T12:47:43+09:00",
   "workflow": "Sync Korean Charts",
   "ok": true,
   "partial": false,
@@ -22,9 +22,9 @@
       "chartName": "FLO Chart",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-29T11:18:58+09:00",
-      "lastSuccessAt": "2026-12-29T11:18:58+09:00",
-      "chartAt": "2026-12-29T11:00:00+09:00",
+      "lastAttemptAt": "2026-12-29T12:47:43+09:00",
+      "lastSuccessAt": "2026-12-29T12:47:43+09:00",
+      "chartAt": "2026-12-29T12:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 5,
       "error": "",
@@ -37,14 +37,14 @@
       "chartName": "Bugs Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-29T11:18:58+09:00",
-      "lastSuccessAt": "2026-12-29T11:18:58+09:00",
-      "chartAt": "2026-12-29T11:00:00+09:00",
+      "lastAttemptAt": "2026-12-29T12:47:43+09:00",
+      "lastSuccessAt": "2026-12-29T12:47:43+09:00",
+      "chartAt": "2026-12-29T12:00:00+09:00",
       "itemCount": 100,
-      "matchedCount": 7,
+      "matchedCount": 6,
       "error": "",
       "metadata": {
-        "nativeTime": "1798509600000"
+        "nativeTime": "1798513200000"
       }
     },
     "melon": {
@@ -52,15 +52,15 @@
       "chartName": "Melon TOP100",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-29T11:18:58+09:00",
-      "lastSuccessAt": "2026-12-29T11:18:58+09:00",
-      "chartAt": "2026-12-29T11:00:00+09:00",
+      "lastAttemptAt": "2026-12-29T12:47:43+09:00",
+      "lastSuccessAt": "2026-12-29T12:47:43+09:00",
+      "chartAt": "2026-12-29T12:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 10,
       "error": "",
       "metadata": {
         "nativeDay": "2026.12.29",
-        "nativeHour": "11:00"
+        "nativeHour": "12:00"
       }
     },
     "genie": {
@@ -68,14 +68,14 @@
       "chartName": "Genie Real-time",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-29T11:18:58+09:00",
-      "lastSuccessAt": "2026-12-29T11:18:58+09:00",
-      "chartAt": "2026-12-29T11:00:00+09:00",
+      "lastAttemptAt": "2026-12-29T12:47:43+09:00",
+      "lastSuccessAt": "2026-12-29T12:47:43+09:00",
+      "chartAt": "2026-12-29T12:00:00+09:00",
       "itemCount": 200,
       "matchedCount": 5,
       "error": "",
       "metadata": {
-        "nativeTime": "11:00"
+        "nativeTime": "12:00"
       }
     },
     "vibe": {
@@ -209,19 +209,19 @@
     }
   },
   "automation": {
-    "eventName": "schedule",
-    "scheduled": true,
-    "schedule": "7 * * * *",
+    "eventName": "workflow_dispatch",
+    "scheduled": false,
+    "schedule": "",
     "resolvedCharts": [
       "melon",
       "genie",
       "bugs",
       "flo"
     ],
-    "runId": "52431996217",
-    "runNumber": "1900",
+    "runId": "52443614038",
+    "runNumber": "1901",
     "runAttempt": "1",
-    "sha": "696e31b39d96003cb10a143798b8352aee899543",
-    "completedAt": "2026-12-29T11:19:01+09:00"
+    "sha": "b8d53bef15b37b9de3c2c9add765ffd824207c92",
+    "completedAt": "2026-12-29T12:47:46+09:00"
   }
 }
