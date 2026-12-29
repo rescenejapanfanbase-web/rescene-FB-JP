@@ -1,6 +1,15 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-29T21:10:07.534426+00:00",
+  "generatedAt": "2026-12-29T23:56:24.502422+00:00",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "Add Hanteo Music Awards 2026 schedule (2027-01-29)",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "f9b0ea0",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "pluschat翻訳: 2026 SBS芸能大賞 祝賀公演のexact翻訳を追加",
@@ -8,15 +17,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "567e104",
       "files": [
         "scripts/pluschat-schedule-translations.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "merge-schedules: 手動補完の重複除外時に説明文・リンクを公式分へ引き継ぐ",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "a2522d6",
-      "files": [
-        "scripts/merge-schedules.mjs"
       ]
     },
     {
@@ -32,23 +32,23 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-29",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "f6b2684",
+      "commit": "549e087",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
-        "data/quality-report.json",
         "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
         "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
         "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc"
+        "scripts/__pycache__/check-external-links.cpython-313.pyc",
+        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
       ]
     },
     {
       "date": "2026-12-29",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "ef5709c",
+      "commit": "82aa036",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -85,15 +85,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "65f5f03",
       "files": [
         "data/records-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "12/30 SBS芸能大賞: 手動補完originalTitleを公式タイトルに合わせ重複判定対象化",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "55ff399",
-      "files": [
-        "data/schedule-manual.json"
       ]
     },
     {
