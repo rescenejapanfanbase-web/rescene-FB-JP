@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-29T09:26:02.012262+00:00",
+  "generatedAt": "2026-12-29T12:19:04.945033+00:00",
   "items": [
     {
       "date": "2026-12-29",
@@ -119,15 +119,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "7882750",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Fix D Awards supplement title and start time",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "8b5ab53",
-      "files": [
-        "data/schedule-manual.json"
       ]
     },
     {
