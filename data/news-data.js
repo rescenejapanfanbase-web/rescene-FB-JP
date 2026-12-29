@@ -11,6 +11,22 @@ window.RESCENE_NEWS = [
     "sourceLabel": "RESCENE JAPAN FANBASEのXを見る"
   },
   {
+    "slug": "2026-mbc-b99583c7b9",
+    "date": "2026.12.29",
+    "category": "notice",
+    "categoryName": "授賞式",
+    "label": "Award",
+    "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
+    "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
+    "body": "2026年12月29日に開催された2026 MBC放送芸能大賞で、『全知的おせっかい視点』で「女性新人賞」を受賞しました！",
+    "image": "news/fanbase-site.jpg",
+    "sourceLink": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027445",
+    "sourceLabel": "記事を見る",
+    "translations": {},
+    "notionPageId": "445229d2-19da-81d5-89c4-fab99583c7b9",
+    "notionUrl": "https://app.notion.com/p/2026-MBC-445229d219da81d589c4fab99583c7b9"
+  },
+  {
     "slug": "melon-2026-554a7e766f",
     "date": "2026.12.24",
     "category": "notice",

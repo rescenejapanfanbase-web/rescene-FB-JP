@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-24T12:34:04.972Z",
-  "sourceNewsGeneratedAt": "2026-12-24T23:06:13.674Z",
+  "generatedAt": "2026-12-29T12:41:41.032Z",
+  "sourceNewsGeneratedAt": "2026-12-29T12:40:51.833Z",
   "related": {
     "fanbase-site": [
+      {
+        "slug": "2026-mbc-b99583c7b9",
+        "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
+        "score": 5,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
       {
         "slug": "melon-2026-554a7e766f",
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
@@ -26,17 +38,46 @@
         "reasons": [
           "同じカテゴリー"
         ]
+      }
+    ],
+    "2026-mbc-b99583c7b9": [
+      {
+        "slug": "2026-mama-awards-best-of-next-08243c1f63",
+        "title": "2026 MAMA AWARDSにて｢BEST OF NEXT賞｣を受賞！",
+        "date": "2026.11.20",
+        "label": "Award",
+        "image": "assets/news/notion/notion-41e229d219da80419eabfd08243c1f63-549bc08ccb81.jpg",
+        "text": "2026年11月20日に開催された2026 MAMA AWARDSで｢BEST OF NEXT賞｣を受賞しました！",
+        "score": 15,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
       },
       {
-        "slug": "2-rescene-5531ce2708",
-        "title": "第2回 RESCENE好きな曲アンケートを実施！",
-        "date": "2026.12.19",
-        "label": "Survey",
-        "image": "assets/news/notion/notion-43a229d219da81aca136c65531ce2708-89da53b66c86.jpg",
-        "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
-        "score": 5,
+        "slug": "2026-kgma-4-76cbf9c655",
+        "title": "2026 KGMAにて4つの賞を受賞！",
+        "date": "2026.11.07",
+        "label": "Award",
+        "image": "assets/news/notion/notion-411229d219da80dcaa29ca76cbf9c655-3f905d88c095.jpg",
+        "text": "2026年11月7日に開催された2026KGMAで4つの賞を受賞しました！",
+        "score": 12,
         "reasons": [
-          "同じカテゴリー"
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      },
+      {
+        "slug": "2026-mama-awards-caaa5f7b37",
+        "title": "2026 MAMA AWARDSに出演決定！",
+        "date": "2026.10.13",
+        "label": "An award ceremony",
+        "image": "assets/news/notion/notion-3f8229d219da80f1a216e8caaa5f7b37-97631d523ccd.jpg",
+        "text": "2026年11月20日,21日に開催される2026 MAMA AWARDSにRESCENEが出演決定しました！",
+        "score": 12,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
         ]
       }
     ],
@@ -86,6 +127,18 @@
     ],
     "rescene-3-ff6ccf6554": [
       {
+        "slug": "2026-mbc-b99583c7b9",
+        "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
+        "score": 7,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
+      {
         "slug": "melon-2026-554a7e766f",
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
         "date": "2026.12.24",
@@ -104,18 +157,6 @@
         "label": "Survey",
         "image": "assets/news/notion/notion-43a229d219da81aca136c65531ce2708-89da53b66c86.jpg",
         "text": "PULSEの新曲を含む全31曲から、好きな曲を3曲選んでください🙌",
-        "score": 7,
-        "reasons": [
-          "同じカテゴリー"
-        ]
-      },
-      {
-        "slug": "mbc-entertainment-awards-2026-minami-woni",
-        "title": "ミナミが「2026 MBC放送芸能大賞」のMCに決定、ウォニもプレゼンターで出演",
-        "date": "2026.12.08",
-        "label": "MBC ENTERTAINMENT AWARDS",
-        "image": "news/fanbase-site.jpg",
-        "text": "2026年12月29日（火）20時50分から放送される「2026 MBC放送芸能大賞」で、ミナミがチョン・ヒョンム、チャン・ドヨンとともにMCを務めます。12月8日には、ウォニがプレゼンターとして出演することもMBCから発表されました。",
         "score": 7,
         "reasons": [
           "同じカテゴリー"
@@ -412,6 +453,19 @@
     ],
     "2026-mama-awards-best-of-next-08243c1f63": [
       {
+        "slug": "2026-mbc-b99583c7b9",
+        "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
+        "date": "2026.12.29",
+        "label": "Award",
+        "image": "news/fanbase-site.jpg",
+        "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
+        "score": 15,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      },
+      {
         "slug": "2026-kgma-4-76cbf9c655",
         "title": "2026 KGMAにて4つの賞を受賞！",
         "date": "2026.11.07",
@@ -432,19 +486,6 @@
         "image": "assets/news/notion/notion-3f8229d219da80f1a216e8caaa5f7b37-97631d523ccd.jpg",
         "text": "2026年11月20日,21日に開催される2026 MAMA AWARDSにRESCENEが出演決定しました！",
         "score": 15,
-        "reasons": [
-          "同じカテゴリー",
-          "共通キーワード"
-        ]
-      },
-      {
-        "slug": "2026-the-fact-music-awards-tma-2-48edbe72f9",
-        "title": "2026 THE FACT MUSIC AWARDS (TMA)にて2つの賞を受賞！",
-        "date": "2026.09.19",
-        "label": "Award",
-        "image": "assets/news/notion/notion-3e0229d219da809e90ccc748edbe72f9-e125d14d647c.jpg",
-        "text": "2026年9月19日に開催された2026 TMAにて2つの賞を受賞しました！",
-        "score": 14,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード"
@@ -2627,6 +2668,16 @@
       "xText": "【NEWS】 RESCENE JAPAN FANBASE ウェブサイト\n\nhttps://rescene-fb.jp/articles/fanbase-site.html\n\n#RESCENE #리센느 #リセンヌ",
       "lineText": "RESCENE JAPAN FANBASE ウェブサイト\nRESCENE JAPAN FANBASEのウェブサイトが出来ました！",
       "charCount": 106
+    },
+    {
+      "slug": "2026-mbc-b99583c7b9",
+      "date": "2026.12.29",
+      "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
+      "url": "https://rescene-fb.jp/articles/2026-mbc-b99583c7b9.html",
+      "hashtags": "#RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.29】 2026 MBC放送芸能大賞にて「女性新人賞」を受賞！\n\nhttps://rescene-fb.jp/articles/2026-mbc-b99583c7b9.html\n\n#RESCENE #리센느 #リセンヌ",
+      "lineText": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！\n2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
+      "charCount": 118
     },
     {
       "slug": "melon-2026-554a7e766f",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:19:04.945033+00:00",
+  "generatedAt": "2026-12-29T12:41:41.121667+00:00",
   "items": [
     {
       "date": "2026-12-29",
@@ -46,11 +46,36 @@
     },
     {
       "date": "2026-12-29",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "ef5709c",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/quality-report.json",
+        "data/seo-status.json",
+        "data/site-updates-data.js"
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "title": "Add Melon 2026 year-end RESCENE schedule entry (2026-12-31)",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "4af4253",
       "files": [
         "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Add 2026 MBC Entertainment Awards female rookie award record",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "65f5f03",
+      "files": [
+        "data/records-manual.json"
       ]
     },
     {

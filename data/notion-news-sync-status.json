@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-24T23:06:13.674Z",
+  "generatedAt": "2026-12-29T12:40:51.833Z",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
-  "queriedPages": 42,
-  "notionNews": 42,
+  "queriedPages": 43,
+  "notionNews": 43,
   "notionImages": 41,
   "rows": [
+    {
+      "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
+      "pageId": "445229d2-19da-81d5-89c4-fab99583c7b9",
+      "lastEditedTime": "2026-12-29T12:35:00.000Z",
+      "imageStatus": "fallback",
+      "imageProperty": "",
+      "imageFilename": "",
+      "imagePath": "news/fanbase-site.jpg",
+      "imageBytes": 0,
+      "imageContentType": ""
+    },
     {
       "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
       "pageId": "440229d2-19da-8110-a732-ee554a7e766f",
