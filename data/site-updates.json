@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-28T23:46:32.194319+00:00",
+  "generatedAt": "2026-12-29T00:03:15.483690+00:00",
   "items": [
     {
       "date": "2026-12-29",
       "title": "Add Melon 2026 year-end RESCENE schedule entry (2026-12-31)",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "4af4253",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "12/30 SBS芸能大賞: Mnet Plus公式掲載で祝賀公演20:50を確認し更新",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "9da96d8",
       "files": [
         "data/schedule-manual.json"
       ]
@@ -39,7 +48,7 @@
       "date": "2026-12-28",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "f41f12e",
+      "commit": "a994cfb",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -48,7 +57,7 @@
         "data/mv-candidates.json",
         "data/mv-data.js",
         "data/mv.json",
-        "data/quality-report.json"
+        "data/seo-status.json"
       ]
     },
     {
