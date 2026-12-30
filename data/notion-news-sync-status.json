@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T19:53:14.895Z",
+  "generatedAt": "2026-12-30T11:45:18.217Z",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
   "queriedPages": 44,
   "notionNews": 44,
-  "notionImages": 41,
+  "notionImages": 42,
   "rows": [
     {
       "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
@@ -19,13 +19,13 @@
     {
       "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
       "pageId": "445229d2-19da-81d5-89c4-fab99583c7b9",
-      "lastEditedTime": "2026-12-29T14:50:00.000Z",
-      "imageStatus": "fallback",
-      "imageProperty": "",
-      "imageFilename": "",
-      "imagePath": "news/fanbase-site.jpg",
-      "imageBytes": 0,
-      "imageContentType": ""
+      "lastEditedTime": "2026-12-30T10:52:00.000Z",
+      "imageStatus": "notion-file",
+      "imageProperty": "画像",
+      "imageFilename": "mbc-2026-award-rescene.jpg",
+      "imagePath": "assets/news/notion/notion-445229d219da81d589c4fab99583c7b9-3071ff4a137a.jpg",
+      "imageBytes": 441080,
+      "imageContentType": "image/jpeg"
     },
     {
       "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",

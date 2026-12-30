@@ -19,7 +19,7 @@ window.RESCENE_NEWS = [
     "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
     "text": "2026年12月29日に開催された2026 MBC放送芸能大賞で「女性新人賞」を受賞しました！",
     "body": "2026年12月29日に開催された2026 MBC放送芸能大賞で、『全知的おせっかい視点』で「女性新人賞」を受賞しました！",
-    "image": "news/fanbase-site.jpg",
+    "image": "assets/news/notion/notion-445229d219da81d589c4fab99583c7b9-3071ff4a137a.jpg",
     "sourceLink": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027445",
     "sourceLabel": "記事を見る",
     "translations": {},

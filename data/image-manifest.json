@@ -1,7 +1,7 @@
 {
   "version": 1,
   "settingsVersion": 2,
-  "generatedAt": "2026-12-30T01:19:28Z",
+  "generatedAt": "2026-12-30T11:46:16Z",
   "baseDirectory": "assets/optimized",
   "images": {
     "assets/chants/notion/insideout.png": {
@@ -3228,6 +3228,33 @@
         }
       ],
       "default": "assets/optimized/4750eedde1099a6b/notion-43b229d219da812d9d21e8ff6ccf6554-4750eedd-w1206.webp"
+    },
+    "assets/news/notion/notion-445229d219da81d589c4fab99583c7b9-3071ff4a137a.jpg": {
+      "asset": "3071ff4a137aa9c0",
+      "originalBytes": 441080,
+      "width": 1206,
+      "height": 904,
+      "variants": [
+        {
+          "src": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 44012
+        },
+        {
+          "src": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 100190
+        },
+        {
+          "src": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w1206.webp",
+          "width": 1206,
+          "height": 904,
+          "bytes": 229696
+        }
+      ],
+      "default": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w1206.webp"
     },
     "assets/platform-icons/apple-music.png": {
       "asset": "dfbcce2c96eda8d7",
@@ -10434,6 +10461,36 @@
         512
       ],
       "default": "assets/optimized/2b9e76d19c189832/app-icon-maskable-512-w480.webp"
+    },
+    "3071ff4a137aa9c0": {
+      "hash": "3071ff4a137aa9c027f1958be51ad11ef6767b7672e362587ac1f7aad88948d4",
+      "width": 1206,
+      "height": 904,
+      "format": "jpg",
+      "alpha": false,
+      "quality": 84,
+      "variants": [
+        {
+          "src": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 44012
+        },
+        {
+          "src": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 100190
+        },
+        {
+          "src": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w1206.webp",
+          "width": 1206,
+          "height": 904,
+          "bytes": 229696
+        }
+      ],
+      "skippedWidths": [],
+      "default": "assets/optimized/3071ff4a137aa9c0/notion-445229d219da81d589c4fab99583c7b9-3071ff4a-w1206.webp"
     },
     "32b4eae72e1999f6": {
       "hash": "32b4eae72e1999f6bb822bdcb335adefa1f15e917eb8bfdbe6dd5a3dcc206b59",
