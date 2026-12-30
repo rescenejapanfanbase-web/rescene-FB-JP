@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:47:20.341Z",
+  "generatedAt": "2026-12-30T15:56:38.888Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -2933,7 +2933,7 @@
       "allDay": false,
       "category": "出演",
       "type": "event",
-      "description": "「2026 SBS芸能大賞」でRESCENEが祝賀公演を行います。Mnet Plus公式スケジュールに12月30日20:50「2026 SBS芸能大賞 祝賀公演」として掲載されており、RESCENEのステージ継続が確認できました。当初はイ・ジヘ親子と「Pretty Girl」を披露する予定でしたが、イ・ジヘは12月22日に親子での出演辞退を発表しています。SBSで生放送され、日本ではKNTVで20:30〜翌2:00に放送予定です。",
+      "description": "「2026 SBS芸能大賞」でRESCENEが祝賀公演を行います。Mnet Plus公式スケジュールに12月30日20:50「2026 SBS芸能大賞 祝賀公演」として掲載されており、RESCENEのステージ継続が確認できました。祝賀公演曲はKARAのカバー「Pretty girl」、ウォニはプレゼンターも務めた。当初はイ・ジヘ親子と「Pretty Girl」を披露する予定でしたが、イ・ジヘは12月22日に親子での出演辞退を発表しています。SBSで生放送され、日本ではKNTVで20:30〜翌2:00に放送予定です。",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
       "linkLabel": "Plus Chat公式スケジュールで確認",
       "image": "",
@@ -3095,7 +3095,7 @@
       "allDay": false,
       "category": "出演",
       "date": "2027-01-29",
-      "description": "第34回Hanteo Music Awards 2026（HMA 2026）の1次ラインアップにRESCENEが発表されました。2027年1月29日に京畿道高陽市KINTEX第1展示場1ホールで開催され、グローバルKカルチャーコンベンション「H-CON 2027」初日のメインイベントです。Mnet生放送およびMnet Plusで全世界に生中継予定。RESCENEは本賞「HANTEO TOP 10」候補40組にも入っています。開始時刻は未発表です。",
+      "description": "第34回Hanteo Music Awards 2026（HMA 2026）の1次ラインアップにRESCENEが発表されました。RESCENEは本賞HANTEO TOP 10候補40組の一つ。投票1次は2026年12月30日23:59締切（反映40%）、2次は2026年12月31日11:00〜2027年1月14日23:59（反映60%）。投票先はWhosfan・Mnet Plus・coogoong。結果発表は2027年1月25日12:00。2027年1月29日に京畿道高陽市KINTEX第1展示場1ホールで開催され、グローバルKカルチャーコンベンション「H-CON 2027」初日のメインイベントです。Mnet生放送およびMnet Plusで全世界に生中継予定。RESCENEは本賞「HANTEO TOP 10」候補40組にも入っています。開始時刻は未発表です。",
       "end": "",
       "id": "manual-2027-01-29-hanteo-music-awards-2026",
       "image": "",
