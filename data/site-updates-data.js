@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-30T02:37:12.588484+00:00",
+  "generatedAt": "2026-12-30T09:15:01.104681+00:00",
   "items": [
     {
       "date": "2026-12-30",
@@ -24,6 +24,22 @@ window.RESCENE_SITE_UPDATES = {
         "data/schedule.json",
         "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
         "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "b697c42",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/quality-report.json",
+        "data/seo-status.json",
+        "data/site-updates-data.js"
       ]
     },
     {
@@ -92,15 +108,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "65f5f03",
       "files": [
         "data/records-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "12/29 MBC放送芸能大賞: ウォニのベストカップル賞候補を追記",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b9320bb",
-      "files": [
-        "data/schedule-manual.json"
       ]
     },
     {
