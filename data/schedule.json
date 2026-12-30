@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:40:45.423Z",
+  "generatedAt": "2026-12-30T01:47:20.341Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@
     "plusChatAvailable": 137,
     "plusChatAdded": 116,
     "plusChatDuplicates": 21,
-    "manual": 18,
-    "manualAdded": 15,
+    "manual": 19,
+    "manualAdded": 16,
     "manualDuplicates": 3
   },
   "plusChatGeneratedAt": "2026-12-29T03:30:54Z",
@@ -3088,6 +3088,25 @@
       "start": "2027-01-16T17:30:00+09:00",
       "time": "17:30",
       "title": "D AWARDS 2027（日本ではU-NEXT独占生配信）",
+      "translationStatus": "original",
+      "type": "event"
+    },
+    {
+      "allDay": false,
+      "category": "出演",
+      "date": "2027-01-29",
+      "description": "第34回Hanteo Music Awards 2026（HMA 2026）の1次ラインアップにRESCENEが発表されました。2027年1月29日に京畿道高陽市KINTEX第1展示場1ホールで開催され、グローバルKカルチャーコンベンション「H-CON 2027」初日のメインイベントです。Mnet生放送およびMnet Plusで全世界に生中継予定。RESCENEは本賞「HANTEO TOP 10」候補40組にも入っています。開始時刻は未発表です。",
+      "end": "",
+      "id": "manual-2027-01-29-hanteo-music-awards-2026",
+      "image": "",
+      "link": "https://www.hanteonews.com/en/article/94415",
+      "linkLabel": "記事を見る",
+      "notionUrl": "",
+      "originalTitle": "第34回Hanteo Music Awards 2026（HMA 2026）",
+      "source": "manual",
+      "start": "2027-01-29",
+      "time": "",
+      "title": "第34回Hanteo Music Awards 2026（HMA 2026）",
       "translationStatus": "original",
       "type": "event"
     },
