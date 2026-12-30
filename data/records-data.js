@@ -1,5 +1,5 @@
 window.RESCENE_RECORDS = {
-  "generatedAt": "2026-12-29T12:46:15.378Z",
+  "generatedAt": "2026-12-30T15:46:23.445Z",
   "source": "notion+manual-fallback",
   "dataSourceId": "12dd657f-8ca2-44b0-a10f-ee099ca9a799",
   "notionDatabaseUrl": "https://app.notion.com/p/3119e49d127048ceb8388f3434fd13d7",
@@ -562,6 +562,19 @@ window.RESCENE_RECORDS = {
       "officialUrl": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027445",
       "image": "",
       "order": 17
+    },
+    {
+      "title": "2026 MBC放送芸能大賞 — ベストカップル賞",
+      "date": "2026-12-29",
+      "year": 2026,
+      "ceremony": "2026 MBC放送芸能大賞",
+      "category": "ベストカップル賞",
+      "recipient": "ウォニ（イ・ソンミン、ユ・ヨンウと共に）",
+      "status": "won",
+      "description": "ウォニが「全知的おせっかい視点」でイ・ソンミン、ユ・ヨンウと共にベストカップル賞を受賞。",
+      "officialUrl": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027496",
+      "image": "",
+      "order": 18
     },
     {
       "title": "AAA 2026 — AAA BEST ARTIST",

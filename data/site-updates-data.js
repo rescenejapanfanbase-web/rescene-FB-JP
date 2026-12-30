@@ -1,6 +1,24 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-30T09:15:01.104681+00:00",
+  "generatedAt": "2026-12-30T15:46:39.424799+00:00",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "Add SBS Pretty girl/Wonhee presenter and Hanteo voting details",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "f948cf1",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Add Best Couple award record (MBC 2026, Wonhee)",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "ba1f3a0",
+      "files": [
+        "data/records-manual.json"
+      ]
+    },
     {
       "date": "2026-12-30",
       "title": "chore: update external link report",
@@ -30,16 +48,25 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-30",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b697c42",
+      "commit": "711ec64",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/quality-report.json",
-        "data/seo-status.json",
-        "data/site-updates-data.js"
+        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
+        "articles/2026-mbc-b99583c7b9.html",
+        "articles/2026-mbc-e9cfac4beb.html",
+        "articles/fanbase-site.html",
+        "articles/rescene-3-ff6ccf6554.html",
+        "assets/news/notion/notion-445229d219da81d589c4fab99583c7b9-3071ff4a137a.jpg",
+        "assets/ogp/news/2026-mbc-b99583c7b9.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "3d76524",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
