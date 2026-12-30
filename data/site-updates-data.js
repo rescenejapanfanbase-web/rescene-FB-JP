@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-30T15:46:39.424799+00:00",
+  "generatedAt": "2026-12-30T19:27:12.105671+00:00",
   "items": [
     {
       "date": "2026-12-31",
@@ -32,16 +32,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-30",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9c7dbf3",
+      "commit": "2bd40f5",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
-        "data/rescene-schedule.ics",
-        "data/schedule-data.js",
-        "data/schedule.json",
+        "data/quality-report.json",
         "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
-        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc"
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
+        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
+        "scripts/__pycache__/check-external-links.cpython-313.pyc"
       ]
     },
     {
@@ -64,7 +64,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-30",
       "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "3d76524",
+      "commit": "5d2c3b7",
       "files": [
         "data/youtube-channels.json"
       ]
@@ -108,33 +108,6 @@ window.RESCENE_SITE_UPDATES = {
         "data/quality-report.json",
         "data/seo-status.json",
         "data/site-updates-data.js"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "5ba15af",
-      "files": [
-        "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Set MBC award record order to 17",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "1d650c5",
-      "files": [
-        "data/records-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Add 2026 MBC Entertainment Awards female rookie award record",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "65f5f03",
-      "files": [
-        "data/records-manual.json"
       ]
     },
     {
