@@ -1,83 +1,83 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T02:37:10.525Z",
+  "generatedAt": "2026-12-30T07:51:02.296Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 371,
-      "totalSelections": 1042,
+      "responseCount": 373,
+      "totalSelections": 1048,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2026-12-29T04:36:00.000Z",
+      "lastResponseAt": "2026-12-30T06:19:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
-          "votes": 143,
-          "respondentRate": 38.5,
-          "selectionShare": 13.7
+          "votes": 145,
+          "respondentRate": 38.9,
+          "selectionShare": 13.8
         },
         {
           "name": "WITH",
           "votes": 128,
-          "respondentRate": 34.5,
-          "selectionShare": 12.3
+          "respondentRate": 34.3,
+          "selectionShare": 12.2
         },
         {
           "name": "LOVE ATTACK",
           "votes": 100,
-          "respondentRate": 27,
-          "selectionShare": 9.6
+          "respondentRate": 26.8,
+          "selectionShare": 9.5
         },
         {
           "name": "Pinball",
           "votes": 81,
-          "respondentRate": 21.8,
-          "selectionShare": 7.8
+          "respondentRate": 21.7,
+          "selectionShare": 7.7
         },
         {
           "name": "Runaway",
           "votes": 79,
-          "respondentRate": 21.3,
-          "selectionShare": 7.6
+          "respondentRate": 21.2,
+          "selectionShare": 7.5
         }
       ],
       "fullRanking": [
         {
           "rank": 1,
           "name": "Deja Vu",
-          "votes": 143,
-          "respondentRate": 38.5,
-          "selectionShare": 13.7
+          "votes": 145,
+          "respondentRate": 38.9,
+          "selectionShare": 13.8
         },
         {
           "rank": 2,
           "name": "WITH",
           "votes": 128,
-          "respondentRate": 34.5,
-          "selectionShare": 12.3
+          "respondentRate": 34.3,
+          "selectionShare": 12.2
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
           "votes": 100,
-          "respondentRate": 27,
-          "selectionShare": 9.6
+          "respondentRate": 26.8,
+          "selectionShare": 9.5
         },
         {
           "rank": 4,
           "name": "Pinball",
           "votes": 81,
-          "respondentRate": 21.8,
-          "selectionShare": 7.8
+          "respondentRate": 21.7,
+          "selectionShare": 7.7
         },
         {
           "rank": 5,
           "name": "Runaway",
           "votes": 79,
-          "respondentRate": 21.3,
-          "selectionShare": 7.6
+          "respondentRate": 21.2,
+          "selectionShare": 7.5
         },
         {
           "rank": 6,
@@ -141,11 +141,11 @@
         },
         {
           "rank": 21,
-          "name": "MEME"
+          "name": "DRAGON"
         },
         {
           "rank": 22,
-          "name": "DRAGON"
+          "name": "MEME"
         },
         {
           "rank": 23,
@@ -187,6 +187,11 @@
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "Deja Vuが最高",
+          "author": "匿名REMINE",
+          "date": "2026-12-30"
+        },
         {
           "text": "Counting star--メンバーそれぞれの歌声の魅力をすごく感じた一曲です！ LOVE ATTACK--受験勉強期間の自分を支えてくれて、自分に自信と力をくれた一曲です！Deja Vu--リセンヌの世界観を存分に味わいなら絶対これです！",
           "author": "匿名REMINE",
