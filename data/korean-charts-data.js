@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T18:36:42+09:00",
+  "generatedAt": "2026-12-30T18:50:54+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -4442,11 +4442,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-07-27T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 23
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--youtube-kr.json"
     },
@@ -4477,11 +4477,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-10-05T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 13
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--youtube-kr.json"
     },
@@ -4501,7 +4501,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 53,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--youtube-kr.json"
     },
@@ -4525,11 +4525,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-11-30T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 5
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--youtube-kr.json"
     },
@@ -4553,11 +4553,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-10-26T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 10
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--youtube-kr.json"
     },
@@ -4577,7 +4577,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 31,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--youtube-kr.json"
     },
@@ -4608,11 +4608,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-09-28T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 14
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--youtube-kr.json"
     },
@@ -4636,11 +4636,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-11-09T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 8
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--youtube-kr.json"
     },
@@ -4671,11 +4671,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-31T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 18
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--youtube-kr.json"
     },
@@ -4699,11 +4699,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-10-19T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 11
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--youtube-kr.json"
     },
@@ -4723,7 +4723,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 26,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--youtube-kr.json"
     },
@@ -4743,7 +4743,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 8,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--youtube-kr.json"
     },
@@ -4767,11 +4767,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-12-21T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 2
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/finest-thing--youtube-kr.json"
     },
@@ -4791,7 +4791,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 7,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/inside-out--youtube-kr.json"
     },
@@ -4815,11 +4815,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-12-21T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 2
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/meme--youtube-kr.json"
     },
@@ -4843,11 +4843,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-12-21T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-28T00:00:00+09:00",
-          "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+          "lastCheckedAt": "2026-12-30T18:50:54+09:00",
           "observations": 2
         }
       ],
-      "lastCheckedAt": "2026-12-29T18:58:45+09:00",
+      "lastCheckedAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/dragon--youtube-kr.json"
     },
@@ -5407,9 +5407,9 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "YouTube Music Korea Top Songs",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-29T18:58:45+09:00",
+      "lastAttemptAt": "2026-12-30T18:50:54+09:00",
       "error": "",
-      "lastSuccessAt": "2026-12-29T18:58:45+09:00",
+      "lastSuccessAt": "2026-12-30T18:50:54+09:00",
       "chartAt": "2026-12-28T00:00:00+09:00",
       "itemCount": 99,
       "matchedCount": 5,
