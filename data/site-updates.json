@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:56:24.502422+00:00",
+  "generatedAt": "2026-12-30T01:19:11.292184+00:00",
   "items": [
     {
       "date": "2026-12-30",
@@ -8,15 +8,6 @@
       "commit": "f9b0ea0",
       "files": [
         "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "pluschat翻訳: 2026 SBS芸能大賞 祝賀公演のexact翻訳を追加",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "567e104",
-      "files": [
-        "scripts/pluschat-schedule-translations.json"
       ]
     },
     {
