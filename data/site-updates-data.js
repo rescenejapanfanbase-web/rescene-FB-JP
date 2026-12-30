@@ -1,6 +1,31 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-30T01:19:11.292184+00:00",
+  "generatedAt": "2026-12-30T02:37:12.588484+00:00",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "chore: update external link report",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "89bff33",
+      "files": [
+        "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "chore: critical schedule sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "9c7dbf3",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/rescene-schedule.ics",
+        "data/schedule-data.js",
+        "data/schedule.json",
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc"
+      ]
+    },
     {
       "date": "2026-12-30",
       "title": "Add Hanteo Music Awards 2026 schedule (2027-01-29)",
@@ -8,15 +33,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "f9b0ea0",
       "files": [
         "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "ac4fc95",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
