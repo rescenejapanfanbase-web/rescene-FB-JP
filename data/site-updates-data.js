@@ -1,6 +1,31 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-31T01:01:03.436819+00:00",
+  "generatedAt": "2026-12-31T02:26:55.192697+00:00",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "chore: update external link report",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "990de54",
+      "files": [
+        "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "chore: critical schedule sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "55f3fc0",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
+        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
+        "scripts/__pycache__/check-external-links.cpython-313.pyc",
+        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "Add SBS Pretty girl/Wonhee presenter and Hanteo voting details",
@@ -67,15 +92,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "5d2c3b7",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Add Hanteo Music Awards 2026 schedule (2027-01-29)",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "f9b0ea0",
-      "files": [
-        "data/schedule-manual.json"
       ]
     },
     {
