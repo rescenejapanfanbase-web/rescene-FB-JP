@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:56:38.888Z",
+  "generatedAt": "2026-12-31T06:18:47.517Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -8,10 +8,10 @@
     "plusChatAdded": 116,
     "plusChatDuplicates": 21,
     "manual": 19,
-    "manualAdded": 16,
-    "manualDuplicates": 3
+    "manualAdded": 15,
+    "manualDuplicates": 4
   },
-  "plusChatGeneratedAt": "2026-12-29T03:30:54Z",
+  "plusChatGeneratedAt": "2026-12-31T06:18:47Z",
   "events": [
     {
       "id": "39d229d2-19da-800f-bf39-f901096b6fc6",
@@ -2962,40 +2962,22 @@
     },
     {
       "id": "pluschat-2026-12-31-2050-2354aecf75c0d74330d22f7e",
-      "title": "2026 MBC 가요대제전",
+      "title": "2026 MBC歌謡大祭典〈SHOUT OUT〉",
       "originalTitle": "2026 MBC 가요대제전",
-      "translationStatus": "original",
+      "translationStatus": "exact",
       "date": "2026-12-31",
       "start": "2026-12-31T20:50:00+09:00",
       "end": "",
       "allDay": false,
-      "category": "イベント",
+      "category": "出演",
       "type": "event",
-      "description": "",
+      "description": "年末恒例の「2026 MBC歌謡大祭典」にRESCENEが出演します。12月14日に出演者37組が発表されました。12月22日にコラボステージ第1弾が発表され、ミナミはMEOVVのアンナ、iznaのパン・ジミン、ALLDAY PROJECTのヨンソと、メイとゼナはMEOVVのエラ、TUIDEのエレナ・ジアと共演します。MBCで生放送され、ロッテワールドタワーの年越しカウントダウンも中継されます。日本ではU-NEXTで独占生配信されます（月額会員は追加料金なし、見逃し配信あり、字幕・吹替なし）。",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
       "linkLabel": "Plus Chat公式スケジュールで確認",
       "image": "",
       "notionUrl": "",
       "source": "pluschat",
       "sourceMonth": "2026-12"
-    },
-    {
-      "allDay": false,
-      "category": "出演",
-      "date": "2026-12-31",
-      "description": "年末恒例の「2026 MBC歌謡大祭典」にRESCENEが出演します。12月14日に出演者37組が発表されました。12月22日にコラボステージ第1弾が発表され、ミナミはMEOVVのアンナ、iznaのパン・ジミン、ALLDAY PROJECTのヨンソと、メイとゼナはMEOVVのエラ、TUIDEのエレナ・ジアと共演します。MBCで生放送され、ロッテワールドタワーの年越しカウントダウンも中継されます。日本ではU-NEXTで独占生配信されます（月額会員は追加料金なし、見逃し配信あり、字幕・吹替なし）。",
-      "end": "",
-      "id": "manual-2026-12-31-mbc-gayo-daejejeon",
-      "image": "",
-      "link": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
-      "linkLabel": "記事を見る",
-      "notionUrl": "",
-      "originalTitle": "2026 MBC歌謡大祭典〈SHOUT OUT〉",
-      "source": "manual",
-      "start": "2026-12-31T20:50:00+09:00",
-      "title": "2026 MBC歌謡大祭典〈SHOUT OUT〉",
-      "translationStatus": "original",
-      "type": "event"
     },
     {
       "id": "pluschat-2027-01-02-2310-29c96edf61a1c3d1ddc633d5",
@@ -3095,7 +3077,7 @@
       "allDay": false,
       "category": "出演",
       "date": "2027-01-29",
-      "description": "第34回Hanteo Music Awards 2026（HMA 2026）の1次ラインアップにRESCENEが発表されました。RESCENEは本賞HANTEO TOP 10候補40組の一つ。投票1次は2026年12月30日23:59締切（反映40%）、2次は2026年12月31日11:00〜2027年1月14日23:59（反映60%）。投票先はWhosfan・Mnet Plus・coogoong。結果発表は2027年1月25日12:00。2027年1月29日に京畿道高陽市KINTEX第1展示場1ホールで開催され、グローバルKカルチャーコンベンション「H-CON 2027」初日のメインイベントです。Mnet生放送およびMnet Plusで全世界に生中継予定。RESCENEは本賞「HANTEO TOP 10」候補40組にも入っています。開始時刻は未発表です。",
+      "description": "第34回Hanteo Music Awards 2026（HMA 2026）の1次ラインアップにRESCENEが発表されました。RESCENEは本賞HANTEO TOP 10候補40組の一つ。投票1次は2026年12月30日23:59締切（反映40%）、2次は2026年12月31日11:00〜2027年1月14日23:59（反映60%）。投票先はWhosfan・Mnet Plus・coogoong。結果発表は2027年1月25日12:00。2027年1月29日に京畿道高陽市KINTEX第1展示場1ホールで開催され、グローバルKカルチャーコンベンション「H-CON 2027」初日のメインイベントです。Mnet生放送およびMnet Plusで全世界に生中継予定。RESCENEは本賞「HANTEO TOP 10」候補40組にも入っています。開始時刻は未発表です。\n\n【Forbes Korea Best K-POP Artist】※HANTEO TOP 10とは別部門です。\n最終受賞者＝グローバルファン投票60%＋Forbes Koreaスコア40%（音盤20%・ストリーミング10%・SNS/記事言及10%）。ファン投票は1次40%・2次60%反映、2次は2026-12-31 11:00〜2027-01-14 23:59。投票先はWhosfanとMnet Plusのみ（coogoong対象外）、2プラットフォームを1:1で合算、投票回数制限なし。2026-12-30 14:30時点でBTS 34.19%に次ぎRESCENE 9.32%で2位、3位MONSTA X 9.12%。結果発表2027-01-25 12:00、授賞は2027-01-29 KINTEX。\n出典：https://www.forbeskorea.co.kr/news/articleView.html?idxno=403184",
       "end": "",
       "id": "manual-2027-01-29-hanteo-music-awards-2026",
       "image": "",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:30:54Z",
+  "generatedAt": "2026-12-31T06:18:47Z",
   "source": "pluschat",
   "sourceBaseUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/",
   "translationDictionary": "scripts/pluschat-schedule-translations.json",
@@ -103,7 +103,7 @@
     },
     "2026-12": {
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
-      "fetchedAt": "2026-12-29T03:30:40Z",
+      "fetchedAt": "2026-12-31T06:18:34Z",
       "eventCount": 19,
       "status": "ok",
       "warnings": [
@@ -120,8 +120,7 @@
         "翻訳辞書への追加候補: 2026 MBC 방송연예대상 MC&시상자 -> 2026 MBC 放送연예대상 MC&시상자",
         "翻訳辞書への追加候補: 2026 MBC 가요대제전 미나미 스페셜 무대 사전 녹화 -> 2026 MBC 가요대제전 미나미 스페셜 무대 事前収録",
         "翻訳辞書への追加候補: 2026 MBC 가요대제전 메이&제나 스페셜 무대 사전 녹화 -> 2026 MBC 가요대제전 메이&제나 스페셜 무대 事前収録",
-        "翻訳辞書への追加候補: KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN> -> KBS2 「2026 MUSIC BANK 글로벌 페스티벌 in JAPAN」 出演",
-        "翻訳辞書への追加候補: 2026 MBC 가요대제전 -> 2026 MBC 가요대제전"
+        "翻訳辞書への追加候補: KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN> -> KBS2 「2026 MUSIC BANK 글로벌 페스티벌 in JAPAN」 出演"
       ]
     },
     "2027-01": {
@@ -2647,14 +2646,14 @@
     },
     {
       "id": "pluschat-2026-12-31-2050-2354aecf75c0d74330d22f7e",
-      "title": "2026 MBC 가요대제전",
+      "title": "2026 MBC歌謡大祭典〈SHOUT OUT〉",
       "originalTitle": "2026 MBC 가요대제전",
-      "translationStatus": "original",
+      "translationStatus": "exact",
       "date": "2026-12-31",
       "start": "2026-12-31T20:50:00+09:00",
       "end": "",
       "allDay": false,
-      "category": "イベント",
+      "category": "出演",
       "type": "event",
       "description": "",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/12",
