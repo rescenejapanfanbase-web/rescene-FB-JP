@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T06:18:47Z",
+  "generatedAt": "2026-12-31T16:28:04Z",
   "source": "pluschat",
   "sourceBaseUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/",
   "translationDictionary": "scripts/pluschat-schedule-translations.json",
   "targetMonths": [
-    "2026-12",
-    "2027-01"
+    "2027-01",
+    "2027-02"
   ],
   "eventCount": 137,
-  "refreshedEventCount": 23,
+  "refreshedEventCount": 4,
   "failures": [],
   "months": {
     "2026-07": {
@@ -125,14 +125,19 @@
     },
     "2027-01": {
       "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
-      "fetchedAt": "2026-12-27T09:35:05Z",
+      "fetchedAt": "2026-12-31T16:27:51Z",
       "eventCount": 4,
       "status": "ok",
       "warnings": [
-        "翻訳辞書への追加候補: 제41회 골든디스크 어워즈 -> 제41회 골든디스크 어워즈",
-        "翻訳辞書への追加候補: 제3회 디 어워즈 (D AWARDS 2027) -> 제3회 디 어워즈 (D AWARDS 2027",
         "翻訳辞書への追加候補: [PULSE] 대면/영상통화 팬사인회 by MUSIC&DRAMA -> 「PULSE」 대면／ビデオ通話サイン会 by MUSIC&DRAMA"
       ]
+    },
+    "2027-02": {
+      "sourceUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/02",
+      "fetchedAt": "2026-12-31T16:28:04Z",
+      "eventCount": 0,
+      "status": "ok",
+      "warnings": []
     }
   },
   "events": [
@@ -2684,14 +2689,14 @@
     },
     {
       "id": "pluschat-2027-01-10-2000-938dc90b0d3a927850190709",
-      "title": "제41회 골든디스크 어워즈",
+      "title": "第41回ゴールデンディスクアワード DAY2",
       "originalTitle": "제41회 골든디스크 어워즈",
-      "translationStatus": "original",
+      "translationStatus": "exact",
       "date": "2027-01-10",
       "start": "2027-01-10T20:00:00+09:00",
       "end": "",
       "allDay": false,
-      "category": "イベント",
+      "category": "出演",
       "type": "event",
       "description": "",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
@@ -2703,14 +2708,14 @@
     },
     {
       "id": "pluschat-2027-01-16-all-day-708025d945bf810ef0d27ccb",
-      "title": "제3회 디 어워즈 (D AWARDS 2027",
+      "title": "D AWARDS 2027（日本ではU-NEXT独占生配信）",
       "originalTitle": "제3회 디 어워즈 (D AWARDS 2027)",
-      "translationStatus": "partial",
+      "translationStatus": "exact",
       "date": "2027-01-16",
       "start": "2027-01-16",
       "end": "",
       "allDay": true,
-      "category": "イベント",
+      "category": "出演",
       "type": "event",
       "description": "",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
