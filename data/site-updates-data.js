@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-31T02:26:55.192697+00:00",
+  "generatedAt": "2026-12-31T09:18:54.767871+00:00",
   "items": [
     {
       "date": "2026-12-31",
@@ -28,6 +28,40 @@ window.RESCENE_SITE_UPDATES = {
     },
     {
       "date": "2026-12-31",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "bba8532",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/seo-status.json",
+        "data/site-updates-data.js",
+        "data/site-updates.json"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Merge MBC Gayo Daejejeon duplicate and add Forbes Korea Hanteo details",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "05867b4",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Add exact MBC Gayo Daejejeon PlusChat translation",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "16ce5b1",
+      "files": [
+        "scripts/pluschat-schedule-translations.json"
+      ]
+    },
+    {
+      "date": "2026-12-31",
       "title": "Add SBS Pretty girl/Wonhee presenter and Hanteo voting details",
       "description": "GitHubでサイト内容を更新しました。",
       "commit": "f948cf1",
@@ -42,15 +76,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "ba1f3a0",
       "files": [
         "data/records-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "89bff33",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
