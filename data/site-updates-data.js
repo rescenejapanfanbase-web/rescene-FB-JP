@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-30T19:27:12.105671+00:00",
+  "generatedAt": "2026-12-31T01:01:03.436819+00:00",
   "items": [
     {
       "date": "2026-12-31",
@@ -48,16 +48,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-30",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "711ec64",
+      "commit": "b284dd0",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
-        "articles/2026-mama-awards-best-of-next-08243c1f63.html",
-        "articles/2026-mbc-b99583c7b9.html",
-        "articles/2026-mbc-e9cfac4beb.html",
-        "articles/fanbase-site.html",
-        "articles/rescene-3-ff6ccf6554.html",
-        "assets/news/notion/notion-445229d219da81d589c4fab99583c7b9-3071ff4a137a.jpg",
-        "assets/ogp/news/2026-mbc-b99583c7b9.jpg"
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/seo-status.json",
+        "data/survey-results-data.js",
+        "data/survey-results.json"
       ]
     },
     {
@@ -76,38 +76,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "f9b0ea0",
       "files": [
         "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "chore: critical schedule sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "549e087",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
-        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
-        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc",
-        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "82aa036",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/quality-report.json",
-        "data/seo-status.json",
-        "data/site-updates-data.js"
       ]
     },
     {
