@@ -1,8 +1,20 @@
 window.RESCENE_NEWS_EXTRAS = {
-  "generatedAt": "2026-12-30T11:46:04.695Z",
-  "sourceNewsGeneratedAt": "2026-12-30T11:45:18.217Z",
+  "generatedAt": "2026-12-31T19:47:41.875Z",
+  "sourceNewsGeneratedAt": "2026-12-31T19:46:54.304Z",
   "related": {
     "fanbase-site": [
+      {
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
+        "score": 5,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
       {
         "slug": "2026-mbc-b99583c7b9",
         "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
@@ -26,6 +38,22 @@ window.RESCENE_NEWS_EXTRAS = {
         "reasons": [
           "同じカテゴリー"
         ]
+      }
+    ],
+    "melon-2026-rescene-2026-3-7-819-aaa8d085df": [
+      {
+        "slug": "with-rak-1ff7016932",
+        "title": "｢With｣で初のRAKを達成！",
+        "date": "2026.11.05",
+        "label": "1st RAK",
+        "image": "assets/news/notion/notion-40e229d219da806abd06e21ff7016932-86a0a834f955.jpg",
+        "text": "2026年11月5日0時、LOVE ATTACKがRAK(REAL TIME ALL KILL)を達成。",
+        "score": 24,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
+        ]
       },
       {
         "slug": "melon-2026-554a7e766f",
@@ -34,9 +62,25 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "New Record",
         "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
-        "score": 5,
+        "score": 22,
         "reasons": [
-          "同じカテゴリー"
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
+        ]
+      },
+      {
+        "slug": "love-attack-spotify-5-1-814a3b80ac",
+        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
+        "date": "2026.10.12",
+        "label": "New Record",
+        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
+        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
+        "score": 19,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
         ]
       }
     ],
@@ -125,6 +169,20 @@ window.RESCENE_NEWS_EXTRAS = {
     ],
     "melon-2026-554a7e766f": [
       {
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
+        "score": 22,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
+        ]
+      },
+      {
         "slug": "love-attack-spotify-5-1-814a3b80ac",
         "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
         "date": "2026.10.12",
@@ -151,23 +209,21 @@ window.RESCENE_NEWS_EXTRAS = {
           "共通キーワード",
           "同じ作品"
         ]
-      },
-      {
-        "slug": "love-attack-melon-5-1-a4a47b4969",
-        "title": "LOVE ATTACKがMelon日間チャートで第5世代最長1位記録を樹立！",
-        "date": "2026.08.02",
-        "label": "New Record",
-        "image": "assets/news/notion/notion-3b0229d219da803fa497c9a4a47b4969-40e2d9234fa5.jpg",
-        "text": "2026年8月1日、LOVE ATTACKがMelon日間チャート1位保持記録で第5世代最長記録を20日に塗り替え、更新しました。",
-        "score": 19,
-        "reasons": [
-          "同じカテゴリー",
-          "共通キーワード",
-          "同じ作品"
-        ]
       }
     ],
     "rescene-3-ff6ccf6554": [
+      {
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
+        "score": 7,
+        "reasons": [
+          "同じカテゴリー"
+        ]
+      },
       {
         "slug": "2026-mbc-b99583c7b9",
         "title": "2026 MBC放送芸能大賞にて「女性新人賞」を受賞！",
@@ -191,18 +247,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "reasons": [
           "同じカテゴリー"
         ]
-      },
-      {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
-        "label": "New Record",
-        "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
-        "score": 7,
-        "reasons": [
-          "同じカテゴリー"
-        ]
       }
     ],
     "2-rescene-5531ce2708": [
@@ -221,12 +265,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "with-5-1-20030fbec6",
-        "title": "「With」で5度目の1位を獲得！",
-        "date": "2026.11.22",
-        "label": "11th WIN",
-        "image": "assets/news/notion/notion-420229d219da80848552d120030fbec6-81e2815fe097.jpg",
-        "text": "2026年11月22日放送のSBS「人気歌謡」で、「With」で5度目の1位を獲得しました。",
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
         "score": 14,
         "reasons": [
           "同じカテゴリー",
@@ -234,12 +278,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "with-4-1-10fc9578be",
-        "title": "「With」で4度目の1位を獲得！",
-        "date": "2026.11.15",
-        "label": "10th WIN",
-        "image": "assets/news/notion/notion-419229d219da803ab26bca10fc9578be-c9901004ba52.jpg",
-        "text": "2026年11月15日放送のSBS「人気歌謡」で、「With」で4度目の1位を獲得しました。",
+        "slug": "with-5-1-20030fbec6",
+        "title": "「With」で5度目の1位を獲得！",
+        "date": "2026.11.22",
+        "label": "11th WIN",
+        "image": "assets/news/notion/notion-420229d219da80848552d120030fbec6-81e2815fe097.jpg",
+        "text": "2026年11月22日放送のSBS「人気歌謡」で、「With」で5度目の1位を獲得しました。",
         "score": 14,
         "reasons": [
           "同じカテゴリー",
@@ -918,6 +962,20 @@ window.RESCENE_NEWS_EXTRAS = {
     ],
     "with-rak-1ff7016932": [
       {
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
+        "score": 24,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード",
+          "同じ作品"
+        ]
+      },
+      {
         "slug": "love-attack-rak-53bcbaebf5",
         "title": "｢LOVE ATTACK｣で初のRAKを達成！",
         "date": "2026.07.28",
@@ -939,20 +997,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "image": "assets/discography/notion/scenedrome.jpg",
         "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 17,
-        "reasons": [
-          "同じカテゴリー",
-          "共通キーワード",
-          "同じ作品"
-        ]
-      },
-      {
-        "slug": "love-attack-spotify-5-1-814a3b80ac",
-        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
-        "date": "2026.10.12",
-        "label": "New Record",
-        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
-        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
-        "score": 16,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -1138,12 +1182,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
         "label": "New Record",
         "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1152,12 +1196,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-melon-5-1-a4a47b4969",
-        "title": "LOVE ATTACKがMelon日間チャートで第5世代最長1位記録を樹立！",
-        "date": "2026.08.02",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
         "label": "New Record",
-        "image": "assets/news/notion/notion-3b0229d219da803fa497c9a4a47b4969-40e2d9234fa5.jpg",
-        "text": "2026年8月1日、LOVE ATTACKがMelon日間チャート1位保持記録で第5世代最長記録を20日に塗り替え、更新しました。",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1360,12 +1404,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
         "label": "New Record",
         "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1602,12 +1646,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
         "label": "New Record",
         "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1616,12 +1660,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-spotify-5-1-814a3b80ac",
-        "title": "LOVE ATTACKが韓国Spotifyチャートで第5世代ガールズグループ最多1位記録を樹立！",
-        "date": "2026.10.12",
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
         "label": "New Record",
-        "image": "assets/news/notion/notion-3f7229d219da80ffb229c5814a3b80ac-ed7071d3796d.webp",
-        "text": "2026年10月12日、LOVE ATTACKが韓国Spotifyチャート1位獲得数を19日とし、第5世代最多獲得記録を更新しました。",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1728,12 +1772,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
         "label": "New Record",
         "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -1742,13 +1786,13 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "love-attack-2-1-d8bbf4caa9",
-        "title": "「LOVE ATTACK」で2度目の1位を獲得！",
-        "date": "2026.08.16",
-        "label": "6th WIN",
-        "image": "assets/news/notion/notion-3be229d219da80c98f38f4d8bbf4caa9-369490594f8e.jpg",
-        "text": "2026年8月16日放送のSBS「人気歌謡」で、「LOVE ATTACK」で2度目の1位を獲得しました。",
-        "score": 18,
+        "slug": "melon-2026-554a7e766f",
+        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
+        "date": "2026.12.24",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "score": 19,
         "reasons": [
           "同じカテゴリー",
           "共通キーワード",
@@ -2037,12 +2081,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
         "label": "New Record",
         "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
         "score": 19,
         "reasons": [
           "同じカテゴリー",
@@ -2052,6 +2096,19 @@ window.RESCENE_NEWS_EXTRAS = {
       }
     ],
     "melon-top100-first-number-one": [
+      {
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
+        "label": "New Record",
+        "image": "assets/discography/notion/scenedrome.jpg",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
+        "score": 10,
+        "reasons": [
+          "同じカテゴリー",
+          "共通キーワード"
+        ]
+      },
       {
         "slug": "melon-2026-554a7e766f",
         "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
@@ -2072,19 +2129,6 @@ window.RESCENE_NEWS_EXTRAS = {
         "label": "New Record",
         "image": "assets/news/notion/notion-3b0229d219da803fa497c9a4a47b4969-40e2d9234fa5.jpg",
         "text": "2026年8月1日、LOVE ATTACKがMelon日間チャート1位保持記録で第5世代最長記録を20日に塗り替え、更新しました。",
-        "score": 9,
-        "reasons": [
-          "同じカテゴリー",
-          "共通キーワード"
-        ]
-      },
-      {
-        "slug": "love-attack-rak-53bcbaebf5",
-        "title": "｢LOVE ATTACK｣で初のRAKを達成！",
-        "date": "2026.07.28",
-        "label": "1st RAK",
-        "image": "assets/news/notion/notion-3ad229d219da80e4b912ce53bcbaebf5-40e2d9234fa5.jpg",
-        "text": "2026年7月28日23時、LOVE ATTACKがRAK(REAL TIME ALL KILL)を達成。",
         "score": 9,
         "reasons": [
           "同じカテゴリー",
@@ -2646,12 +2690,12 @@ window.RESCENE_NEWS_EXTRAS = {
         ]
       },
       {
-        "slug": "melon-2026-554a7e766f",
-        "title": "Melon「2026年まとめ」で今年一番いいねをもらった歌手に！",
-        "date": "2026.12.24",
+        "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+        "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+        "date": "2026.12.31",
         "label": "New Record",
         "image": "assets/discography/notion/scenedrome.jpg",
-        "text": "Melon「2026年まとめ」で、今年一番「いいね」をもらった歌手がRESCENE（約269万いいね）となりました💖",
+        "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
         "score": 11,
         "reasons": [
           "共通キーワード",
@@ -2711,6 +2755,16 @@ window.RESCENE_NEWS_EXTRAS = {
       "xText": "【NEWS】 RESCENE JAPAN FANBASE ウェブサイト\n\nhttps://rescene-fb.jp/articles/fanbase-site.html\n\n#RESCENE #리센느 #リセンヌ",
       "lineText": "RESCENE JAPAN FANBASE ウェブサイト\nRESCENE JAPAN FANBASEのウェブサイトが出来ました！",
       "charCount": 106
+    },
+    {
+      "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+      "date": "2026.12.31",
+      "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+      "url": "https://rescene-fb.jp/articles/melon-2026-rescene-2026-3-7-819-aaa8d085df.html",
+      "hashtags": "#RESCENE #리센느 #リセンヌ",
+      "xText": "【2026.12.31】 Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に\n\nhttps://rescene-fb.jp/articles/melon-2026-rescene-2026-3-7-819-aaa8d085df.html\n\n#RESCENE #리센느 #リセンヌ",
+      "lineText": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に\nMelon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
+      "charCount": 164
     },
     {
       "slug": "2026-mbc-b99583c7b9",

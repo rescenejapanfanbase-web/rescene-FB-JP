@@ -11,6 +11,22 @@ window.RESCENE_NEWS = [
     "sourceLabel": "RESCENE JAPAN FANBASEのXを見る"
   },
   {
+    "slug": "melon-2026-rescene-2026-3-7-819-aaa8d085df",
+    "date": "2026.12.31",
+    "category": "notice",
+    "categoryName": "記録",
+    "label": "New Record",
+    "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+    "text": "Melon「2026年末総まとめ」RESCENE編が公開され、2026年の再生数は378,190,000回（2025年の約16倍）となりました🎉",
+    "body": "2026年12月31日にMelon「2026年末総まとめ」RESCENE編が公開されました！\n2026年の再生数は378,190,000回で、2025年の約16倍となりました🎉 リスナーは2,610,000人でした。\n曲別では「LOVE ATTACK」が78,600,000回、「With」が36,860,000回再生されました💖",
+    "image": "assets/discography/notion/scenedrome.jpg",
+    "sourceLink": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17422",
+    "sourceLabel": "記事を見る",
+    "translations": {},
+    "notionPageId": "447229d2-19da-815e-a8ec-c1aaa8d085df",
+    "notionUrl": "https://app.notion.com/p/Melon-2026-RESCENE-2026-3-7-819-447229d219da815ea8ecc1aaa8d085df"
+  },
+  {
     "slug": "2026-mbc-b99583c7b9",
     "date": "2026.12.29",
     "category": "notice",

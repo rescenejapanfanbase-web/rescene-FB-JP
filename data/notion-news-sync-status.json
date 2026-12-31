@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-30T11:45:18.217Z",
+  "generatedAt": "2026-12-31T19:46:54.304Z",
   "dataSourceId": "3a2229d2-19da-8034-a171-000b9f6bfff2",
-  "queriedPages": 44,
-  "notionNews": 44,
+  "queriedPages": 45,
+  "notionNews": 45,
   "notionImages": 42,
   "rows": [
+    {
+      "title": "Melon「2026年末総まとめ」RESCENE編が公開！2026年の再生数は約3億7,819万回に",
+      "pageId": "447229d2-19da-815e-a8ec-c1aaa8d085df",
+      "lastEditedTime": "2026-12-31T16:42:00.000Z",
+      "imageStatus": "local-path",
+      "imageProperty": "",
+      "imageFilename": "",
+      "imagePath": "assets/discography/notion/scenedrome.jpg",
+      "imageBytes": 0,
+      "imageContentType": ""
+    },
     {
       "title": "2026 MBC放送芸能大賞にてウォニが「ベストカップル賞」を受賞！",
       "pageId": "445229d2-19da-819e-b4dd-dbe9cfac4beb",

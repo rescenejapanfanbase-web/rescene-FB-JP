@@ -1,6 +1,33 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-31T09:18:54.767871+00:00",
+  "generatedAt": "2026-12-31T19:47:41.957167+00:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "Preserve manual start time when merging all-day duplicate",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "479d5cc",
+      "files": [
+        "scripts/merge-schedules.mjs"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Merge Golden Disc and D Awards duplicates; mark Melon feature published",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "1b81425",
+      "files": [
+        "data/schedule-manual.json"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Add exact translations for Golden Disc and D Awards",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "769f70c",
+      "files": [
+        "scripts/pluschat-schedule-translations.json"
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "chore: update external link report",
@@ -14,7 +41,7 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-31",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "55f3fc0",
+      "commit": "cbf051b",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -30,16 +57,25 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-31",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "bba8532",
+      "commit": "9745bbf",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
         "data/mv-candidates-data.js",
         "data/mv-candidates.json",
+        "data/quality-report.json",
         "data/seo-status.json",
-        "data/site-updates-data.js",
-        "data/site-updates.json"
+        "data/survey-results-data.js"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "chore: critical YouTube sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "9d61139",
+      "files": [
+        "data/youtube-channels.json"
       ]
     },
     {
@@ -61,40 +97,6 @@ window.RESCENE_SITE_UPDATES = {
       ]
     },
     {
-      "date": "2026-12-31",
-      "title": "Add SBS Pretty girl/Wonhee presenter and Hanteo voting details",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "f948cf1",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Add Best Couple award record (MBC 2026, Wonhee)",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "ba1f3a0",
-      "files": [
-        "data/records-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "title": "chore: critical schedule sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "2bd40f5",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/quality-report.json",
-        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
-        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
-        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc"
-      ]
-    },
-    {
       "date": "2026-12-30",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
@@ -108,15 +110,6 @@ window.RESCENE_SITE_UPDATES = {
         "data/seo-status.json",
         "data/survey-results-data.js",
         "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "5d2c3b7",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {
