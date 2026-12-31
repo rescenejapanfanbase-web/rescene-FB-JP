@@ -1,17 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T11:28:45+09:00",
+  "generatedAt": "2026-12-31T11:42:44+09:00",
   "workflow": "Sync Korean Charts",
-  "ok": false,
-  "partial": true,
+  "ok": true,
+  "partial": false,
   "successfulCharts": [
-    "flo",
-    "genie"
+    "vibe"
   ],
-  "failedCharts": {
-    "bugs": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>",
-    "melon": "RuntimeError: URLError: <urlopen error timed out> / URLError: <urlopen error timed out> / URLError: <urlopen error timed out>"
-  },
+  "failedCharts": {},
   "configuration": {
     "source": "notion",
     "notionOk": true,
@@ -84,8 +80,8 @@
       "chartName": "VIBE Today TOP 100",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2026-12-30T11:41:52+09:00",
-      "lastSuccessAt": "2026-12-30T11:41:52+09:00",
+      "lastAttemptAt": "2026-12-31T11:42:44+09:00",
+      "lastSuccessAt": "2026-12-31T11:42:44+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 4,
@@ -212,17 +208,14 @@
   "automation": {
     "eventName": "schedule",
     "scheduled": true,
-    "schedule": "7 * * * *",
+    "schedule": "20 22 * * *",
     "resolvedCharts": [
-      "melon",
-      "genie",
-      "bugs",
-      "flo"
+      "vibe"
     ],
-    "runId": "52886422115",
-    "runNumber": "1925",
+    "runId": "52888267249",
+    "runNumber": "1926",
     "runAttempt": "1",
-    "sha": "bba85328be0857b061ceb507d69dc0dfa66f5144",
-    "completedAt": "2026-12-31T11:30:19+09:00"
+    "sha": "1303afa8b1801885125bf70319d68c390961a810",
+    "completedAt": "2026-12-31T11:42:46+09:00"
   }
 }
