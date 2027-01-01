@@ -1,5 +1,5 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2026-12-31T16:28:04.448Z",
+  "generatedAt": "2027-01-01T12:20:01.432Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,9 +7,9 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
     "plusChatAvailable": 137,
     "plusChatAdded": 116,
     "plusChatDuplicates": 21,
-    "manual": 19,
+    "manual": 20,
     "manualAdded": 13,
-    "manualDuplicates": 6
+    "manualDuplicates": 7
   },
   "plusChatGeneratedAt": "2026-12-31T16:28:04Z",
   "events": [
@@ -2988,17 +2988,18 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "translationStatus": "exact",
       "date": "2027-01-02",
       "start": "2027-01-02T23:10:00+09:00",
-      "end": "",
+      "end": "2027-01-02T23:10:00+09:00",
       "allDay": false,
       "category": "出演",
       "type": "event",
-      "description": "",
+      "description": "第431回。2026-12-29 MBC放送芸能大賞（女性新人賞・ベストカップル賞2冠、ミナミ外国人MC）ビハインドと、台湾・高雄グローバル授賞式（2日間10万人規模）出演準備・ステージ、練習室にウォニだけいない場面の予告、高雄での5人の外出。",
       "link": "https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/01",
       "linkLabel": "Plus Chat公式スケジュールで確認",
       "image": "",
       "notionUrl": "",
       "source": "pluschat",
-      "sourceMonth": "2027-01"
+      "sourceMonth": "2027-01",
+      "time": "23:10"
     },
     {
       "id": "pluschat-2027-01-10-2000-938dc90b0d3a927850190709",
