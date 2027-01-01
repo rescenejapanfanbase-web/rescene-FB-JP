@@ -1,6 +1,31 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2027-01-01T01:22:19.311193+00:00",
+  "generatedAt": "2027-01-01T02:38:19.107739+00:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "chore: update external link report",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "9bea857",
+      "files": [
+        "data/external-link-report.json"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "chore: critical schedule sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "8845cc1",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
+        "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
+        "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
+        "scripts/__pycache__/check-external-links.cpython-313.pyc",
+        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
+      ]
+    },
     {
       "date": "2027-01-01",
       "title": "Preserve manual start time when merging all-day duplicate",
@@ -26,15 +51,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "769f70c",
       "files": [
         "scripts/pluschat-schedule-translations.json"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "title": "chore: update external link report",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "990de54",
-      "files": [
-        "data/external-link-report.json"
       ]
     },
     {
