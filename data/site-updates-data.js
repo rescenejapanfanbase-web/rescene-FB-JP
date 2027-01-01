@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2026-12-31T19:47:41.957167+00:00",
+  "generatedAt": "2027-01-01T01:22:19.311193+00:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -57,16 +57,16 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2026-12-31",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9745bbf",
+      "commit": "27c447a",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
         "data/mv-candidates-data.js",
         "data/mv-candidates.json",
-        "data/quality-report.json",
         "data/seo-status.json",
-        "data/survey-results-data.js"
+        "data/survey-results-data.js",
+        "data/survey-results.json"
       ]
     },
     {
@@ -94,22 +94,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "16ce5b1",
       "files": [
         "scripts/pluschat-schedule-translations.json"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "b284dd0",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/seo-status.json",
-        "data/survey-results-data.js",
-        "data/survey-results.json"
       ]
     },
     {
