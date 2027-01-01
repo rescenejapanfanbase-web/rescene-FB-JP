@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:40:43.163384+00:00",
+  "generatedAt": "2027-01-01T12:34:39.820201+00:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -67,6 +67,15 @@
       "commit": "769f70c",
       "files": [
         "scripts/pluschat-schedule-translations.json"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Add description supplement for Jan 2 MBC Omniscient Interfering View ep.431",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "e8407c1",
+      "files": [
+        "data/schedule-manual.json"
       ]
     },
     {
