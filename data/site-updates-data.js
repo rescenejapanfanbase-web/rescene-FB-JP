@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2027-01-01T02:38:19.107739+00:00",
+  "generatedAt": "2027-01-01T09:40:43.163384+00:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -24,6 +24,22 @@ window.RESCENE_SITE_UPDATES = {
         "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
         "scripts/__pycache__/check-external-links.cpython-313.pyc",
         "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "chore: critical full content sync",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "6fd1ecc",
+      "files": [
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/seo-status.json",
+        "data/site-updates-data.js",
+        "data/site-updates.json"
       ]
     },
     {
@@ -92,24 +108,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "9d61139",
       "files": [
         "data/youtube-channels.json"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Merge MBC Gayo Daejejeon duplicate and add Forbes Korea Hanteo details",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "05867b4",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Add exact MBC Gayo Daejejeon PlusChat translation",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "16ce5b1",
-      "files": [
-        "scripts/pluschat-schedule-translations.json"
       ]
     },
     {
