@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:34:39.820201+00:00",
+  "generatedAt": "2027-01-01T19:46:22.853827+00:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -14,23 +14,23 @@
       "date": "2027-01-01",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "8845cc1",
+      "commit": "d25904d",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
+        "data/quality-report.json",
         "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
         "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
         "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc",
-        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
+        "scripts/__pycache__/check-external-links.cpython-313.pyc"
       ]
     },
     {
       "date": "2027-01-01",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "6fd1ecc",
+      "commit": "8e86c5f",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
@@ -44,29 +44,11 @@
     },
     {
       "date": "2027-01-01",
-      "title": "Preserve manual start time when merging all-day duplicate",
+      "title": "chore: critical YouTube sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "479d5cc",
+      "commit": "58cb6a6",
       "files": [
-        "scripts/merge-schedules.mjs"
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Merge Golden Disc and D Awards duplicates; mark Melon feature published",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "1b81425",
-      "files": [
-        "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Add exact translations for Golden Disc and D Awards",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "769f70c",
-      "files": [
-        "scripts/pluschat-schedule-translations.json"
+        "data/youtube-channels.json"
       ]
     },
     {
