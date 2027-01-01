@@ -1,34 +1,34 @@
 window.RESCENE_SURVEY_RESULTS = {
   "version": 1,
-  "generatedAt": "2027-01-01T09:40:40.915Z",
+  "generatedAt": "2027-01-01T11:29:32.649Z",
   "source": "survey",
   "surveyTitle": "アンケート",
   "activeCampaign": "第2回 RESCENE好きな曲アンケート",
   "campaigns": [
     {
       "name": "第2回 RESCENE好きな曲アンケート",
-      "responseCount": 382,
-      "totalSelections": 1073,
+      "responseCount": 383,
+      "totalSelections": 1074,
       "firstResponseAt": "2026-12-19T02:13:00.000Z",
-      "lastResponseAt": "2027-01-01T05:09:00.000Z",
+      "lastResponseAt": "2027-01-01T11:14:00.000Z",
       "ranking": [
         {
           "name": "Deja Vu",
           "votes": 148,
-          "respondentRate": 38.7,
+          "respondentRate": 38.6,
           "selectionShare": 13.8
         },
         {
           "name": "WITH",
           "votes": 132,
-          "respondentRate": 34.6,
+          "respondentRate": 34.5,
           "selectionShare": 12.3
         },
         {
           "name": "LOVE ATTACK",
-          "votes": 104,
-          "respondentRate": 27.2,
-          "selectionShare": 9.7
+          "votes": 105,
+          "respondentRate": 27.4,
+          "selectionShare": 9.8
         },
         {
           "name": "Pinball",
@@ -40,7 +40,7 @@ window.RESCENE_SURVEY_RESULTS = {
           "name": "Runaway",
           "votes": 80,
           "respondentRate": 20.9,
-          "selectionShare": 7.5
+          "selectionShare": 7.4
         }
       ],
       "fullRanking": [
@@ -48,22 +48,22 @@ window.RESCENE_SURVEY_RESULTS = {
           "rank": 1,
           "name": "Deja Vu",
           "votes": 148,
-          "respondentRate": 38.7,
+          "respondentRate": 38.6,
           "selectionShare": 13.8
         },
         {
           "rank": 2,
           "name": "WITH",
           "votes": 132,
-          "respondentRate": 34.6,
+          "respondentRate": 34.5,
           "selectionShare": 12.3
         },
         {
           "rank": 3,
           "name": "LOVE ATTACK",
-          "votes": 104,
-          "respondentRate": 27.2,
-          "selectionShare": 9.7
+          "votes": 105,
+          "respondentRate": 27.4,
+          "selectionShare": 9.8
         },
         {
           "rank": 4,
@@ -77,7 +77,7 @@ window.RESCENE_SURVEY_RESULTS = {
           "name": "Runaway",
           "votes": 80,
           "respondentRate": 20.9,
-          "selectionShare": 7.5
+          "selectionShare": 7.4
         },
         {
           "rank": 6,
@@ -187,6 +187,11 @@ window.RESCENE_SURVEY_RESULTS = {
       "ratings": [],
       "memberDistribution": [],
       "publicComments": [
+        {
+          "text": "大好き！",
+          "author": "匿名REMINE",
+          "date": "2027-01-01"
+        },
         {
           "text": "RESCENE大好き❤️🤩",
           "author": "匿名REMINE",
