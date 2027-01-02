@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T10:20:40+09:00",
+  "generatedAt": "2027-01-02T11:42:05+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -4025,11 +4025,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--vibe.json"
     },
@@ -4053,11 +4053,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--vibe.json"
     },
@@ -4081,11 +4081,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-12-29T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--vibe.json"
     },
@@ -4109,11 +4109,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--vibe.json"
     },
@@ -4137,11 +4137,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--vibe.json"
     },
@@ -4161,7 +4161,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 164,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--vibe.json"
     },
@@ -4185,11 +4185,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--vibe.json"
     },
@@ -4213,11 +4213,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--vibe.json"
     },
@@ -4241,11 +4241,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--vibe.json"
     },
@@ -4269,11 +4269,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-08-01T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 151
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--vibe.json"
     },
@@ -4293,7 +4293,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 173,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--vibe.json"
     },
@@ -4321,7 +4321,7 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--vibe.json"
     },
@@ -4345,11 +4345,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-12-23T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 7
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/finest-thing--vibe.json"
     },
@@ -4369,7 +4369,7 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartDays": 55,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/inside-out--vibe.json"
     },
@@ -4393,11 +4393,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-12-23T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 7
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/meme--vibe.json"
     },
@@ -4421,11 +4421,11 @@ window.RESCENE_KOREAN_CHARTS = {
           "startAt": "2026-12-23T00:00:00+09:00",
           "endAt": "",
           "lastObservedAt": "2026-12-29T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+          "lastCheckedAt": "2027-01-02T11:42:05+09:00",
           "observations": 7
         }
       ],
-      "lastCheckedAt": "2027-01-01T11:44:38+09:00",
+      "lastCheckedAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/dragon--vibe.json"
     },
@@ -5378,8 +5378,8 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "VIBE Today TOP 100",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2027-01-01T11:44:38+09:00",
-      "lastSuccessAt": "2027-01-01T11:44:38+09:00",
+      "lastAttemptAt": "2027-01-02T11:42:05+09:00",
+      "lastSuccessAt": "2027-01-02T11:42:05+09:00",
       "chartAt": "2026-12-29T00:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 4,
