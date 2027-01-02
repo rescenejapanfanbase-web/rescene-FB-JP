@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:36:59.518933+00:00",
+  "generatedAt": "2027-01-02T09:01:41.017166+00:00",
   "items": [
     {
       "date": "2027-01-02",
@@ -27,12 +27,28 @@
       ]
     },
     {
-      "date": "2027-01-01",
-      "title": "chore: update external link report",
+      "date": "2027-01-02",
+      "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9bea857",
+      "commit": "6b54ee2",
       "files": [
-        "data/external-link-report.json"
+        "__pycache__/check-site-links.cpython-313.pyc",
+        "data/language-catalog-data.js",
+        "data/language-catalog.json",
+        "data/mv-candidates-data.js",
+        "data/mv-candidates.json",
+        "data/seo-status.json",
+        "data/site-updates-data.js",
+        "data/site-updates.json"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Add 2027-01-01 SBS Morning Wide schedule",
+      "description": "GitHubでサイト内容を更新しました。",
+      "commit": "11462a7",
+      "files": [
+        "data/schedule-manual.json"
       ]
     },
     {
