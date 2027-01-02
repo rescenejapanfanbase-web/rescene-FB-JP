@@ -1,5 +1,5 @@
 window.RESCENE_SCHEDULE_PAYLOAD = {
-  "generatedAt": "2027-01-01T12:20:01.432Z",
+  "generatedAt": "2027-01-02T03:16:00.782Z",
   "source": "notion+pluschat",
   "dataSourceId": "eea8a017-8ad1-4c00-ba09-8bca95cf8618",
   "sourceCounts": {
@@ -7,8 +7,8 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
     "plusChatAvailable": 137,
     "plusChatAdded": 116,
     "plusChatDuplicates": 21,
-    "manual": 20,
-    "manualAdded": 13,
+    "manual": 21,
+    "manualAdded": 14,
     "manualDuplicates": 7
   },
   "plusChatGeneratedAt": "2026-12-31T16:28:04Z",
@@ -2980,6 +2980,26 @@ window.RESCENE_SCHEDULE_PAYLOAD = {
       "source": "pluschat",
       "sourceMonth": "2026-12",
       "time": "20:50"
+    },
+    {
+      "allDay": true,
+      "category": "出演",
+      "date": "2027-01-01",
+      "description": "RESCENEが2027年1月1日、SBS「モーニングワイド」の新年特集コーナー「願いアタック」に出演し、お天気キャスターに変身しました。漢江（ハンガン）から初日の出と厳しい寒さをリポートし、カチカチに凍ったカップ麺を手に寒さを伝えました。各地の初日の出時刻や、最低気温-13度・最高気温-2度などの天気情報も紹介し、新年の願いとして健康やRESCENEの飛躍、幸せを語りました。出典：Kstyle／スポーツ京郷（https://sports.khan.co.kr/article/202701011016013）",
+      "end": "2027-01-01",
+      "id": "manual-20270101-sbs-morning-wide-negai-attack",
+      "image": "",
+      "link": "https://news.kstyle.com/article.ksn?articleNo=2288214",
+      "linkLabel": "Kstyle記事",
+      "members": "RESCENE",
+      "notionUrl": "",
+      "originalTitle": "SBS「モーニングワイド」願いアタック",
+      "source": "manual",
+      "start": "2027-01-01",
+      "time": "",
+      "title": "SBS「モーニングワイド」願いアタック",
+      "translationStatus": "original",
+      "type": "event"
     },
     {
       "id": "pluschat-2027-01-02-2310-29c96edf61a1c3d1ddc633d5",
