@@ -1,6 +1,6 @@
 window.RESCENE_KOREAN_CHARTS = {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T18:33:50+09:00",
+  "generatedAt": "2027-01-02T19:19:15+09:00",
   "configSource": "notion",
   "charts": [
     {
@@ -2166,13 +2166,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-10T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 134
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--genie-daily.json"
     },
     {
@@ -2194,13 +2194,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-10T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 134
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--genie-daily.json"
     },
     {
@@ -2208,19 +2208,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "LOVE ATTACK",
       "chartId": "genie-daily",
       "chartName": "Genie Daily",
-      "currentRank": 8,
+      "currentRank": 7,
       "previousRank": 8,
-      "movement": 0,
-      "movementType": "same",
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2024-09-27T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 469,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 470,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--genie-daily.json"
     },
     {
@@ -2228,15 +2228,15 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pinball",
       "chartId": "genie-daily",
       "chartName": "Genie Daily",
-      "currentRank": 180,
-      "previousRank": 176,
-      "movement": -4,
+      "currentRank": 182,
+      "previousRank": 180,
+      "movement": -2,
       "movementType": "down",
       "status": "in",
       "peakRank": 94,
       "firstChartedAt": "2026-08-23T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 120,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 121,
       "outOfChartCount": 2,
       "outOfChartHistory": [
         {
@@ -2254,8 +2254,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--genie-daily.json"
     },
     {
@@ -2277,13 +2277,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-10T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 134
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--genie-daily.json"
     },
     {
@@ -2291,19 +2291,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "genie-daily",
       "chartName": "Genie Daily",
-      "currentRank": 28,
-      "previousRank": 27,
-      "movement": -1,
-      "movementType": "down",
+      "currentRank": 27,
+      "previousRank": 28,
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 8,
       "firstChartedAt": "2026-07-05T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 167,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 168,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--genie-daily.json"
     },
     {
@@ -2325,13 +2325,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-10T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 134
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--genie-daily.json"
     },
     {
@@ -2353,13 +2353,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-10T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 134
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--genie-daily.json"
     },
     {
@@ -2381,13 +2381,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-08-10T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 134
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 135
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--genie-daily.json"
     },
     {
@@ -2409,13 +2409,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-19T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 13
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 14
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--genie-daily.json"
     },
     {
@@ -2423,19 +2423,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "genie-daily",
       "chartName": "Genie Daily",
-      "currentRank": 22,
-      "previousRank": 23,
+      "currentRank": 21,
+      "previousRank": 22,
       "movement": 1,
       "movementType": "up",
       "status": "in",
       "peakRank": 5,
       "firstChartedAt": "2026-08-10T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 134,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 135,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--genie-daily.json"
     },
     {
@@ -2450,12 +2450,12 @@ window.RESCENE_KOREAN_CHARTS = {
       "status": "in",
       "peakRank": 4,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 50,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 51,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--genie-daily.json"
     },
     {
@@ -2477,13 +2477,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-22T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 10
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 11
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/finest-thing--genie-daily.json"
     },
     {
@@ -2491,19 +2491,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "백화요란 (Inside Out)",
       "chartId": "genie-daily",
       "chartName": "Genie Daily",
-      "currentRank": 53,
-      "previousRank": 51,
-      "movement": -2,
-      "movementType": "down",
+      "currentRank": 52,
+      "previousRank": 53,
+      "movement": 1,
+      "movementType": "up",
       "status": "in",
       "peakRank": 29,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 59,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 60,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/inside-out--genie-daily.json"
     },
     {
@@ -2525,13 +2525,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-22T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 10
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 11
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/meme--genie-daily.json"
     },
     {
@@ -2553,13 +2553,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-22T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 10
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 11
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/dragon--genie-daily.json"
     },
     {
@@ -3123,13 +3123,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 144
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 145
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/uhuh--bugs-daily.json"
     },
     {
@@ -3151,13 +3151,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 144
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 145
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/yoyo--bugs-daily.json"
     },
     {
@@ -3165,19 +3165,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "LOVE ATTACK",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 13,
-      "previousRank": 12,
-      "movement": -1,
-      "movementType": "down",
+      "currentRank": 11,
+      "previousRank": 13,
+      "movement": 2,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2024-09-22T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 458,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 459,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/love-attack--bugs-daily.json"
     },
     {
@@ -3185,15 +3185,15 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pinball",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 100,
-      "previousRank": 95,
-      "movement": -5,
-      "movementType": "down",
+      "currentRank": 98,
+      "previousRank": 100,
+      "movement": 2,
+      "movementType": "up",
       "status": "in",
       "peakRank": 25,
       "firstChartedAt": "2026-07-20T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 146,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 147,
       "outOfChartCount": 2,
       "outOfChartHistory": [
         {
@@ -3211,8 +3211,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pinball--bugs-daily.json"
     },
     {
@@ -3234,13 +3234,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 144
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 145
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/glow-up--bugs-daily.json"
     },
     {
@@ -3248,19 +3248,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Deja Vu",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 34,
-      "previousRank": 37,
-      "movement": 3,
+      "currentRank": 28,
+      "previousRank": 34,
+      "movement": 6,
       "movementType": "up",
       "status": "in",
       "peakRank": 5,
       "firstChartedAt": "2026-06-09T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 196,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 197,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/deja-vu--bugs-daily.json"
     },
     {
@@ -3282,13 +3282,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 144
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 145
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/heart-drop--bugs-daily.json"
     },
     {
@@ -3310,13 +3310,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 144
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 145
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/bloom--bugs-daily.json"
     },
     {
@@ -3338,13 +3338,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-07-31T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 144
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 145
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/busy-boy--bugs-daily.json"
     },
     {
@@ -3352,15 +3352,15 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Runaway",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 97,
-      "previousRank": 91,
-      "movement": -6,
-      "movementType": "down",
+      "currentRank": 89,
+      "previousRank": 97,
+      "movement": 8,
+      "movementType": "up",
       "status": "in",
       "peakRank": 26,
       "firstChartedAt": "2026-06-08T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 196,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 197,
       "outOfChartCount": 1,
       "outOfChartHistory": [
         {
@@ -3371,8 +3371,8 @@ window.RESCENE_KOREAN_CHARTS = {
           "observations": 1
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/runaway--bugs-daily.json"
     },
     {
@@ -3380,19 +3380,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "Pretty Girl",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 46,
-      "previousRank": 55,
-      "movement": 9,
+      "currentRank": 40,
+      "previousRank": 46,
+      "movement": 6,
       "movementType": "up",
       "status": "in",
       "peakRank": 7,
       "firstChartedAt": "2026-07-08T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 167,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 168,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/pretty-girl--bugs-daily.json"
     },
     {
@@ -3400,19 +3400,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "With",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 11,
-      "previousRank": 10,
-      "movement": -1,
-      "movementType": "down",
+      "currentRank": 7,
+      "previousRank": 11,
+      "movement": 4,
+      "movementType": "up",
       "status": "in",
       "peakRank": 1,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 50,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 51,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/with--bugs-daily.json"
     },
     {
@@ -3434,13 +3434,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-22T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 10
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 11
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/finest-thing--bugs-daily.json"
     },
     {
@@ -3448,19 +3448,19 @@ window.RESCENE_KOREAN_CHARTS = {
       "songTitle": "백화요란 (Inside Out)",
       "chartId": "bugs-daily",
       "chartName": "Bugs Daily",
-      "currentRank": 29,
-      "previousRank": 25,
-      "movement": -4,
-      "movementType": "down",
+      "currentRank": 22,
+      "previousRank": 29,
+      "movement": 7,
+      "movementType": "up",
       "status": "in",
       "peakRank": 5,
       "firstChartedAt": "2026-11-03T00:00:00+09:00",
-      "lastChartedAt": "2026-12-31T00:00:00+09:00",
-      "chartDays": 59,
+      "lastChartedAt": "2027-01-01T00:00:00+09:00",
+      "chartDays": 60,
       "outOfChartCount": 0,
       "outOfChartHistory": [],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/inside-out--bugs-daily.json"
     },
     {
@@ -3482,13 +3482,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-22T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 10
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 11
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/meme--bugs-daily.json"
     },
     {
@@ -3510,13 +3510,13 @@ window.RESCENE_KOREAN_CHARTS = {
         {
           "startAt": "2026-12-22T00:00:00+09:00",
           "endAt": "",
-          "lastObservedAt": "2026-12-31T00:00:00+09:00",
-          "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-          "observations": 10
+          "lastObservedAt": "2027-01-01T00:00:00+09:00",
+          "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+          "observations": 11
         }
       ],
-      "lastCheckedAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastCheckedAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "historyPath": "data/korean-chart-history/dragon--bugs-daily.json"
     },
     {
@@ -5453,17 +5453,17 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "Bugs Daily",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2027-01-01T20:00:21+09:00",
-      "lastSuccessAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastAttemptAt": "2027-01-02T19:19:15+09:00",
+      "lastSuccessAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "itemCount": 100,
       "matchedCount": 7,
       "error": "",
       "metadata": {
         "period": "daily",
         "sourceMode": "official-html",
-        "sourceUrl": "https://music.bugs.co.kr/chart/track/day/total?chartdate=20261231",
-        "nativeDate": "2026-12-31",
+        "sourceUrl": "https://music.bugs.co.kr/chart/track/day/total?chartdate=20270101",
+        "nativeDate": "2027-01-01",
         "publishedAt": "12:00 KST",
         "chartDateRule": "source-verified-previous-day",
         "total": 100
@@ -5474,17 +5474,17 @@ window.RESCENE_KOREAN_CHARTS = {
       "chartName": "Genie Daily",
       "ok": true,
       "retainedPrevious": false,
-      "lastAttemptAt": "2027-01-01T20:00:21+09:00",
+      "lastAttemptAt": "2027-01-02T19:19:15+09:00",
       "error": "",
-      "lastSuccessAt": "2027-01-01T20:00:21+09:00",
-      "chartAt": "2026-12-31T00:00:00+09:00",
+      "lastSuccessAt": "2027-01-02T19:19:15+09:00",
+      "chartAt": "2027-01-01T00:00:00+09:00",
       "itemCount": 200,
       "matchedCount": 6,
       "metadata": {
         "period": "daily",
         "sourceMode": "official-json",
         "sourceUrl": "https://app.genie.co.kr/chart/j_RankSongList.json",
-        "nativeDate": "2026-12-31",
+        "nativeDate": "2027-01-01",
         "publishedAt": "12:00 KST",
         "chartDateRule": "previous-day-after-publication",
         "pageSize": 25,
