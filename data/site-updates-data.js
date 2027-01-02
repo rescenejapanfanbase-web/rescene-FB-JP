@@ -1,5 +1,5 @@
 window.RESCENE_SITE_UPDATES = {
-  "generatedAt": "2027-01-01T21:16:38.009805+00:00",
+  "generatedAt": "2027-01-02T01:11:48.574194+00:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -14,32 +14,32 @@ window.RESCENE_SITE_UPDATES = {
       "date": "2027-01-01",
       "title": "chore: critical schedule sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "d25904d",
+      "commit": "dd0a2bb",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
-        "data/quality-report.json",
         "scripts/__pycache__/add-image-dimensions.cpython-313.pyc",
         "scripts/__pycache__/apply-survey-public-ui.cpython-313.pyc",
         "scripts/__pycache__/backfill-korean-chart-history.cpython-313.pyc",
-        "scripts/__pycache__/check-external-links.cpython-313.pyc"
+        "scripts/__pycache__/check-external-links.cpython-313.pyc",
+        "scripts/__pycache__/check-requested-regressions.cpython-313.pyc"
       ]
     },
     {
       "date": "2027-01-01",
       "title": "chore: critical full content sync",
       "description": "GitHubでサイト内容を更新しました。",
-      "commit": "8e86c5f",
+      "commit": "ac9a227",
       "files": [
         "__pycache__/check-site-links.cpython-313.pyc",
         "data/language-catalog-data.js",
         "data/language-catalog.json",
         "data/mv-candidates-data.js",
         "data/mv-candidates.json",
+        "data/quality-report.json",
         "data/seo-status.json",
-        "data/site-updates-data.js",
-        "data/site-updates.json"
+        "data/site-updates-data.js"
       ]
     },
     {
@@ -58,31 +58,6 @@ window.RESCENE_SITE_UPDATES = {
       "commit": "e8407c1",
       "files": [
         "data/schedule-manual.json"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "title": "chore: critical full content sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "27c447a",
-      "files": [
-        "__pycache__/check-site-links.cpython-313.pyc",
-        "data/language-catalog-data.js",
-        "data/language-catalog.json",
-        "data/mv-candidates-data.js",
-        "data/mv-candidates.json",
-        "data/seo-status.json",
-        "data/survey-results-data.js",
-        "data/survey-results.json"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "title": "chore: critical YouTube sync",
-      "description": "GitHubでサイト内容を更新しました。",
-      "commit": "9d61139",
-      "files": [
-        "data/youtube-channels.json"
       ]
     },
     {
